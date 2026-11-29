@@ -1,11 +1,11 @@
 {
   "metadata": {
     "season": "2026",
-    "generated_at": "2026-11-28T16:05:53Z",
+    "generated_at": "2026-11-29T16:08:41Z",
     "source": "CricketData",
     "source_url": "https://cricketdata.org/",
     "data_freshness_status": "warning",
-    "season_status": "league_stage",
+    "season_status": "playoffs",
     "warnings": [
       "CricketData points table record did not match match results for HUR, REN; standings were derived from match results.",
       "CricketData did not provide usable NRR for HUR, SIX, SCO, STA, REN, STR, THU, HEA; probabilities were generated without NRR."
@@ -114,14 +114,14 @@
       "teamKey": "SCO",
       "shortName": "SCO",
       "fullName": "Perth Scorchers",
-      "matches": 9,
+      "matches": 10,
       "wins": 7,
-      "losses": 2,
+      "losses": 3,
       "noResult": 0,
       "points": 14,
       "nrr": null,
       "rank": 2,
-      "remainingMatches": 1
+      "remainingMatches": 0
     },
     {
       "teamKey": "REN",
@@ -140,27 +140,27 @@
       "teamKey": "STR",
       "shortName": "STR",
       "fullName": "Adelaide Strikers",
-      "matches": 9,
+      "matches": 10,
       "wins": 5,
-      "losses": 4,
+      "losses": 5,
       "noResult": 0,
       "points": 10,
       "nrr": null,
       "rank": 4,
-      "remainingMatches": 1
+      "remainingMatches": 0
     },
     {
       "teamKey": "HEA",
       "shortName": "HEA",
       "fullName": "Brisbane Heat",
-      "matches": 9,
-      "wins": 4,
+      "matches": 10,
+      "wins": 5,
       "losses": 5,
       "noResult": 0,
-      "points": 8,
+      "points": 10,
       "nrr": null,
       "rank": 5,
-      "remainingMatches": 1
+      "remainingMatches": 0
     },
     {
       "teamKey": "THU",
@@ -192,51 +192,28 @@
       "teamKey": "HUR",
       "shortName": "HUR",
       "fullName": "Hobart Hurricanes",
-      "matches": 9,
-      "wins": 1,
+      "matches": 10,
+      "wins": 2,
       "losses": 8,
       "noResult": 0,
-      "points": 2,
+      "points": 4,
       "nrr": null,
       "rank": 8,
-      "remainingMatches": 1
+      "remainingMatches": 0
     }
   ],
-  "fixtures": [
-    {
-      "id": "4ae8ce2a-71cb-47ba-a045-e5a17d3f249b",
-      "matchNo": 39,
-      "teamA": "HEA",
-      "teamB": "SCO",
-      "dateTimeGMT": "2026-11-29T01:00:00Z",
-      "dateTimeLocal": null,
-      "venue": "Karen Rolton Oval, Adelaide, South Australia",
-      "status": "scheduled",
-      "sourceUrl": "https://api.cricapi.com/v1/series_info"
-    },
-    {
-      "id": "7b23c327-5e07-441a-a2c8-eff30ce65071",
-      "matchNo": 40,
-      "teamA": "STR",
-      "teamB": "HUR",
-      "dateTimeGMT": "2026-11-29T04:30:00Z",
-      "dateTimeLocal": null,
-      "venue": "Karen Rolton Oval, Adelaide, South Australia",
-      "status": "scheduled",
-      "sourceUrl": "https://api.cricapi.com/v1/series_info"
-    }
-  ],
+  "fixtures": [],
   "analysis": {
     "method": "Exact all-combinations",
-    "simulationCount": 4,
-    "generatedAt": "2026-11-28T16:05:53Z",
-    "stateCount": 4,
+    "simulationCount": 1,
+    "generatedAt": "2026-11-29T16:08:41Z",
+    "stateCount": 1,
     "modelNotes": [
       "Every remaining fixture winner combination is evaluated exactly through a compressed final-state dynamic program.",
       "Future NRR movement is excluded; teams tied on points and wins share open top-N slots fractionally.",
       "Teams with identical records can have different probabilities because remaining fixtures and direct rival games change the exact scenario tree.",
       "Current NRR is displayed when the source provides it; probability math does not require NRR.",
-      "Fixture-impact guidance is computed for the next 1 fixture(s)."
+      "Fixture-impact guidance is computed for the next 0 fixture(s)."
     ],
     "overallProbabilities": {
       "SIX": {
@@ -264,19 +241,19 @@
         "top1Possible": 0.0
       },
       "STR": {
-        "top4": 87.5,
+        "top4": 50.0,
         "top1": 0.0,
-        "top4Clear": 75.0,
+        "top4Clear": 0.0,
         "top1Clear": 0.0,
         "top4Possible": 100.0,
         "top1Possible": 0.0
       },
       "HEA": {
-        "top4": 12.5,
+        "top4": 50.0,
         "top1": 0.0,
         "top4Clear": 0.0,
         "top1Clear": 0.0,
-        "top4Possible": 25.0,
+        "top4Possible": 100.0,
         "top1Possible": 0.0
       },
       "THU": {
@@ -308,149 +285,69 @@
       "4": {
         "SIX": {
           "percentage": 100.0,
-          "results_df": {
-            "M39: HEA vs SCO": {
-              "Outcome": "Either result",
-              "Impact": 0.0
-            }
-          }
+          "results_df": {}
         },
         "SCO": {
           "percentage": 100.0,
-          "results_df": {
-            "M39: HEA vs SCO": {
-              "Outcome": "Either result",
-              "Impact": 0.0
-            }
-          }
+          "results_df": {}
         },
         "REN": {
           "percentage": 100.0,
-          "results_df": {
-            "M39: HEA vs SCO": {
-              "Outcome": "Either result",
-              "Impact": 0.0
-            }
-          }
+          "results_df": {}
         },
         "STR": {
-          "percentage": 87.5,
-          "results_df": {
-            "M39: HEA vs SCO": {
-              "Outcome": "SCO beat HEA",
-              "Impact": 25.0
-            }
-          }
+          "percentage": 50.0,
+          "results_df": {}
         },
         "HEA": {
-          "percentage": 12.5,
-          "results_df": {
-            "M39: HEA vs SCO": {
-              "Outcome": "HEA beat SCO",
-              "Impact": 25.0
-            }
-          }
+          "percentage": 50.0,
+          "results_df": {}
         },
         "THU": {
           "percentage": 0.0,
-          "results_df": {
-            "M39: HEA vs SCO": {
-              "Outcome": "Either result",
-              "Impact": 0.0
-            }
-          }
+          "results_df": {}
         },
         "STA": {
           "percentage": 0.0,
-          "results_df": {
-            "M39: HEA vs SCO": {
-              "Outcome": "Either result",
-              "Impact": 0.0
-            }
-          }
+          "results_df": {}
         },
         "HUR": {
           "percentage": 0.0,
-          "results_df": {
-            "M39: HEA vs SCO": {
-              "Outcome": "Either result",
-              "Impact": 0.0
-            }
-          }
+          "results_df": {}
         }
       },
       "1": {
         "SIX": {
           "percentage": 100.0,
-          "results_df": {
-            "M39: HEA vs SCO": {
-              "Outcome": "Either result",
-              "Impact": 0.0
-            }
-          }
+          "results_df": {}
         },
         "SCO": {
           "percentage": 0.0,
-          "results_df": {
-            "M39: HEA vs SCO": {
-              "Outcome": "Either result",
-              "Impact": 0.0
-            }
-          }
+          "results_df": {}
         },
         "REN": {
           "percentage": 0.0,
-          "results_df": {
-            "M39: HEA vs SCO": {
-              "Outcome": "Either result",
-              "Impact": 0.0
-            }
-          }
+          "results_df": {}
         },
         "STR": {
           "percentage": 0.0,
-          "results_df": {
-            "M39: HEA vs SCO": {
-              "Outcome": "Either result",
-              "Impact": 0.0
-            }
-          }
+          "results_df": {}
         },
         "HEA": {
           "percentage": 0.0,
-          "results_df": {
-            "M39: HEA vs SCO": {
-              "Outcome": "Either result",
-              "Impact": 0.0
-            }
-          }
+          "results_df": {}
         },
         "THU": {
           "percentage": 0.0,
-          "results_df": {
-            "M39: HEA vs SCO": {
-              "Outcome": "Either result",
-              "Impact": 0.0
-            }
-          }
+          "results_df": {}
         },
         "STA": {
           "percentage": 0.0,
-          "results_df": {
-            "M39: HEA vs SCO": {
-              "Outcome": "Either result",
-              "Impact": 0.0
-            }
-          }
+          "results_df": {}
         },
         "HUR": {
           "percentage": 0.0,
-          "results_df": {
-            "M39: HEA vs SCO": {
-              "Outcome": "Either result",
-              "Impact": 0.0
-            }
-          }
+          "results_df": {}
         }
       }
     },
@@ -465,93 +362,34 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 4,
+              "scenarios": 1,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
             }
           ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "4ae8ce2a-71cb-47ba-a045-e5a17d3f249b",
-              "matchNo": 39,
-              "label": "M39: HEA vs SCO",
-              "teamA": "HEA",
-              "teamB": "SCO",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 100.0,
-              "teamBWinProbability": 100.0,
-              "impact": 0.0
-            }
-          ],
-          "nextFixtureImpacts": [
-            {
-              "fixtureId": "4ae8ce2a-71cb-47ba-a045-e5a17d3f249b",
-              "matchNo": 39,
-              "label": "M39: HEA vs SCO",
-              "teamA": "HEA",
-              "teamB": "SCO",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 100.0,
-              "teamBWinProbability": 100.0,
-              "impact": 0.0
-            }
-          ],
-          "impactFixtureWindow": 1
+          "fixtureImpacts": [],
+          "nextFixtureImpacts": [],
+          "impactFixtureWindow": 0
         },
         "SCO": {
           "possible": 0,
           "likely": 0,
           "guaranteed": 0,
-          "target_matches": 1,
+          "target_matches": 0,
           "method": "Exact all-combinations",
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 2,
-              "probability": 100.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 100.0
-            },
-            {
-              "wins": 1,
-              "scenarios": 2,
+              "scenarios": 1,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
             }
           ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "4ae8ce2a-71cb-47ba-a045-e5a17d3f249b",
-              "matchNo": 39,
-              "label": "M39: HEA vs SCO",
-              "teamA": "HEA",
-              "teamB": "SCO",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 100.0,
-              "teamBWinProbability": 100.0,
-              "impact": 0.0
-            }
-          ],
-          "nextFixtureImpacts": [
-            {
-              "fixtureId": "4ae8ce2a-71cb-47ba-a045-e5a17d3f249b",
-              "matchNo": 39,
-              "label": "M39: HEA vs SCO",
-              "teamA": "HEA",
-              "teamB": "SCO",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 100.0,
-              "teamBWinProbability": 100.0,
-              "impact": 0.0
-            }
-          ],
-          "impactFixtureWindow": 1
+          "fixtureImpacts": [],
+          "nextFixtureImpacts": [],
+          "impactFixtureWindow": 0
         },
         "REN": {
           "possible": 0,
@@ -562,145 +400,53 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 4,
+              "scenarios": 1,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
             }
           ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "4ae8ce2a-71cb-47ba-a045-e5a17d3f249b",
-              "matchNo": 39,
-              "label": "M39: HEA vs SCO",
-              "teamA": "HEA",
-              "teamB": "SCO",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 100.0,
-              "teamBWinProbability": 100.0,
-              "impact": 0.0
-            }
-          ],
-          "nextFixtureImpacts": [
-            {
-              "fixtureId": "4ae8ce2a-71cb-47ba-a045-e5a17d3f249b",
-              "matchNo": 39,
-              "label": "M39: HEA vs SCO",
-              "teamA": "HEA",
-              "teamB": "SCO",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 100.0,
-              "teamBWinProbability": 100.0,
-              "impact": 0.0
-            }
-          ],
-          "impactFixtureWindow": 1
+          "fixtureImpacts": [],
+          "nextFixtureImpacts": [],
+          "impactFixtureWindow": 0
         },
         "STR": {
           "possible": 0,
           "likely": 0,
-          "guaranteed": 1,
-          "target_matches": 1,
+          "guaranteed": null,
+          "target_matches": 0,
           "method": "Exact all-combinations",
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 2,
-              "probability": 75.0,
+              "scenarios": 1,
+              "probability": 50.0,
               "possibleRate": 100.0,
-              "guaranteedRate": 50.0
-            },
-            {
-              "wins": 1,
-              "scenarios": 2,
-              "probability": 100.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 100.0
+              "guaranteedRate": 0.0
             }
           ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "4ae8ce2a-71cb-47ba-a045-e5a17d3f249b",
-              "matchNo": 39,
-              "label": "M39: HEA vs SCO",
-              "teamA": "HEA",
-              "teamB": "SCO",
-              "preferredWinner": "SCO",
-              "preferredLabel": "SCO beat HEA",
-              "teamAWinProbability": 75.0,
-              "teamBWinProbability": 100.0,
-              "impact": 25.0
-            }
-          ],
-          "nextFixtureImpacts": [
-            {
-              "fixtureId": "4ae8ce2a-71cb-47ba-a045-e5a17d3f249b",
-              "matchNo": 39,
-              "label": "M39: HEA vs SCO",
-              "teamA": "HEA",
-              "teamB": "SCO",
-              "preferredWinner": "SCO",
-              "preferredLabel": "SCO beat HEA",
-              "teamAWinProbability": 75.0,
-              "teamBWinProbability": 100.0,
-              "impact": 25.0
-            }
-          ],
-          "impactFixtureWindow": 1
+          "fixtureImpacts": [],
+          "nextFixtureImpacts": [],
+          "impactFixtureWindow": 0
         },
         "HEA": {
-          "possible": 1,
-          "likely": null,
+          "possible": 0,
+          "likely": 0,
           "guaranteed": null,
-          "target_matches": 1,
+          "target_matches": 0,
           "method": "Exact all-combinations",
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 2,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 1,
-              "scenarios": 2,
-              "probability": 25.0,
-              "possibleRate": 50.0,
+              "scenarios": 1,
+              "probability": 50.0,
+              "possibleRate": 100.0,
               "guaranteedRate": 0.0
             }
           ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "4ae8ce2a-71cb-47ba-a045-e5a17d3f249b",
-              "matchNo": 39,
-              "label": "M39: HEA vs SCO",
-              "teamA": "HEA",
-              "teamB": "SCO",
-              "preferredWinner": "HEA",
-              "preferredLabel": "HEA beat SCO",
-              "teamAWinProbability": 25.0,
-              "teamBWinProbability": 0.0,
-              "impact": 25.0
-            }
-          ],
-          "nextFixtureImpacts": [
-            {
-              "fixtureId": "4ae8ce2a-71cb-47ba-a045-e5a17d3f249b",
-              "matchNo": 39,
-              "label": "M39: HEA vs SCO",
-              "teamA": "HEA",
-              "teamB": "SCO",
-              "preferredWinner": "HEA",
-              "preferredLabel": "HEA beat SCO",
-              "teamAWinProbability": 25.0,
-              "teamBWinProbability": 0.0,
-              "impact": 25.0
-            }
-          ],
-          "impactFixtureWindow": 1
+          "fixtureImpacts": [],
+          "nextFixtureImpacts": [],
+          "impactFixtureWindow": 0
         },
         "THU": {
           "possible": null,
@@ -711,41 +457,15 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 4,
+              "scenarios": 1,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             }
           ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "4ae8ce2a-71cb-47ba-a045-e5a17d3f249b",
-              "matchNo": 39,
-              "label": "M39: HEA vs SCO",
-              "teamA": "HEA",
-              "teamB": "SCO",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 0.0,
-              "teamBWinProbability": 0.0,
-              "impact": 0.0
-            }
-          ],
-          "nextFixtureImpacts": [
-            {
-              "fixtureId": "4ae8ce2a-71cb-47ba-a045-e5a17d3f249b",
-              "matchNo": 39,
-              "label": "M39: HEA vs SCO",
-              "teamA": "HEA",
-              "teamB": "SCO",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 0.0,
-              "teamBWinProbability": 0.0,
-              "impact": 0.0
-            }
-          ],
-          "impactFixtureWindow": 1
+          "fixtureImpacts": [],
+          "nextFixtureImpacts": [],
+          "impactFixtureWindow": 0
         },
         "STA": {
           "possible": null,
@@ -756,93 +476,34 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 4,
+              "scenarios": 1,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             }
           ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "4ae8ce2a-71cb-47ba-a045-e5a17d3f249b",
-              "matchNo": 39,
-              "label": "M39: HEA vs SCO",
-              "teamA": "HEA",
-              "teamB": "SCO",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 0.0,
-              "teamBWinProbability": 0.0,
-              "impact": 0.0
-            }
-          ],
-          "nextFixtureImpacts": [
-            {
-              "fixtureId": "4ae8ce2a-71cb-47ba-a045-e5a17d3f249b",
-              "matchNo": 39,
-              "label": "M39: HEA vs SCO",
-              "teamA": "HEA",
-              "teamB": "SCO",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 0.0,
-              "teamBWinProbability": 0.0,
-              "impact": 0.0
-            }
-          ],
-          "impactFixtureWindow": 1
+          "fixtureImpacts": [],
+          "nextFixtureImpacts": [],
+          "impactFixtureWindow": 0
         },
         "HUR": {
           "possible": null,
           "likely": null,
           "guaranteed": null,
-          "target_matches": 1,
+          "target_matches": 0,
           "method": "Exact all-combinations",
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 2,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 1,
-              "scenarios": 2,
+              "scenarios": 1,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             }
           ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "4ae8ce2a-71cb-47ba-a045-e5a17d3f249b",
-              "matchNo": 39,
-              "label": "M39: HEA vs SCO",
-              "teamA": "HEA",
-              "teamB": "SCO",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 0.0,
-              "teamBWinProbability": 0.0,
-              "impact": 0.0
-            }
-          ],
-          "nextFixtureImpacts": [
-            {
-              "fixtureId": "4ae8ce2a-71cb-47ba-a045-e5a17d3f249b",
-              "matchNo": 39,
-              "label": "M39: HEA vs SCO",
-              "teamA": "HEA",
-              "teamB": "SCO",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 0.0,
-              "teamBWinProbability": 0.0,
-              "impact": 0.0
-            }
-          ],
-          "impactFixtureWindow": 1
+          "fixtureImpacts": [],
+          "nextFixtureImpacts": [],
+          "impactFixtureWindow": 0
         }
       },
       "1": {
@@ -855,93 +516,34 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 4,
+              "scenarios": 1,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
             }
           ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "4ae8ce2a-71cb-47ba-a045-e5a17d3f249b",
-              "matchNo": 39,
-              "label": "M39: HEA vs SCO",
-              "teamA": "HEA",
-              "teamB": "SCO",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 100.0,
-              "teamBWinProbability": 100.0,
-              "impact": 0.0
-            }
-          ],
-          "nextFixtureImpacts": [
-            {
-              "fixtureId": "4ae8ce2a-71cb-47ba-a045-e5a17d3f249b",
-              "matchNo": 39,
-              "label": "M39: HEA vs SCO",
-              "teamA": "HEA",
-              "teamB": "SCO",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 100.0,
-              "teamBWinProbability": 100.0,
-              "impact": 0.0
-            }
-          ],
-          "impactFixtureWindow": 1
+          "fixtureImpacts": [],
+          "nextFixtureImpacts": [],
+          "impactFixtureWindow": 0
         },
         "SCO": {
           "possible": null,
           "likely": null,
           "guaranteed": null,
-          "target_matches": 1,
+          "target_matches": 0,
           "method": "Exact all-combinations",
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 2,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 1,
-              "scenarios": 2,
+              "scenarios": 1,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             }
           ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "4ae8ce2a-71cb-47ba-a045-e5a17d3f249b",
-              "matchNo": 39,
-              "label": "M39: HEA vs SCO",
-              "teamA": "HEA",
-              "teamB": "SCO",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 0.0,
-              "teamBWinProbability": 0.0,
-              "impact": 0.0
-            }
-          ],
-          "nextFixtureImpacts": [
-            {
-              "fixtureId": "4ae8ce2a-71cb-47ba-a045-e5a17d3f249b",
-              "matchNo": 39,
-              "label": "M39: HEA vs SCO",
-              "teamA": "HEA",
-              "teamB": "SCO",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 0.0,
-              "teamBWinProbability": 0.0,
-              "impact": 0.0
-            }
-          ],
-          "impactFixtureWindow": 1
+          "fixtureImpacts": [],
+          "nextFixtureImpacts": [],
+          "impactFixtureWindow": 0
         },
         "REN": {
           "possible": null,
@@ -952,145 +554,53 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 4,
+              "scenarios": 1,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             }
           ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "4ae8ce2a-71cb-47ba-a045-e5a17d3f249b",
-              "matchNo": 39,
-              "label": "M39: HEA vs SCO",
-              "teamA": "HEA",
-              "teamB": "SCO",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 0.0,
-              "teamBWinProbability": 0.0,
-              "impact": 0.0
-            }
-          ],
-          "nextFixtureImpacts": [
-            {
-              "fixtureId": "4ae8ce2a-71cb-47ba-a045-e5a17d3f249b",
-              "matchNo": 39,
-              "label": "M39: HEA vs SCO",
-              "teamA": "HEA",
-              "teamB": "SCO",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 0.0,
-              "teamBWinProbability": 0.0,
-              "impact": 0.0
-            }
-          ],
-          "impactFixtureWindow": 1
+          "fixtureImpacts": [],
+          "nextFixtureImpacts": [],
+          "impactFixtureWindow": 0
         },
         "STR": {
           "possible": null,
           "likely": null,
           "guaranteed": null,
-          "target_matches": 1,
+          "target_matches": 0,
           "method": "Exact all-combinations",
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 2,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 1,
-              "scenarios": 2,
+              "scenarios": 1,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             }
           ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "4ae8ce2a-71cb-47ba-a045-e5a17d3f249b",
-              "matchNo": 39,
-              "label": "M39: HEA vs SCO",
-              "teamA": "HEA",
-              "teamB": "SCO",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 0.0,
-              "teamBWinProbability": 0.0,
-              "impact": 0.0
-            }
-          ],
-          "nextFixtureImpacts": [
-            {
-              "fixtureId": "4ae8ce2a-71cb-47ba-a045-e5a17d3f249b",
-              "matchNo": 39,
-              "label": "M39: HEA vs SCO",
-              "teamA": "HEA",
-              "teamB": "SCO",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 0.0,
-              "teamBWinProbability": 0.0,
-              "impact": 0.0
-            }
-          ],
-          "impactFixtureWindow": 1
+          "fixtureImpacts": [],
+          "nextFixtureImpacts": [],
+          "impactFixtureWindow": 0
         },
         "HEA": {
           "possible": null,
           "likely": null,
           "guaranteed": null,
-          "target_matches": 1,
+          "target_matches": 0,
           "method": "Exact all-combinations",
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 2,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 1,
-              "scenarios": 2,
+              "scenarios": 1,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             }
           ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "4ae8ce2a-71cb-47ba-a045-e5a17d3f249b",
-              "matchNo": 39,
-              "label": "M39: HEA vs SCO",
-              "teamA": "HEA",
-              "teamB": "SCO",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 0.0,
-              "teamBWinProbability": 0.0,
-              "impact": 0.0
-            }
-          ],
-          "nextFixtureImpacts": [
-            {
-              "fixtureId": "4ae8ce2a-71cb-47ba-a045-e5a17d3f249b",
-              "matchNo": 39,
-              "label": "M39: HEA vs SCO",
-              "teamA": "HEA",
-              "teamB": "SCO",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 0.0,
-              "teamBWinProbability": 0.0,
-              "impact": 0.0
-            }
-          ],
-          "impactFixtureWindow": 1
+          "fixtureImpacts": [],
+          "nextFixtureImpacts": [],
+          "impactFixtureWindow": 0
         },
         "THU": {
           "possible": null,
@@ -1101,41 +611,15 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 4,
+              "scenarios": 1,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             }
           ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "4ae8ce2a-71cb-47ba-a045-e5a17d3f249b",
-              "matchNo": 39,
-              "label": "M39: HEA vs SCO",
-              "teamA": "HEA",
-              "teamB": "SCO",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 0.0,
-              "teamBWinProbability": 0.0,
-              "impact": 0.0
-            }
-          ],
-          "nextFixtureImpacts": [
-            {
-              "fixtureId": "4ae8ce2a-71cb-47ba-a045-e5a17d3f249b",
-              "matchNo": 39,
-              "label": "M39: HEA vs SCO",
-              "teamA": "HEA",
-              "teamB": "SCO",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 0.0,
-              "teamBWinProbability": 0.0,
-              "impact": 0.0
-            }
-          ],
-          "impactFixtureWindow": 1
+          "fixtureImpacts": [],
+          "nextFixtureImpacts": [],
+          "impactFixtureWindow": 0
         },
         "STA": {
           "possible": null,
@@ -1146,93 +630,34 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 4,
+              "scenarios": 1,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             }
           ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "4ae8ce2a-71cb-47ba-a045-e5a17d3f249b",
-              "matchNo": 39,
-              "label": "M39: HEA vs SCO",
-              "teamA": "HEA",
-              "teamB": "SCO",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 0.0,
-              "teamBWinProbability": 0.0,
-              "impact": 0.0
-            }
-          ],
-          "nextFixtureImpacts": [
-            {
-              "fixtureId": "4ae8ce2a-71cb-47ba-a045-e5a17d3f249b",
-              "matchNo": 39,
-              "label": "M39: HEA vs SCO",
-              "teamA": "HEA",
-              "teamB": "SCO",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 0.0,
-              "teamBWinProbability": 0.0,
-              "impact": 0.0
-            }
-          ],
-          "impactFixtureWindow": 1
+          "fixtureImpacts": [],
+          "nextFixtureImpacts": [],
+          "impactFixtureWindow": 0
         },
         "HUR": {
           "possible": null,
           "likely": null,
           "guaranteed": null,
-          "target_matches": 1,
+          "target_matches": 0,
           "method": "Exact all-combinations",
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 2,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 1,
-              "scenarios": 2,
+              "scenarios": 1,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             }
           ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "4ae8ce2a-71cb-47ba-a045-e5a17d3f249b",
-              "matchNo": 39,
-              "label": "M39: HEA vs SCO",
-              "teamA": "HEA",
-              "teamB": "SCO",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 0.0,
-              "teamBWinProbability": 0.0,
-              "impact": 0.0
-            }
-          ],
-          "nextFixtureImpacts": [
-            {
-              "fixtureId": "4ae8ce2a-71cb-47ba-a045-e5a17d3f249b",
-              "matchNo": 39,
-              "label": "M39: HEA vs SCO",
-              "teamA": "HEA",
-              "teamB": "SCO",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 0.0,
-              "teamBWinProbability": 0.0,
-              "impact": 0.0
-            }
-          ],
-          "impactFixtureWindow": 1
+          "fixtureImpacts": [],
+          "nextFixtureImpacts": [],
+          "impactFixtureWindow": 0
         }
       }
     },
@@ -1245,26 +670,13 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 4,
+              "scenarios": 1,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
             }
           ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "4ae8ce2a-71cb-47ba-a045-e5a17d3f249b",
-              "matchNo": 39,
-              "label": "M39: HEA vs SCO",
-              "teamA": "HEA",
-              "teamB": "SCO",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 100.0,
-              "teamBWinProbability": 100.0,
-              "impact": 0.0
-            }
-          ]
+          "fixtureImpacts": []
         },
         "SCO": {
           "clearRate": 100.0,
@@ -1273,33 +685,13 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 2,
-              "probability": 100.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 100.0
-            },
-            {
-              "wins": 1,
-              "scenarios": 2,
+              "scenarios": 1,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
             }
           ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "4ae8ce2a-71cb-47ba-a045-e5a17d3f249b",
-              "matchNo": 39,
-              "label": "M39: HEA vs SCO",
-              "teamA": "HEA",
-              "teamB": "SCO",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 100.0,
-              "teamBWinProbability": 100.0,
-              "impact": 0.0
-            }
-          ]
+          "fixtureImpacts": []
         },
         "REN": {
           "clearRate": 100.0,
@@ -1308,96 +700,43 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 4,
+              "scenarios": 1,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
             }
           ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "4ae8ce2a-71cb-47ba-a045-e5a17d3f249b",
-              "matchNo": 39,
-              "label": "M39: HEA vs SCO",
-              "teamA": "HEA",
-              "teamB": "SCO",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 100.0,
-              "teamBWinProbability": 100.0,
-              "impact": 0.0
-            }
-          ]
+          "fixtureImpacts": []
         },
         "STR": {
-          "clearRate": 75.0,
+          "clearRate": 0.0,
           "possibleRate": 100.0,
-          "sharedTieAdjustedRate": 87.5,
+          "sharedTieAdjustedRate": 50.0,
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 2,
-              "probability": 75.0,
+              "scenarios": 1,
+              "probability": 50.0,
               "possibleRate": 100.0,
-              "guaranteedRate": 50.0
-            },
-            {
-              "wins": 1,
-              "scenarios": 2,
-              "probability": 100.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 100.0
+              "guaranteedRate": 0.0
             }
           ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "4ae8ce2a-71cb-47ba-a045-e5a17d3f249b",
-              "matchNo": 39,
-              "label": "M39: HEA vs SCO",
-              "teamA": "HEA",
-              "teamB": "SCO",
-              "preferredWinner": "SCO",
-              "preferredLabel": "SCO beat HEA",
-              "teamAWinProbability": 75.0,
-              "teamBWinProbability": 100.0,
-              "impact": 25.0
-            }
-          ]
+          "fixtureImpacts": []
         },
         "HEA": {
           "clearRate": 0.0,
-          "possibleRate": 25.0,
-          "sharedTieAdjustedRate": 12.5,
+          "possibleRate": 100.0,
+          "sharedTieAdjustedRate": 50.0,
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 2,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 1,
-              "scenarios": 2,
-              "probability": 25.0,
-              "possibleRate": 50.0,
+              "scenarios": 1,
+              "probability": 50.0,
+              "possibleRate": 100.0,
               "guaranteedRate": 0.0
             }
           ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "4ae8ce2a-71cb-47ba-a045-e5a17d3f249b",
-              "matchNo": 39,
-              "label": "M39: HEA vs SCO",
-              "teamA": "HEA",
-              "teamB": "SCO",
-              "preferredWinner": "HEA",
-              "preferredLabel": "HEA beat SCO",
-              "teamAWinProbability": 25.0,
-              "teamBWinProbability": 0.0,
-              "impact": 25.0
-            }
-          ]
+          "fixtureImpacts": []
         },
         "THU": {
           "clearRate": 0.0,
@@ -1406,26 +745,13 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 4,
+              "scenarios": 1,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             }
           ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "4ae8ce2a-71cb-47ba-a045-e5a17d3f249b",
-              "matchNo": 39,
-              "label": "M39: HEA vs SCO",
-              "teamA": "HEA",
-              "teamB": "SCO",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 0.0,
-              "teamBWinProbability": 0.0,
-              "impact": 0.0
-            }
-          ]
+          "fixtureImpacts": []
         },
         "STA": {
           "clearRate": 0.0,
@@ -1434,26 +760,13 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 4,
+              "scenarios": 1,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             }
           ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "4ae8ce2a-71cb-47ba-a045-e5a17d3f249b",
-              "matchNo": 39,
-              "label": "M39: HEA vs SCO",
-              "teamA": "HEA",
-              "teamB": "SCO",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 0.0,
-              "teamBWinProbability": 0.0,
-              "impact": 0.0
-            }
-          ]
+          "fixtureImpacts": []
         },
         "HUR": {
           "clearRate": 0.0,
@@ -1462,33 +775,13 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 2,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 1,
-              "scenarios": 2,
+              "scenarios": 1,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             }
           ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "4ae8ce2a-71cb-47ba-a045-e5a17d3f249b",
-              "matchNo": 39,
-              "label": "M39: HEA vs SCO",
-              "teamA": "HEA",
-              "teamB": "SCO",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 0.0,
-              "teamBWinProbability": 0.0,
-              "impact": 0.0
-            }
-          ]
+          "fixtureImpacts": []
         }
       },
       "1": {
@@ -1499,26 +792,13 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 4,
+              "scenarios": 1,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
             }
           ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "4ae8ce2a-71cb-47ba-a045-e5a17d3f249b",
-              "matchNo": 39,
-              "label": "M39: HEA vs SCO",
-              "teamA": "HEA",
-              "teamB": "SCO",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 100.0,
-              "teamBWinProbability": 100.0,
-              "impact": 0.0
-            }
-          ]
+          "fixtureImpacts": []
         },
         "SCO": {
           "clearRate": 0.0,
@@ -1527,33 +807,13 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 2,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 1,
-              "scenarios": 2,
+              "scenarios": 1,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             }
           ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "4ae8ce2a-71cb-47ba-a045-e5a17d3f249b",
-              "matchNo": 39,
-              "label": "M39: HEA vs SCO",
-              "teamA": "HEA",
-              "teamB": "SCO",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 0.0,
-              "teamBWinProbability": 0.0,
-              "impact": 0.0
-            }
-          ]
+          "fixtureImpacts": []
         },
         "REN": {
           "clearRate": 0.0,
@@ -1562,26 +822,13 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 4,
+              "scenarios": 1,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             }
           ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "4ae8ce2a-71cb-47ba-a045-e5a17d3f249b",
-              "matchNo": 39,
-              "label": "M39: HEA vs SCO",
-              "teamA": "HEA",
-              "teamB": "SCO",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 0.0,
-              "teamBWinProbability": 0.0,
-              "impact": 0.0
-            }
-          ]
+          "fixtureImpacts": []
         },
         "STR": {
           "clearRate": 0.0,
@@ -1590,33 +837,13 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 2,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 1,
-              "scenarios": 2,
+              "scenarios": 1,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             }
           ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "4ae8ce2a-71cb-47ba-a045-e5a17d3f249b",
-              "matchNo": 39,
-              "label": "M39: HEA vs SCO",
-              "teamA": "HEA",
-              "teamB": "SCO",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 0.0,
-              "teamBWinProbability": 0.0,
-              "impact": 0.0
-            }
-          ]
+          "fixtureImpacts": []
         },
         "HEA": {
           "clearRate": 0.0,
@@ -1625,33 +852,13 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 2,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 1,
-              "scenarios": 2,
+              "scenarios": 1,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             }
           ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "4ae8ce2a-71cb-47ba-a045-e5a17d3f249b",
-              "matchNo": 39,
-              "label": "M39: HEA vs SCO",
-              "teamA": "HEA",
-              "teamB": "SCO",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 0.0,
-              "teamBWinProbability": 0.0,
-              "impact": 0.0
-            }
-          ]
+          "fixtureImpacts": []
         },
         "THU": {
           "clearRate": 0.0,
@@ -1660,26 +867,13 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 4,
+              "scenarios": 1,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             }
           ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "4ae8ce2a-71cb-47ba-a045-e5a17d3f249b",
-              "matchNo": 39,
-              "label": "M39: HEA vs SCO",
-              "teamA": "HEA",
-              "teamB": "SCO",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 0.0,
-              "teamBWinProbability": 0.0,
-              "impact": 0.0
-            }
-          ]
+          "fixtureImpacts": []
         },
         "STA": {
           "clearRate": 0.0,
@@ -1688,26 +882,13 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 4,
+              "scenarios": 1,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             }
           ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "4ae8ce2a-71cb-47ba-a045-e5a17d3f249b",
-              "matchNo": 39,
-              "label": "M39: HEA vs SCO",
-              "teamA": "HEA",
-              "teamB": "SCO",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 0.0,
-              "teamBWinProbability": 0.0,
-              "impact": 0.0
-            }
-          ]
+          "fixtureImpacts": []
         },
         "HUR": {
           "clearRate": 0.0,
@@ -1716,47 +897,27 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 2,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 1,
-              "scenarios": 2,
+              "scenarios": 1,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             }
           ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "4ae8ce2a-71cb-47ba-a045-e5a17d3f249b",
-              "matchNo": 39,
-              "label": "M39: HEA vs SCO",
-              "teamA": "HEA",
-              "teamB": "SCO",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 0.0,
-              "teamBWinProbability": 0.0,
-              "impact": 0.0
-            }
-          ]
+          "fixtureImpacts": []
         }
       }
     }
   },
   "movement": {
-    "since": "2026-11-27T17:22:26Z",
+    "since": "2026-11-28T16:05:53Z",
     "tier": "top4",
     "changes": {
       "SIX": 0.0,
       "SCO": 0.0,
-      "REN": 37.5,
-      "STR": 0.0,
-      "HEA": -12.5,
-      "THU": -25.0,
+      "REN": 0.0,
+      "STR": -37.5,
+      "HEA": 37.5,
+      "THU": 0.0,
       "STA": 0.0,
       "HUR": 0.0
     }
