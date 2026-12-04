@@ -186,6 +186,23 @@ def official_adjustments(table: dict[str, dict[str, int]], official: list[dict[s
     return adjustments
 
 
+def configured_deductions(config: dict, season_label: str, teams: list[str], found: dict[str, int]) -> dict[str, int]:
+    """Deductions listed in the config for this season, for teams ESPN shows none for.
+
+    ESPN can be slow to apply a sanction (Crystal Palace's three WSL points in 2026-27);
+    once its table shows a change for the team, that change is used instead.
+    """
+    changes: dict[str, int] = {}
+    for item in config.get("deductions", ()):
+        if item.get("season") != season_label:
+            continue
+        if item["team"] not in teams:
+            raise team_sports.FeedError(f"Deduction names an unknown team: {item['team']}")
+        if item["team"] not in found:
+            changes[item["team"]] = changes.get(item["team"], 0) - int(item["points"])
+    return changes
+
+
 ESPN_STANDINGS_URL = "https://site.api.espn.com/apis/v2/sports/soccer/{code}/standings"
 
 
@@ -461,6 +478,7 @@ def build_payload(config: dict[str, Any], now: datetime, cache_dir: Path) -> dic
             adjustments = official_adjustments(table, espn_table(official_code, cache_dir))
         except (team_sports.FeedError, KeyError, IndexError, ValueError, TypeError) as exc:
             print(f"{season.payload_id}: deductions not checked ({exc})")
+    adjustments.update(configured_deductions(config, season.label, teams, adjustments))
     for team, change in adjustments.items():
         table[team]["points"] += change
         table[team]["adjustment"] = change
