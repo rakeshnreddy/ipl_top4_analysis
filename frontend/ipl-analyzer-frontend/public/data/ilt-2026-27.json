@@ -1,7 +1,7 @@
 {
   "metadata": {
     "season": "2026",
-    "generated_at": "2026-12-03T20:14:53Z",
+    "generated_at": "2026-12-05T01:58:01Z",
     "source": "CricketData",
     "source_url": "https://cricketdata.org/",
     "data_freshness_status": "warning",
@@ -125,6 +125,19 @@
       "remainingMatches": 4
     },
     {
+      "teamKey": "DV",
+      "shortName": "DV",
+      "fullName": "Desert Vipers",
+      "matches": 7,
+      "wins": 2,
+      "losses": 5,
+      "noResult": 0,
+      "points": 4,
+      "nrr": null,
+      "rank": 4,
+      "remainingMatches": 3
+    },
+    {
       "teamKey": "DUC",
       "shortName": "DUC",
       "fullName": "Dubai Capitals",
@@ -134,48 +147,24 @@
       "noResult": 0,
       "points": 4,
       "nrr": null,
-      "rank": 4,
+      "rank": 5,
       "remainingMatches": 5
     },
     {
-      "teamKey": "DV",
-      "shortName": "DV",
-      "fullName": "Desert Vipers",
+      "teamKey": "SJW",
+      "shortName": "SJW",
+      "fullName": "Sharjah Warriorz",
       "matches": 6,
       "wins": 1,
       "losses": 5,
       "noResult": 0,
       "points": 2,
       "nrr": null,
-      "rank": 5,
-      "remainingMatches": 4
-    },
-    {
-      "teamKey": "SJW",
-      "shortName": "SJW",
-      "fullName": "Sharjah Warriorz",
-      "matches": 5,
-      "wins": 1,
-      "losses": 4,
-      "noResult": 0,
-      "points": 2,
-      "nrr": null,
       "rank": 6,
-      "remainingMatches": 5
+      "remainingMatches": 4
     }
   ],
   "fixtures": [
-    {
-      "id": "3ec7bf44-b490-43b0-bc53-96ae8c800ccb",
-      "matchNo": 18,
-      "teamA": "SJW",
-      "teamB": "DV",
-      "dateTimeGMT": "2026-12-04T14:30:00Z",
-      "dateTimeLocal": null,
-      "venue": "Sharjah Cricket Stadium, Sharjah",
-      "status": "scheduled",
-      "sourceUrl": "https://api.cricapi.com/v1/series_info"
-    },
     {
       "id": "5375b756-6c8c-4750-9388-b2c1a171d8d7",
       "matchNo": 19,
@@ -183,7 +172,7 @@
       "teamB": "GG",
       "dateTimeGMT": "2026-12-05T14:30:00Z",
       "dateTimeLocal": null,
-      "venue": "Sheikh Zayed Stadium, Abu Dhabi",
+      "venue": "Zayed Cricket Stadium, Abu Dhabi",
       "status": "scheduled",
       "sourceUrl": "https://api.cricapi.com/v1/series_info"
     },
@@ -311,9 +300,9 @@
   ],
   "analysis": {
     "method": "Exact all-combinations",
-    "simulationCount": 8192,
-    "generatedAt": "2026-12-03T20:14:53Z",
-    "stateCount": 1432,
+    "simulationCount": 4096,
+    "generatedAt": "2026-12-05T01:58:01Z",
+    "stateCount": 966,
     "modelNotes": [
       "Every remaining fixture winner combination is evaluated exactly through a compressed final-state dynamic program.",
       "Future NRR movement is excluded; teams tied on points and wins share open top-N slots fractionally.",
@@ -323,163 +312,163 @@
     ],
     "overallProbabilities": {
       "MIE": {
-        "top4": 99.38,
-        "top2": 83.78,
-        "top4Clear": 98.17,
-        "top2Clear": 73.88,
-        "top4Possible": 99.99,
-        "top2Possible": 92.44
+        "top4": 99.69,
+        "top2": 84.37,
+        "top4Clear": 98.93,
+        "top2Clear": 74.8,
+        "top4Possible": 100.0,
+        "top2Possible": 92.82
       },
       "ADKR": {
-        "top4": 95.27,
-        "top2": 51.19,
-        "top4Clear": 91.05,
-        "top2Clear": 37.39,
-        "top4Possible": 98.43,
-        "top2Possible": 65.1
+        "top4": 95.8,
+        "top2": 51.66,
+        "top4Clear": 92.04,
+        "top2Clear": 37.99,
+        "top4Possible": 98.73,
+        "top2Possible": 65.58
       },
       "GG": {
-        "top4": 96.13,
-        "top2": 50.74,
-        "top4Clear": 92.37,
-        "top2Clear": 37.37,
-        "top4Possible": 98.91,
-        "top2Possible": 63.95
-      },
-      "DUC": {
-        "top4": 65.07,
-        "top2": 11.59,
-        "top4Clear": 53.15,
-        "top2Clear": 5.49,
-        "top4Possible": 76.57,
-        "top2Possible": 18.76
+        "top4": 96.31,
+        "top2": 51.13,
+        "top4Clear": 92.77,
+        "top2Clear": 37.99,
+        "top4Possible": 98.97,
+        "top2Possible": 64.26
       },
       "DV": {
-        "top4": 15.44,
-        "top2": 0.37,
-        "top4Clear": 7.69,
+        "top4": 26.56,
+        "top2": 0.73,
+        "top4Clear": 14.6,
         "top2Clear": 0.0,
-        "top4Possible": 24.1,
-        "top2Possible": 1.2
+        "top4Possible": 39.16,
+        "top2Possible": 2.39
+      },
+      "DUC": {
+        "top4": 67.2,
+        "top2": 11.74,
+        "top4Clear": 55.76,
+        "top2Clear": 5.62,
+        "top4Possible": 78.86,
+        "top2Possible": 19.09
       },
       "SJW": {
-        "top4": 28.71,
-        "top2": 2.34,
-        "top4Clear": 17.82,
-        "top2Clear": 0.66,
-        "top4Possible": 39.62,
-        "top2Possible": 4.61
+        "top4": 14.43,
+        "top2": 0.38,
+        "top4Clear": 6.49,
+        "top2Clear": 0.0,
+        "top4Possible": 23.58,
+        "top2Possible": 1.32
       }
     },
     "teamAnalysis": {
       "4": {
         "MIE": {
-          "percentage": 99.38,
+          "percentage": 99.69,
           "results_df": {
-            "M18: SJW vs DV": {
-              "Outcome": "DV beat SJW",
-              "Impact": 0.62
+            "M19: ADKR vs GG": {
+              "Outcome": "GG beat ADKR",
+              "Impact": 0.13
             }
           }
         },
         "ADKR": {
-          "percentage": 95.27,
+          "percentage": 95.8,
           "results_df": {
-            "M18: SJW vs DV": {
-              "Outcome": "DV beat SJW",
-              "Impact": 1.07
+            "M19: ADKR vs GG": {
+              "Outcome": "ADKR beat GG",
+              "Impact": 7.36
             }
           }
         },
         "GG": {
-          "percentage": 96.13,
+          "percentage": 96.31,
           "results_df": {
-            "M18: SJW vs DV": {
-              "Outcome": "DV beat SJW",
-              "Impact": 0.35
-            }
-          }
-        },
-        "DUC": {
-          "percentage": 65.07,
-          "results_df": {
-            "M18: SJW vs DV": {
-              "Outcome": "DV beat SJW",
-              "Impact": 4.26
+            "M19: ADKR vs GG": {
+              "Outcome": "GG beat ADKR",
+              "Impact": 6.62
             }
           }
         },
         "DV": {
-          "percentage": 15.44,
+          "percentage": 26.56,
           "results_df": {
-            "M18: SJW vs DV": {
-              "Outcome": "DV beat SJW",
-              "Impact": 22.24
+            "M19: ADKR vs GG": {
+              "Outcome": "ADKR beat GG",
+              "Impact": 0.09
+            }
+          }
+        },
+        "DUC": {
+          "percentage": 67.2,
+          "results_df": {
+            "M19: ADKR vs GG": {
+              "Outcome": "GG beat ADKR",
+              "Impact": 0.06
             }
           }
         },
         "SJW": {
-          "percentage": 28.71,
+          "percentage": 14.43,
           "results_df": {
-            "M18: SJW vs DV": {
-              "Outcome": "SJW beat DV",
-              "Impact": 28.55
+            "M19: ADKR vs GG": {
+              "Outcome": "GG beat ADKR",
+              "Impact": 0.65
             }
           }
         }
       },
       "2": {
         "MIE": {
-          "percentage": 83.78,
+          "percentage": 84.37,
           "results_df": {
-            "M18: SJW vs DV": {
-              "Outcome": "DV beat SJW",
-              "Impact": 1.18
+            "M19: ADKR vs GG": {
+              "Outcome": "GG beat ADKR",
+              "Impact": 0.99
             }
           }
         },
         "ADKR": {
-          "percentage": 51.19,
+          "percentage": 51.66,
           "results_df": {
-            "M18: SJW vs DV": {
-              "Outcome": "DV beat SJW",
-              "Impact": 0.92
+            "M19: ADKR vs GG": {
+              "Outcome": "ADKR beat GG",
+              "Impact": 47.52
             }
           }
         },
         "GG": {
-          "percentage": 50.74,
+          "percentage": 51.13,
           "results_df": {
-            "M18: SJW vs DV": {
-              "Outcome": "DV beat SJW",
-              "Impact": 0.78
-            }
-          }
-        },
-        "DUC": {
-          "percentage": 11.59,
-          "results_df": {
-            "M18: SJW vs DV": {
-              "Outcome": "DV beat SJW",
-              "Impact": 0.3
+            "M19: ADKR vs GG": {
+              "Outcome": "GG beat ADKR",
+              "Impact": 45.75
             }
           }
         },
         "DV": {
-          "percentage": 0.37,
+          "percentage": 0.73,
           "results_df": {
-            "M18: SJW vs DV": {
-              "Outcome": "DV beat SJW",
-              "Impact": 0.73
+            "M19: ADKR vs GG": {
+              "Outcome": "GG beat ADKR",
+              "Impact": 0.04
+            }
+          }
+        },
+        "DUC": {
+          "percentage": 11.74,
+          "results_df": {
+            "M19: ADKR vs GG": {
+              "Outcome": "GG beat ADKR",
+              "Impact": 0.63
             }
           }
         },
         "SJW": {
-          "percentage": 2.34,
+          "percentage": 0.38,
           "results_df": {
-            "M18: SJW vs DV": {
-              "Outcome": "SJW beat DV",
-              "Impact": 3.92
+            "M19: ADKR vs GG": {
+              "Outcome": "GG beat ADKR",
+              "Impact": 0.11
             }
           }
         }
@@ -496,35 +485,35 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 512,
-              "probability": 90.09,
-              "possibleRate": 99.8,
-              "guaranteedRate": 70.7
+              "scenarios": 256,
+              "probability": 95.05,
+              "possibleRate": 100.0,
+              "guaranteedRate": 82.81
             },
             {
               "wins": 1,
-              "scenarios": 2048,
+              "scenarios": 1024,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
             },
             {
               "wins": 2,
-              "scenarios": 3072,
+              "scenarios": 1536,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
             },
             {
               "wins": 3,
-              "scenarios": 2048,
+              "scenarios": 1024,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
             },
             {
               "wins": 4,
-              "scenarios": 512,
+              "scenarios": 256,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
@@ -532,30 +521,30 @@
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "3ec7bf44-b490-43b0-bc53-96ae8c800ccb",
-              "matchNo": 18,
-              "label": "M18: SJW vs DV",
-              "teamA": "SJW",
-              "teamB": "DV",
-              "preferredWinner": "DV",
-              "preferredLabel": "DV beat SJW",
-              "teamAWinProbability": 99.07,
-              "teamBWinProbability": 99.69,
-              "impact": 0.62
+              "fixtureId": "5375b756-6c8c-4750-9388-b2c1a171d8d7",
+              "matchNo": 19,
+              "label": "M19: ADKR vs GG",
+              "teamA": "ADKR",
+              "teamB": "GG",
+              "preferredWinner": "GG",
+              "preferredLabel": "GG beat ADKR",
+              "teamAWinProbability": 99.63,
+              "teamBWinProbability": 99.76,
+              "impact": 0.13
             }
           ],
           "nextFixtureImpacts": [
             {
-              "fixtureId": "3ec7bf44-b490-43b0-bc53-96ae8c800ccb",
-              "matchNo": 18,
-              "label": "M18: SJW vs DV",
-              "teamA": "SJW",
-              "teamB": "DV",
-              "preferredWinner": "DV",
-              "preferredLabel": "DV beat SJW",
-              "teamAWinProbability": 99.07,
-              "teamBWinProbability": 99.69,
-              "impact": 0.62
+              "fixtureId": "5375b756-6c8c-4750-9388-b2c1a171d8d7",
+              "matchNo": 19,
+              "label": "M19: ADKR vs GG",
+              "teamA": "ADKR",
+              "teamB": "GG",
+              "preferredWinner": "GG",
+              "preferredLabel": "GG beat ADKR",
+              "teamAWinProbability": 99.63,
+              "teamBWinProbability": 99.76,
+              "impact": 0.13
             }
           ],
           "impactFixtureWindow": 1
@@ -569,35 +558,35 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 512,
-              "probability": 42.9,
-              "possibleRate": 75.0,
-              "guaranteedRate": 13.28
+              "scenarios": 256,
+              "probability": 45.18,
+              "possibleRate": 79.69,
+              "guaranteedRate": 14.06
             },
             {
               "wins": 1,
-              "scenarios": 2048,
-              "probability": 95.35,
-              "possibleRate": 99.95,
-              "guaranteedRate": 85.89
+              "scenarios": 1024,
+              "probability": 96.92,
+              "possibleRate": 100.0,
+              "guaranteedRate": 89.65
             },
             {
               "wins": 2,
-              "scenarios": 3072,
+              "scenarios": 1536,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
             },
             {
               "wins": 3,
-              "scenarios": 2048,
+              "scenarios": 1024,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
             },
             {
               "wins": 4,
-              "scenarios": 512,
+              "scenarios": 256,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
@@ -605,30 +594,30 @@
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "3ec7bf44-b490-43b0-bc53-96ae8c800ccb",
-              "matchNo": 18,
-              "label": "M18: SJW vs DV",
-              "teamA": "SJW",
-              "teamB": "DV",
-              "preferredWinner": "DV",
-              "preferredLabel": "DV beat SJW",
-              "teamAWinProbability": 94.73,
-              "teamBWinProbability": 95.8,
-              "impact": 1.07
+              "fixtureId": "5375b756-6c8c-4750-9388-b2c1a171d8d7",
+              "matchNo": 19,
+              "label": "M19: ADKR vs GG",
+              "teamA": "ADKR",
+              "teamB": "GG",
+              "preferredWinner": "ADKR",
+              "preferredLabel": "ADKR beat GG",
+              "teamAWinProbability": 99.49,
+              "teamBWinProbability": 92.12,
+              "impact": 7.36
             }
           ],
           "nextFixtureImpacts": [
             {
-              "fixtureId": "3ec7bf44-b490-43b0-bc53-96ae8c800ccb",
-              "matchNo": 18,
-              "label": "M18: SJW vs DV",
-              "teamA": "SJW",
-              "teamB": "DV",
-              "preferredWinner": "DV",
-              "preferredLabel": "DV beat SJW",
-              "teamAWinProbability": 94.73,
-              "teamBWinProbability": 95.8,
-              "impact": 1.07
+              "fixtureId": "5375b756-6c8c-4750-9388-b2c1a171d8d7",
+              "matchNo": 19,
+              "label": "M19: ADKR vs GG",
+              "teamA": "ADKR",
+              "teamB": "GG",
+              "preferredWinner": "ADKR",
+              "preferredLabel": "ADKR beat GG",
+              "teamAWinProbability": 99.49,
+              "teamBWinProbability": 92.12,
+              "impact": 7.36
             }
           ],
           "impactFixtureWindow": 1
@@ -642,35 +631,35 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 512,
-              "probability": 53.09,
-              "possibleRate": 82.81,
-              "guaranteedRate": 23.44
+              "scenarios": 256,
+              "probability": 51.69,
+              "possibleRate": 83.59,
+              "guaranteedRate": 20.31
             },
             {
               "wins": 1,
-              "scenarios": 2048,
-              "probability": 96.26,
-              "possibleRate": 99.95,
-              "guaranteedRate": 88.62
+              "scenarios": 1024,
+              "probability": 97.31,
+              "possibleRate": 100.0,
+              "guaranteedRate": 91.02
             },
             {
               "wins": 2,
-              "scenarios": 3072,
+              "scenarios": 1536,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
             },
             {
               "wins": 3,
-              "scenarios": 2048,
+              "scenarios": 1024,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
             },
             {
               "wins": 4,
-              "scenarios": 512,
+              "scenarios": 256,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
@@ -678,30 +667,96 @@
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "3ec7bf44-b490-43b0-bc53-96ae8c800ccb",
-              "matchNo": 18,
-              "label": "M18: SJW vs DV",
-              "teamA": "SJW",
-              "teamB": "DV",
-              "preferredWinner": "DV",
-              "preferredLabel": "DV beat SJW",
-              "teamAWinProbability": 95.96,
-              "teamBWinProbability": 96.31,
-              "impact": 0.35
+              "fixtureId": "5375b756-6c8c-4750-9388-b2c1a171d8d7",
+              "matchNo": 19,
+              "label": "M19: ADKR vs GG",
+              "teamA": "ADKR",
+              "teamB": "GG",
+              "preferredWinner": "GG",
+              "preferredLabel": "GG beat ADKR",
+              "teamAWinProbability": 93.0,
+              "teamBWinProbability": 99.62,
+              "impact": 6.62
             }
           ],
           "nextFixtureImpacts": [
             {
-              "fixtureId": "3ec7bf44-b490-43b0-bc53-96ae8c800ccb",
-              "matchNo": 18,
-              "label": "M18: SJW vs DV",
-              "teamA": "SJW",
-              "teamB": "DV",
-              "preferredWinner": "DV",
-              "preferredLabel": "DV beat SJW",
-              "teamAWinProbability": 95.96,
-              "teamBWinProbability": 96.31,
-              "impact": 0.35
+              "fixtureId": "5375b756-6c8c-4750-9388-b2c1a171d8d7",
+              "matchNo": 19,
+              "label": "M19: ADKR vs GG",
+              "teamA": "ADKR",
+              "teamB": "GG",
+              "preferredWinner": "GG",
+              "preferredLabel": "GG beat ADKR",
+              "teamAWinProbability": 93.0,
+              "teamBWinProbability": 99.62,
+              "impact": 6.62
+            }
+          ],
+          "impactFixtureWindow": 1
+        },
+        "DV": {
+          "possible": 1,
+          "likely": 3,
+          "guaranteed": null,
+          "target_matches": 3,
+          "method": "Exact all-combinations",
+          "ownWinBuckets": [
+            {
+              "wins": 0,
+              "scenarios": 512,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 1,
+              "scenarios": 1536,
+              "probability": 3.39,
+              "possibleRate": 8.07,
+              "guaranteedRate": 0.26
+            },
+            {
+              "wins": 2,
+              "scenarios": 1536,
+              "probability": 36.59,
+              "possibleRate": 63.02,
+              "guaranteedRate": 13.02
+            },
+            {
+              "wins": 3,
+              "scenarios": 512,
+              "probability": 92.59,
+              "possibleRate": 100.0,
+              "guaranteedRate": 76.95
+            }
+          ],
+          "fixtureImpacts": [
+            {
+              "fixtureId": "5375b756-6c8c-4750-9388-b2c1a171d8d7",
+              "matchNo": 19,
+              "label": "M19: ADKR vs GG",
+              "teamA": "ADKR",
+              "teamB": "GG",
+              "preferredWinner": "ADKR",
+              "preferredLabel": "ADKR beat GG",
+              "teamAWinProbability": 26.61,
+              "teamBWinProbability": 26.52,
+              "impact": 0.09
+            }
+          ],
+          "nextFixtureImpacts": [
+            {
+              "fixtureId": "5375b756-6c8c-4750-9388-b2c1a171d8d7",
+              "matchNo": 19,
+              "label": "M19: ADKR vs GG",
+              "teamA": "ADKR",
+              "teamB": "GG",
+              "preferredWinner": "ADKR",
+              "preferredLabel": "ADKR beat GG",
+              "teamAWinProbability": 26.61,
+              "teamBWinProbability": 26.52,
+              "impact": 0.09
             }
           ],
           "impactFixtureWindow": 1
@@ -715,42 +770,42 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 256,
+              "scenarios": 128,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 1,
-              "scenarios": 1280,
-              "probability": 7.45,
-              "possibleRate": 17.5,
+              "scenarios": 640,
+              "probability": 8.13,
+              "possibleRate": 19.38,
               "guaranteedRate": 0.62
             },
             {
               "wins": 2,
-              "scenarios": 2560,
-              "probability": 50.01,
-              "possibleRate": 76.41,
-              "guaranteedRate": 25.47
+              "scenarios": 1280,
+              "probability": 54.09,
+              "possibleRate": 82.66,
+              "guaranteedRate": 28.12
             },
             {
               "wins": 3,
-              "scenarios": 2560,
-              "probability": 94.49,
-              "possibleRate": 99.88,
-              "guaranteedRate": 84.3
+              "scenarios": 1280,
+              "probability": 96.89,
+              "possibleRate": 100.0,
+              "guaranteedRate": 90.0
             },
             {
               "wins": 4,
-              "scenarios": 1280,
+              "scenarios": 640,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
             },
             {
               "wins": 5,
-              "scenarios": 256,
+              "scenarios": 128,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
@@ -758,35 +813,35 @@
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "3ec7bf44-b490-43b0-bc53-96ae8c800ccb",
-              "matchNo": 18,
-              "label": "M18: SJW vs DV",
-              "teamA": "SJW",
-              "teamB": "DV",
-              "preferredWinner": "DV",
-              "preferredLabel": "DV beat SJW",
-              "teamAWinProbability": 62.94,
-              "teamBWinProbability": 67.2,
-              "impact": 4.26
+              "fixtureId": "5375b756-6c8c-4750-9388-b2c1a171d8d7",
+              "matchNo": 19,
+              "label": "M19: ADKR vs GG",
+              "teamA": "ADKR",
+              "teamB": "GG",
+              "preferredWinner": "GG",
+              "preferredLabel": "GG beat ADKR",
+              "teamAWinProbability": 67.17,
+              "teamBWinProbability": 67.23,
+              "impact": 0.06
             }
           ],
           "nextFixtureImpacts": [
             {
-              "fixtureId": "3ec7bf44-b490-43b0-bc53-96ae8c800ccb",
-              "matchNo": 18,
-              "label": "M18: SJW vs DV",
-              "teamA": "SJW",
-              "teamB": "DV",
-              "preferredWinner": "DV",
-              "preferredLabel": "DV beat SJW",
-              "teamAWinProbability": 62.94,
-              "teamBWinProbability": 67.2,
-              "impact": 4.26
+              "fixtureId": "5375b756-6c8c-4750-9388-b2c1a171d8d7",
+              "matchNo": 19,
+              "label": "M19: ADKR vs GG",
+              "teamA": "ADKR",
+              "teamB": "GG",
+              "preferredWinner": "GG",
+              "preferredLabel": "GG beat ADKR",
+              "teamAWinProbability": 67.17,
+              "teamBWinProbability": 67.23,
+              "impact": 0.06
             }
           ],
           "impactFixtureWindow": 1
         },
-        "DV": {
+        "SJW": {
           "possible": 2,
           "likely": 4,
           "guaranteed": null,
@@ -795,146 +850,66 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 512,
+              "scenarios": 256,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 1,
-              "scenarios": 2048,
+              "scenarios": 1024,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 2,
-              "scenarios": 3072,
-              "probability": 2.52,
+              "scenarios": 1536,
+              "probability": 2.34,
               "possibleRate": 6.25,
-              "guaranteedRate": 0.13
+              "guaranteedRate": 0.0
             },
             {
               "wins": 3,
-              "scenarios": 2048,
-              "probability": 34.86,
-              "possibleRate": 62.01,
-              "guaranteedRate": 11.33
+              "scenarios": 1024,
+              "probability": 31.61,
+              "possibleRate": 59.96,
+              "guaranteedRate": 8.59
             },
             {
               "wins": 4,
-              "scenarios": 512,
-              "probability": 92.59,
+              "scenarios": 256,
+              "probability": 90.43,
               "possibleRate": 100.0,
-              "guaranteedRate": 76.95
+              "guaranteedRate": 69.53
             }
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "3ec7bf44-b490-43b0-bc53-96ae8c800ccb",
-              "matchNo": 18,
-              "label": "M18: SJW vs DV",
-              "teamA": "SJW",
-              "teamB": "DV",
-              "preferredWinner": "DV",
-              "preferredLabel": "DV beat SJW",
-              "teamAWinProbability": 4.33,
-              "teamBWinProbability": 26.56,
-              "impact": 22.24
+              "fixtureId": "5375b756-6c8c-4750-9388-b2c1a171d8d7",
+              "matchNo": 19,
+              "label": "M19: ADKR vs GG",
+              "teamA": "ADKR",
+              "teamB": "GG",
+              "preferredWinner": "GG",
+              "preferredLabel": "GG beat ADKR",
+              "teamAWinProbability": 14.11,
+              "teamBWinProbability": 14.76,
+              "impact": 0.65
             }
           ],
           "nextFixtureImpacts": [
             {
-              "fixtureId": "3ec7bf44-b490-43b0-bc53-96ae8c800ccb",
-              "matchNo": 18,
-              "label": "M18: SJW vs DV",
-              "teamA": "SJW",
-              "teamB": "DV",
-              "preferredWinner": "DV",
-              "preferredLabel": "DV beat SJW",
-              "teamAWinProbability": 4.33,
-              "teamBWinProbability": 26.56,
-              "impact": 22.24
-            }
-          ],
-          "impactFixtureWindow": 1
-        },
-        "SJW": {
-          "possible": 2,
-          "likely": 4,
-          "guaranteed": 5,
-          "target_matches": 5,
-          "method": "Exact all-combinations",
-          "ownWinBuckets": [
-            {
-              "wins": 0,
-              "scenarios": 256,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 1,
-              "scenarios": 1280,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 2,
-              "scenarios": 2560,
-              "probability": 3.1,
-              "possibleRate": 7.66,
-              "guaranteedRate": 0.16
-            },
-            {
-              "wins": 3,
-              "scenarios": 2560,
-              "probability": 34.47,
-              "possibleRate": 59.38,
-              "guaranteedRate": 12.34
-            },
-            {
-              "wins": 4,
-              "scenarios": 1280,
-              "probability": 88.57,
-              "possibleRate": 99.53,
-              "guaranteedRate": 69.06
-            },
-            {
-              "wins": 5,
-              "scenarios": 256,
-              "probability": 100.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 100.0
-            }
-          ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "3ec7bf44-b490-43b0-bc53-96ae8c800ccb",
-              "matchNo": 18,
-              "label": "M18: SJW vs DV",
-              "teamA": "SJW",
-              "teamB": "DV",
-              "preferredWinner": "SJW",
-              "preferredLabel": "SJW beat DV",
-              "teamAWinProbability": 42.98,
-              "teamBWinProbability": 14.43,
-              "impact": 28.55
-            }
-          ],
-          "nextFixtureImpacts": [
-            {
-              "fixtureId": "3ec7bf44-b490-43b0-bc53-96ae8c800ccb",
-              "matchNo": 18,
-              "label": "M18: SJW vs DV",
-              "teamA": "SJW",
-              "teamB": "DV",
-              "preferredWinner": "SJW",
-              "preferredLabel": "SJW beat DV",
-              "teamAWinProbability": 42.98,
-              "teamBWinProbability": 14.43,
-              "impact": 28.55
+              "fixtureId": "5375b756-6c8c-4750-9388-b2c1a171d8d7",
+              "matchNo": 19,
+              "label": "M19: ADKR vs GG",
+              "teamA": "ADKR",
+              "teamB": "GG",
+              "preferredWinner": "GG",
+              "preferredLabel": "GG beat ADKR",
+              "teamAWinProbability": 14.11,
+              "teamBWinProbability": 14.76,
+              "impact": 0.65
             }
           ],
           "impactFixtureWindow": 1
@@ -950,35 +925,35 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 512,
-              "probability": 5.71,
-              "possibleRate": 18.95,
+              "scenarios": 256,
+              "probability": 7.81,
+              "possibleRate": 25.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 1,
-              "scenarios": 2048,
-              "probability": 62.52,
+              "scenarios": 1024,
+              "probability": 64.36,
               "possibleRate": 90.04,
-              "guaranteedRate": 30.86
+              "guaranteedRate": 34.57
             },
             {
               "wins": 2,
-              "scenarios": 3072,
+              "scenarios": 1536,
               "probability": 97.44,
               "possibleRate": 100.0,
               "guaranteedRate": 93.1
             },
             {
               "wins": 3,
-              "scenarios": 2048,
+              "scenarios": 1024,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
             },
             {
               "wins": 4,
-              "scenarios": 512,
+              "scenarios": 256,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
@@ -986,30 +961,30 @@
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "3ec7bf44-b490-43b0-bc53-96ae8c800ccb",
-              "matchNo": 18,
-              "label": "M18: SJW vs DV",
-              "teamA": "SJW",
-              "teamB": "DV",
-              "preferredWinner": "DV",
-              "preferredLabel": "DV beat SJW",
-              "teamAWinProbability": 83.18,
-              "teamBWinProbability": 84.37,
-              "impact": 1.18
+              "fixtureId": "5375b756-6c8c-4750-9388-b2c1a171d8d7",
+              "matchNo": 19,
+              "label": "M19: ADKR vs GG",
+              "teamA": "ADKR",
+              "teamB": "GG",
+              "preferredWinner": "GG",
+              "preferredLabel": "GG beat ADKR",
+              "teamAWinProbability": 83.87,
+              "teamBWinProbability": 84.86,
+              "impact": 0.99
             }
           ],
           "nextFixtureImpacts": [
             {
-              "fixtureId": "3ec7bf44-b490-43b0-bc53-96ae8c800ccb",
-              "matchNo": 18,
-              "label": "M18: SJW vs DV",
-              "teamA": "SJW",
-              "teamB": "DV",
-              "preferredWinner": "DV",
-              "preferredLabel": "DV beat SJW",
-              "teamAWinProbability": 83.18,
-              "teamBWinProbability": 84.37,
-              "impact": 1.18
+              "fixtureId": "5375b756-6c8c-4750-9388-b2c1a171d8d7",
+              "matchNo": 19,
+              "label": "M19: ADKR vs GG",
+              "teamA": "ADKR",
+              "teamB": "GG",
+              "preferredWinner": "GG",
+              "preferredLabel": "GG beat ADKR",
+              "teamAWinProbability": 83.87,
+              "teamBWinProbability": 84.86,
+              "impact": 0.99
             }
           ],
           "impactFixtureWindow": 1
@@ -1023,35 +998,35 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 512,
+              "scenarios": 256,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 1,
-              "scenarios": 2048,
-              "probability": 5.11,
-              "possibleRate": 15.28,
-              "guaranteedRate": 0.05
+              "scenarios": 1024,
+              "probability": 5.62,
+              "possibleRate": 17.19,
+              "guaranteedRate": 0.0
             },
             {
               "wins": 2,
-              "scenarios": 3072,
-              "probability": 53.36,
+              "scenarios": 1536,
+              "probability": 54.25,
               "possibleRate": 80.34,
-              "guaranteedRate": 24.93
+              "guaranteedRate": 26.56
             },
             {
               "wins": 3,
-              "scenarios": 2048,
+              "scenarios": 1024,
               "probability": 94.63,
               "possibleRate": 99.61,
               "guaranteedRate": 87.11
             },
             {
               "wins": 4,
-              "scenarios": 512,
+              "scenarios": 256,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
@@ -1059,30 +1034,30 @@
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "3ec7bf44-b490-43b0-bc53-96ae8c800ccb",
-              "matchNo": 18,
-              "label": "M18: SJW vs DV",
-              "teamA": "SJW",
-              "teamB": "DV",
-              "preferredWinner": "DV",
-              "preferredLabel": "DV beat SJW",
-              "teamAWinProbability": 50.73,
-              "teamBWinProbability": 51.66,
-              "impact": 0.92
+              "fixtureId": "5375b756-6c8c-4750-9388-b2c1a171d8d7",
+              "matchNo": 19,
+              "label": "M19: ADKR vs GG",
+              "teamA": "ADKR",
+              "teamB": "GG",
+              "preferredWinner": "ADKR",
+              "preferredLabel": "ADKR beat GG",
+              "teamAWinProbability": 75.42,
+              "teamBWinProbability": 27.9,
+              "impact": 47.52
             }
           ],
           "nextFixtureImpacts": [
             {
-              "fixtureId": "3ec7bf44-b490-43b0-bc53-96ae8c800ccb",
-              "matchNo": 18,
-              "label": "M18: SJW vs DV",
-              "teamA": "SJW",
-              "teamB": "DV",
-              "preferredWinner": "DV",
-              "preferredLabel": "DV beat SJW",
-              "teamAWinProbability": 50.73,
-              "teamBWinProbability": 51.66,
-              "impact": 0.92
+              "fixtureId": "5375b756-6c8c-4750-9388-b2c1a171d8d7",
+              "matchNo": 19,
+              "label": "M19: ADKR vs GG",
+              "teamA": "ADKR",
+              "teamB": "GG",
+              "preferredWinner": "ADKR",
+              "preferredLabel": "ADKR beat GG",
+              "teamAWinProbability": 75.42,
+              "teamBWinProbability": 27.9,
+              "impact": 47.52
             }
           ],
           "impactFixtureWindow": 1
@@ -1096,35 +1071,35 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 512,
+              "scenarios": 256,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 1,
-              "scenarios": 2048,
-              "probability": 4.68,
-              "possibleRate": 13.82,
-              "guaranteedRate": 0.05
+              "scenarios": 1024,
+              "probability": 4.96,
+              "possibleRate": 15.04,
+              "guaranteedRate": 0.0
             },
             {
               "wins": 2,
-              "scenarios": 3072,
-              "probability": 52.32,
+              "scenarios": 1536,
+              "probability": 53.17,
               "possibleRate": 78.26,
-              "guaranteedRate": 24.61
+              "guaranteedRate": 26.3
             },
             {
               "wins": 3,
-              "scenarios": 2048,
+              "scenarios": 1024,
               "probability": 94.79,
               "possibleRate": 99.61,
               "guaranteedRate": 87.5
             },
             {
               "wins": 4,
-              "scenarios": 512,
+              "scenarios": 256,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
@@ -1132,30 +1107,96 @@
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "3ec7bf44-b490-43b0-bc53-96ae8c800ccb",
-              "matchNo": 18,
-              "label": "M18: SJW vs DV",
-              "teamA": "SJW",
-              "teamB": "DV",
-              "preferredWinner": "DV",
-              "preferredLabel": "DV beat SJW",
-              "teamAWinProbability": 50.35,
-              "teamBWinProbability": 51.13,
-              "impact": 0.78
+              "fixtureId": "5375b756-6c8c-4750-9388-b2c1a171d8d7",
+              "matchNo": 19,
+              "label": "M19: ADKR vs GG",
+              "teamA": "ADKR",
+              "teamB": "GG",
+              "preferredWinner": "GG",
+              "preferredLabel": "GG beat ADKR",
+              "teamAWinProbability": 28.25,
+              "teamBWinProbability": 74.0,
+              "impact": 45.75
             }
           ],
           "nextFixtureImpacts": [
             {
-              "fixtureId": "3ec7bf44-b490-43b0-bc53-96ae8c800ccb",
-              "matchNo": 18,
-              "label": "M18: SJW vs DV",
-              "teamA": "SJW",
-              "teamB": "DV",
-              "preferredWinner": "DV",
-              "preferredLabel": "DV beat SJW",
-              "teamAWinProbability": 50.35,
-              "teamBWinProbability": 51.13,
-              "impact": 0.78
+              "fixtureId": "5375b756-6c8c-4750-9388-b2c1a171d8d7",
+              "matchNo": 19,
+              "label": "M19: ADKR vs GG",
+              "teamA": "ADKR",
+              "teamB": "GG",
+              "preferredWinner": "GG",
+              "preferredLabel": "GG beat ADKR",
+              "teamAWinProbability": 28.25,
+              "teamBWinProbability": 74.0,
+              "impact": 45.75
+            }
+          ],
+          "impactFixtureWindow": 1
+        },
+        "DV": {
+          "possible": 3,
+          "likely": null,
+          "guaranteed": null,
+          "target_matches": 3,
+          "method": "Exact all-combinations",
+          "ownWinBuckets": [
+            {
+              "wins": 0,
+              "scenarios": 512,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 1,
+              "scenarios": 1536,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 2,
+              "scenarios": 1536,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 3,
+              "scenarios": 512,
+              "probability": 5.88,
+              "possibleRate": 19.14,
+              "guaranteedRate": 0.0
+            }
+          ],
+          "fixtureImpacts": [
+            {
+              "fixtureId": "5375b756-6c8c-4750-9388-b2c1a171d8d7",
+              "matchNo": 19,
+              "label": "M19: ADKR vs GG",
+              "teamA": "ADKR",
+              "teamB": "GG",
+              "preferredWinner": "GG",
+              "preferredLabel": "GG beat ADKR",
+              "teamAWinProbability": 0.72,
+              "teamBWinProbability": 0.75,
+              "impact": 0.04
+            }
+          ],
+          "nextFixtureImpacts": [
+            {
+              "fixtureId": "5375b756-6c8c-4750-9388-b2c1a171d8d7",
+              "matchNo": 19,
+              "label": "M19: ADKR vs GG",
+              "teamA": "ADKR",
+              "teamB": "GG",
+              "preferredWinner": "GG",
+              "preferredLabel": "GG beat ADKR",
+              "teamAWinProbability": 0.72,
+              "teamBWinProbability": 0.75,
+              "impact": 0.04
             }
           ],
           "impactFixtureWindow": 1
@@ -1169,42 +1210,42 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 256,
+              "scenarios": 128,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 1,
-              "scenarios": 1280,
+              "scenarios": 640,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 2,
-              "scenarios": 2560,
+              "scenarios": 1280,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 3,
-              "scenarios": 2560,
-              "probability": 2.99,
-              "possibleRate": 9.57,
+              "scenarios": 1280,
+              "probability": 3.29,
+              "possibleRate": 10.62,
               "guaranteedRate": 0.0
             },
             {
               "wins": 4,
-              "scenarios": 1280,
-              "probability": 48.87,
+              "scenarios": 640,
+              "probability": 49.22,
               "possibleRate": 80.94,
-              "guaranteedRate": 17.03
+              "guaranteedRate": 17.81
             },
             {
               "wins": 5,
-              "scenarios": 256,
+              "scenarios": 128,
               "probability": 96.61,
               "possibleRate": 100.0,
               "guaranteedRate": 90.62
@@ -1212,35 +1253,35 @@
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "3ec7bf44-b490-43b0-bc53-96ae8c800ccb",
-              "matchNo": 18,
-              "label": "M18: SJW vs DV",
-              "teamA": "SJW",
-              "teamB": "DV",
-              "preferredWinner": "DV",
-              "preferredLabel": "DV beat SJW",
-              "teamAWinProbability": 11.44,
-              "teamBWinProbability": 11.74,
-              "impact": 0.3
+              "fixtureId": "5375b756-6c8c-4750-9388-b2c1a171d8d7",
+              "matchNo": 19,
+              "label": "M19: ADKR vs GG",
+              "teamA": "ADKR",
+              "teamB": "GG",
+              "preferredWinner": "GG",
+              "preferredLabel": "GG beat ADKR",
+              "teamAWinProbability": 11.43,
+              "teamBWinProbability": 12.05,
+              "impact": 0.63
             }
           ],
           "nextFixtureImpacts": [
             {
-              "fixtureId": "3ec7bf44-b490-43b0-bc53-96ae8c800ccb",
-              "matchNo": 18,
-              "label": "M18: SJW vs DV",
-              "teamA": "SJW",
-              "teamB": "DV",
-              "preferredWinner": "DV",
-              "preferredLabel": "DV beat SJW",
-              "teamAWinProbability": 11.44,
-              "teamBWinProbability": 11.74,
-              "impact": 0.3
+              "fixtureId": "5375b756-6c8c-4750-9388-b2c1a171d8d7",
+              "matchNo": 19,
+              "label": "M19: ADKR vs GG",
+              "teamA": "ADKR",
+              "teamB": "GG",
+              "preferredWinner": "GG",
+              "preferredLabel": "GG beat ADKR",
+              "teamAWinProbability": 11.43,
+              "teamBWinProbability": 12.05,
+              "impact": 0.63
             }
           ],
           "impactFixtureWindow": 1
         },
-        "DV": {
+        "SJW": {
           "possible": 4,
           "likely": null,
           "guaranteed": null,
@@ -1249,79 +1290,6 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 512,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 1,
-              "scenarios": 2048,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 2,
-              "scenarios": 3072,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 3,
-              "scenarios": 2048,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 4,
-              "scenarios": 512,
-              "probability": 5.88,
-              "possibleRate": 19.14,
-              "guaranteedRate": 0.0
-            }
-          ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "3ec7bf44-b490-43b0-bc53-96ae8c800ccb",
-              "matchNo": 18,
-              "label": "M18: SJW vs DV",
-              "teamA": "SJW",
-              "teamB": "DV",
-              "preferredWinner": "DV",
-              "preferredLabel": "DV beat SJW",
-              "teamAWinProbability": 0.0,
-              "teamBWinProbability": 0.73,
-              "impact": 0.73
-            }
-          ],
-          "nextFixtureImpacts": [
-            {
-              "fixtureId": "3ec7bf44-b490-43b0-bc53-96ae8c800ccb",
-              "matchNo": 18,
-              "label": "M18: SJW vs DV",
-              "teamA": "SJW",
-              "teamB": "DV",
-              "preferredWinner": "DV",
-              "preferredLabel": "DV beat SJW",
-              "teamAWinProbability": 0.0,
-              "teamBWinProbability": 0.73,
-              "impact": 0.73
-            }
-          ],
-          "impactFixtureWindow": 1
-        },
-        "SJW": {
-          "possible": 4,
-          "likely": 5,
-          "guaranteed": null,
-          "target_matches": 5,
-          "method": "Exact all-combinations",
-          "ownWinBuckets": [
-            {
-              "wins": 0,
               "scenarios": 256,
               "probability": 0.0,
               "possibleRate": 0.0,
@@ -1329,66 +1297,59 @@
             },
             {
               "wins": 1,
-              "scenarios": 1280,
+              "scenarios": 1024,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 2,
-              "scenarios": 2560,
+              "scenarios": 1536,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 3,
-              "scenarios": 2560,
+              "scenarios": 1024,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 4,
-              "scenarios": 1280,
-              "probability": 3.26,
-              "possibleRate": 11.09,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 5,
               "scenarios": 256,
-              "probability": 58.53,
-              "possibleRate": 92.19,
-              "guaranteedRate": 21.09
+              "probability": 6.05,
+              "possibleRate": 21.09,
+              "guaranteedRate": 0.0
             }
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "3ec7bf44-b490-43b0-bc53-96ae8c800ccb",
-              "matchNo": 18,
-              "label": "M18: SJW vs DV",
-              "teamA": "SJW",
-              "teamB": "DV",
-              "preferredWinner": "SJW",
-              "preferredLabel": "SJW beat DV",
-              "teamAWinProbability": 4.3,
-              "teamBWinProbability": 0.38,
-              "impact": 3.92
+              "fixtureId": "5375b756-6c8c-4750-9388-b2c1a171d8d7",
+              "matchNo": 19,
+              "label": "M19: ADKR vs GG",
+              "teamA": "ADKR",
+              "teamB": "GG",
+              "preferredWinner": "GG",
+              "preferredLabel": "GG beat ADKR",
+              "teamAWinProbability": 0.32,
+              "teamBWinProbability": 0.44,
+              "impact": 0.11
             }
           ],
           "nextFixtureImpacts": [
             {
-              "fixtureId": "3ec7bf44-b490-43b0-bc53-96ae8c800ccb",
-              "matchNo": 18,
-              "label": "M18: SJW vs DV",
-              "teamA": "SJW",
-              "teamB": "DV",
-              "preferredWinner": "SJW",
-              "preferredLabel": "SJW beat DV",
-              "teamAWinProbability": 4.3,
-              "teamBWinProbability": 0.38,
-              "impact": 3.92
+              "fixtureId": "5375b756-6c8c-4750-9388-b2c1a171d8d7",
+              "matchNo": 19,
+              "label": "M19: ADKR vs GG",
+              "teamA": "ADKR",
+              "teamB": "GG",
+              "preferredWinner": "GG",
+              "preferredLabel": "GG beat ADKR",
+              "teamAWinProbability": 0.32,
+              "teamBWinProbability": 0.44,
+              "impact": 0.11
             }
           ],
           "impactFixtureWindow": 1
@@ -1398,41 +1359,41 @@
     "scenarioBreakdown": {
       "4": {
         "MIE": {
-          "clearRate": 98.17,
-          "possibleRate": 99.99,
-          "sharedTieAdjustedRate": 99.38,
+          "clearRate": 98.93,
+          "possibleRate": 100.0,
+          "sharedTieAdjustedRate": 99.69,
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 512,
-              "probability": 90.09,
-              "possibleRate": 99.8,
-              "guaranteedRate": 70.7
+              "scenarios": 256,
+              "probability": 95.05,
+              "possibleRate": 100.0,
+              "guaranteedRate": 82.81
             },
             {
               "wins": 1,
-              "scenarios": 2048,
+              "scenarios": 1024,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
             },
             {
               "wins": 2,
-              "scenarios": 3072,
+              "scenarios": 1536,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
             },
             {
               "wins": 3,
-              "scenarios": 2048,
+              "scenarios": 1024,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
             },
             {
               "wins": 4,
-              "scenarios": 512,
+              "scenarios": 256,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
@@ -1440,55 +1401,55 @@
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "3ec7bf44-b490-43b0-bc53-96ae8c800ccb",
-              "matchNo": 18,
-              "label": "M18: SJW vs DV",
-              "teamA": "SJW",
-              "teamB": "DV",
-              "preferredWinner": "DV",
-              "preferredLabel": "DV beat SJW",
-              "teamAWinProbability": 99.07,
-              "teamBWinProbability": 99.69,
-              "impact": 0.62
+              "fixtureId": "5375b756-6c8c-4750-9388-b2c1a171d8d7",
+              "matchNo": 19,
+              "label": "M19: ADKR vs GG",
+              "teamA": "ADKR",
+              "teamB": "GG",
+              "preferredWinner": "GG",
+              "preferredLabel": "GG beat ADKR",
+              "teamAWinProbability": 99.63,
+              "teamBWinProbability": 99.76,
+              "impact": 0.13
             }
           ]
         },
         "ADKR": {
-          "clearRate": 91.05,
-          "possibleRate": 98.43,
-          "sharedTieAdjustedRate": 95.27,
+          "clearRate": 92.04,
+          "possibleRate": 98.73,
+          "sharedTieAdjustedRate": 95.8,
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 512,
-              "probability": 42.9,
-              "possibleRate": 75.0,
-              "guaranteedRate": 13.28
+              "scenarios": 256,
+              "probability": 45.18,
+              "possibleRate": 79.69,
+              "guaranteedRate": 14.06
             },
             {
               "wins": 1,
-              "scenarios": 2048,
-              "probability": 95.35,
-              "possibleRate": 99.95,
-              "guaranteedRate": 85.89
+              "scenarios": 1024,
+              "probability": 96.92,
+              "possibleRate": 100.0,
+              "guaranteedRate": 89.65
             },
             {
               "wins": 2,
-              "scenarios": 3072,
+              "scenarios": 1536,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
             },
             {
               "wins": 3,
-              "scenarios": 2048,
+              "scenarios": 1024,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
             },
             {
               "wins": 4,
-              "scenarios": 512,
+              "scenarios": 256,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
@@ -1496,117 +1457,54 @@
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "3ec7bf44-b490-43b0-bc53-96ae8c800ccb",
-              "matchNo": 18,
-              "label": "M18: SJW vs DV",
-              "teamA": "SJW",
-              "teamB": "DV",
-              "preferredWinner": "DV",
-              "preferredLabel": "DV beat SJW",
-              "teamAWinProbability": 94.73,
-              "teamBWinProbability": 95.8,
-              "impact": 1.07
+              "fixtureId": "5375b756-6c8c-4750-9388-b2c1a171d8d7",
+              "matchNo": 19,
+              "label": "M19: ADKR vs GG",
+              "teamA": "ADKR",
+              "teamB": "GG",
+              "preferredWinner": "ADKR",
+              "preferredLabel": "ADKR beat GG",
+              "teamAWinProbability": 99.49,
+              "teamBWinProbability": 92.12,
+              "impact": 7.36
             }
           ]
         },
         "GG": {
-          "clearRate": 92.37,
-          "possibleRate": 98.91,
-          "sharedTieAdjustedRate": 96.13,
-          "ownWinBuckets": [
-            {
-              "wins": 0,
-              "scenarios": 512,
-              "probability": 53.09,
-              "possibleRate": 82.81,
-              "guaranteedRate": 23.44
-            },
-            {
-              "wins": 1,
-              "scenarios": 2048,
-              "probability": 96.26,
-              "possibleRate": 99.95,
-              "guaranteedRate": 88.62
-            },
-            {
-              "wins": 2,
-              "scenarios": 3072,
-              "probability": 100.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 100.0
-            },
-            {
-              "wins": 3,
-              "scenarios": 2048,
-              "probability": 100.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 100.0
-            },
-            {
-              "wins": 4,
-              "scenarios": 512,
-              "probability": 100.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 100.0
-            }
-          ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "3ec7bf44-b490-43b0-bc53-96ae8c800ccb",
-              "matchNo": 18,
-              "label": "M18: SJW vs DV",
-              "teamA": "SJW",
-              "teamB": "DV",
-              "preferredWinner": "DV",
-              "preferredLabel": "DV beat SJW",
-              "teamAWinProbability": 95.96,
-              "teamBWinProbability": 96.31,
-              "impact": 0.35
-            }
-          ]
-        },
-        "DUC": {
-          "clearRate": 53.15,
-          "possibleRate": 76.57,
-          "sharedTieAdjustedRate": 65.07,
+          "clearRate": 92.77,
+          "possibleRate": 98.97,
+          "sharedTieAdjustedRate": 96.31,
           "ownWinBuckets": [
             {
               "wins": 0,
               "scenarios": 256,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
+              "probability": 51.69,
+              "possibleRate": 83.59,
+              "guaranteedRate": 20.31
             },
             {
               "wins": 1,
-              "scenarios": 1280,
-              "probability": 7.45,
-              "possibleRate": 17.5,
-              "guaranteedRate": 0.62
+              "scenarios": 1024,
+              "probability": 97.31,
+              "possibleRate": 100.0,
+              "guaranteedRate": 91.02
             },
             {
               "wins": 2,
-              "scenarios": 2560,
-              "probability": 50.01,
-              "possibleRate": 76.41,
-              "guaranteedRate": 25.47
-            },
-            {
-              "wins": 3,
-              "scenarios": 2560,
-              "probability": 94.49,
-              "possibleRate": 99.88,
-              "guaranteedRate": 84.3
-            },
-            {
-              "wins": 4,
-              "scenarios": 1280,
+              "scenarios": 1536,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
             },
             {
-              "wins": 5,
+              "wins": 3,
+              "scenarios": 1024,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            },
+            {
+              "wins": 4,
               "scenarios": 256,
               "probability": 100.0,
               "possibleRate": 100.0,
@@ -1615,23 +1513,23 @@
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "3ec7bf44-b490-43b0-bc53-96ae8c800ccb",
-              "matchNo": 18,
-              "label": "M18: SJW vs DV",
-              "teamA": "SJW",
-              "teamB": "DV",
-              "preferredWinner": "DV",
-              "preferredLabel": "DV beat SJW",
-              "teamAWinProbability": 62.94,
-              "teamBWinProbability": 67.2,
-              "impact": 4.26
+              "fixtureId": "5375b756-6c8c-4750-9388-b2c1a171d8d7",
+              "matchNo": 19,
+              "label": "M19: ADKR vs GG",
+              "teamA": "ADKR",
+              "teamB": "GG",
+              "preferredWinner": "GG",
+              "preferredLabel": "GG beat ADKR",
+              "teamAWinProbability": 93.0,
+              "teamBWinProbability": 99.62,
+              "impact": 6.62
             }
           ]
         },
         "DV": {
-          "clearRate": 7.69,
-          "possibleRate": 24.1,
-          "sharedTieAdjustedRate": 15.44,
+          "clearRate": 14.6,
+          "possibleRate": 39.16,
+          "sharedTieAdjustedRate": 26.56,
           "ownWinBuckets": [
             {
               "wins": 0,
@@ -1642,27 +1540,20 @@
             },
             {
               "wins": 1,
-              "scenarios": 2048,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
+              "scenarios": 1536,
+              "probability": 3.39,
+              "possibleRate": 8.07,
+              "guaranteedRate": 0.26
             },
             {
               "wins": 2,
-              "scenarios": 3072,
-              "probability": 2.52,
-              "possibleRate": 6.25,
-              "guaranteedRate": 0.13
+              "scenarios": 1536,
+              "probability": 36.59,
+              "possibleRate": 63.02,
+              "guaranteedRate": 13.02
             },
             {
               "wins": 3,
-              "scenarios": 2048,
-              "probability": 34.86,
-              "possibleRate": 62.01,
-              "guaranteedRate": 11.33
-            },
-            {
-              "wins": 4,
               "scenarios": 512,
               "probability": 92.59,
               "possibleRate": 100.0,
@@ -1671,23 +1562,86 @@
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "3ec7bf44-b490-43b0-bc53-96ae8c800ccb",
-              "matchNo": 18,
-              "label": "M18: SJW vs DV",
-              "teamA": "SJW",
-              "teamB": "DV",
-              "preferredWinner": "DV",
-              "preferredLabel": "DV beat SJW",
-              "teamAWinProbability": 4.33,
-              "teamBWinProbability": 26.56,
-              "impact": 22.24
+              "fixtureId": "5375b756-6c8c-4750-9388-b2c1a171d8d7",
+              "matchNo": 19,
+              "label": "M19: ADKR vs GG",
+              "teamA": "ADKR",
+              "teamB": "GG",
+              "preferredWinner": "ADKR",
+              "preferredLabel": "ADKR beat GG",
+              "teamAWinProbability": 26.61,
+              "teamBWinProbability": 26.52,
+              "impact": 0.09
+            }
+          ]
+        },
+        "DUC": {
+          "clearRate": 55.76,
+          "possibleRate": 78.86,
+          "sharedTieAdjustedRate": 67.2,
+          "ownWinBuckets": [
+            {
+              "wins": 0,
+              "scenarios": 128,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 1,
+              "scenarios": 640,
+              "probability": 8.13,
+              "possibleRate": 19.38,
+              "guaranteedRate": 0.62
+            },
+            {
+              "wins": 2,
+              "scenarios": 1280,
+              "probability": 54.09,
+              "possibleRate": 82.66,
+              "guaranteedRate": 28.12
+            },
+            {
+              "wins": 3,
+              "scenarios": 1280,
+              "probability": 96.89,
+              "possibleRate": 100.0,
+              "guaranteedRate": 90.0
+            },
+            {
+              "wins": 4,
+              "scenarios": 640,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            },
+            {
+              "wins": 5,
+              "scenarios": 128,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            }
+          ],
+          "fixtureImpacts": [
+            {
+              "fixtureId": "5375b756-6c8c-4750-9388-b2c1a171d8d7",
+              "matchNo": 19,
+              "label": "M19: ADKR vs GG",
+              "teamA": "ADKR",
+              "teamB": "GG",
+              "preferredWinner": "GG",
+              "preferredLabel": "GG beat ADKR",
+              "teamAWinProbability": 67.17,
+              "teamBWinProbability": 67.23,
+              "impact": 0.06
             }
           ]
         },
         "SJW": {
-          "clearRate": 17.82,
-          "possibleRate": 39.62,
-          "sharedTieAdjustedRate": 28.71,
+          "clearRate": 6.49,
+          "possibleRate": 23.58,
+          "sharedTieAdjustedRate": 14.43,
           "ownWinBuckets": [
             {
               "wins": 0,
@@ -1698,93 +1652,86 @@
             },
             {
               "wins": 1,
-              "scenarios": 1280,
+              "scenarios": 1024,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 2,
-              "scenarios": 2560,
-              "probability": 3.1,
-              "possibleRate": 7.66,
-              "guaranteedRate": 0.16
+              "scenarios": 1536,
+              "probability": 2.34,
+              "possibleRate": 6.25,
+              "guaranteedRate": 0.0
             },
             {
               "wins": 3,
-              "scenarios": 2560,
-              "probability": 34.47,
-              "possibleRate": 59.38,
-              "guaranteedRate": 12.34
+              "scenarios": 1024,
+              "probability": 31.61,
+              "possibleRate": 59.96,
+              "guaranteedRate": 8.59
             },
             {
               "wins": 4,
-              "scenarios": 1280,
-              "probability": 88.57,
-              "possibleRate": 99.53,
-              "guaranteedRate": 69.06
-            },
-            {
-              "wins": 5,
               "scenarios": 256,
-              "probability": 100.0,
+              "probability": 90.43,
               "possibleRate": 100.0,
-              "guaranteedRate": 100.0
+              "guaranteedRate": 69.53
             }
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "3ec7bf44-b490-43b0-bc53-96ae8c800ccb",
-              "matchNo": 18,
-              "label": "M18: SJW vs DV",
-              "teamA": "SJW",
-              "teamB": "DV",
-              "preferredWinner": "SJW",
-              "preferredLabel": "SJW beat DV",
-              "teamAWinProbability": 42.98,
-              "teamBWinProbability": 14.43,
-              "impact": 28.55
+              "fixtureId": "5375b756-6c8c-4750-9388-b2c1a171d8d7",
+              "matchNo": 19,
+              "label": "M19: ADKR vs GG",
+              "teamA": "ADKR",
+              "teamB": "GG",
+              "preferredWinner": "GG",
+              "preferredLabel": "GG beat ADKR",
+              "teamAWinProbability": 14.11,
+              "teamBWinProbability": 14.76,
+              "impact": 0.65
             }
           ]
         }
       },
       "2": {
         "MIE": {
-          "clearRate": 73.88,
-          "possibleRate": 92.44,
-          "sharedTieAdjustedRate": 83.78,
+          "clearRate": 74.8,
+          "possibleRate": 92.82,
+          "sharedTieAdjustedRate": 84.37,
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 512,
-              "probability": 5.71,
-              "possibleRate": 18.95,
+              "scenarios": 256,
+              "probability": 7.81,
+              "possibleRate": 25.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 1,
-              "scenarios": 2048,
-              "probability": 62.52,
+              "scenarios": 1024,
+              "probability": 64.36,
               "possibleRate": 90.04,
-              "guaranteedRate": 30.86
+              "guaranteedRate": 34.57
             },
             {
               "wins": 2,
-              "scenarios": 3072,
+              "scenarios": 1536,
               "probability": 97.44,
               "possibleRate": 100.0,
               "guaranteedRate": 93.1
             },
             {
               "wins": 3,
-              "scenarios": 2048,
+              "scenarios": 1024,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
             },
             {
               "wins": 4,
-              "scenarios": 512,
+              "scenarios": 256,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
@@ -1792,55 +1739,55 @@
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "3ec7bf44-b490-43b0-bc53-96ae8c800ccb",
-              "matchNo": 18,
-              "label": "M18: SJW vs DV",
-              "teamA": "SJW",
-              "teamB": "DV",
-              "preferredWinner": "DV",
-              "preferredLabel": "DV beat SJW",
-              "teamAWinProbability": 83.18,
-              "teamBWinProbability": 84.37,
-              "impact": 1.18
+              "fixtureId": "5375b756-6c8c-4750-9388-b2c1a171d8d7",
+              "matchNo": 19,
+              "label": "M19: ADKR vs GG",
+              "teamA": "ADKR",
+              "teamB": "GG",
+              "preferredWinner": "GG",
+              "preferredLabel": "GG beat ADKR",
+              "teamAWinProbability": 83.87,
+              "teamBWinProbability": 84.86,
+              "impact": 0.99
             }
           ]
         },
         "ADKR": {
-          "clearRate": 37.39,
-          "possibleRate": 65.1,
-          "sharedTieAdjustedRate": 51.19,
+          "clearRate": 37.99,
+          "possibleRate": 65.58,
+          "sharedTieAdjustedRate": 51.66,
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 512,
+              "scenarios": 256,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 1,
-              "scenarios": 2048,
-              "probability": 5.11,
-              "possibleRate": 15.28,
-              "guaranteedRate": 0.05
+              "scenarios": 1024,
+              "probability": 5.62,
+              "possibleRate": 17.19,
+              "guaranteedRate": 0.0
             },
             {
               "wins": 2,
-              "scenarios": 3072,
-              "probability": 53.36,
+              "scenarios": 1536,
+              "probability": 54.25,
               "possibleRate": 80.34,
-              "guaranteedRate": 24.93
+              "guaranteedRate": 26.56
             },
             {
               "wins": 3,
-              "scenarios": 2048,
+              "scenarios": 1024,
               "probability": 94.63,
               "possibleRate": 99.61,
               "guaranteedRate": 87.11
             },
             {
               "wins": 4,
-              "scenarios": 512,
+              "scenarios": 256,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
@@ -1848,55 +1795,55 @@
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "3ec7bf44-b490-43b0-bc53-96ae8c800ccb",
-              "matchNo": 18,
-              "label": "M18: SJW vs DV",
-              "teamA": "SJW",
-              "teamB": "DV",
-              "preferredWinner": "DV",
-              "preferredLabel": "DV beat SJW",
-              "teamAWinProbability": 50.73,
-              "teamBWinProbability": 51.66,
-              "impact": 0.92
+              "fixtureId": "5375b756-6c8c-4750-9388-b2c1a171d8d7",
+              "matchNo": 19,
+              "label": "M19: ADKR vs GG",
+              "teamA": "ADKR",
+              "teamB": "GG",
+              "preferredWinner": "ADKR",
+              "preferredLabel": "ADKR beat GG",
+              "teamAWinProbability": 75.42,
+              "teamBWinProbability": 27.9,
+              "impact": 47.52
             }
           ]
         },
         "GG": {
-          "clearRate": 37.37,
-          "possibleRate": 63.95,
-          "sharedTieAdjustedRate": 50.74,
+          "clearRate": 37.99,
+          "possibleRate": 64.26,
+          "sharedTieAdjustedRate": 51.13,
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 512,
+              "scenarios": 256,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 1,
-              "scenarios": 2048,
-              "probability": 4.68,
-              "possibleRate": 13.82,
-              "guaranteedRate": 0.05
+              "scenarios": 1024,
+              "probability": 4.96,
+              "possibleRate": 15.04,
+              "guaranteedRate": 0.0
             },
             {
               "wins": 2,
-              "scenarios": 3072,
-              "probability": 52.32,
+              "scenarios": 1536,
+              "probability": 53.17,
               "possibleRate": 78.26,
-              "guaranteedRate": 24.61
+              "guaranteedRate": 26.3
             },
             {
               "wins": 3,
-              "scenarios": 2048,
+              "scenarios": 1024,
               "probability": 94.79,
               "possibleRate": 99.61,
               "guaranteedRate": 87.5
             },
             {
               "wins": 4,
-              "scenarios": 512,
+              "scenarios": 256,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
@@ -1904,86 +1851,23 @@
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "3ec7bf44-b490-43b0-bc53-96ae8c800ccb",
-              "matchNo": 18,
-              "label": "M18: SJW vs DV",
-              "teamA": "SJW",
-              "teamB": "DV",
-              "preferredWinner": "DV",
-              "preferredLabel": "DV beat SJW",
-              "teamAWinProbability": 50.35,
-              "teamBWinProbability": 51.13,
-              "impact": 0.78
-            }
-          ]
-        },
-        "DUC": {
-          "clearRate": 5.49,
-          "possibleRate": 18.76,
-          "sharedTieAdjustedRate": 11.59,
-          "ownWinBuckets": [
-            {
-              "wins": 0,
-              "scenarios": 256,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 1,
-              "scenarios": 1280,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 2,
-              "scenarios": 2560,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 3,
-              "scenarios": 2560,
-              "probability": 2.99,
-              "possibleRate": 9.57,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 4,
-              "scenarios": 1280,
-              "probability": 48.87,
-              "possibleRate": 80.94,
-              "guaranteedRate": 17.03
-            },
-            {
-              "wins": 5,
-              "scenarios": 256,
-              "probability": 96.61,
-              "possibleRate": 100.0,
-              "guaranteedRate": 90.62
-            }
-          ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "3ec7bf44-b490-43b0-bc53-96ae8c800ccb",
-              "matchNo": 18,
-              "label": "M18: SJW vs DV",
-              "teamA": "SJW",
-              "teamB": "DV",
-              "preferredWinner": "DV",
-              "preferredLabel": "DV beat SJW",
-              "teamAWinProbability": 11.44,
-              "teamBWinProbability": 11.74,
-              "impact": 0.3
+              "fixtureId": "5375b756-6c8c-4750-9388-b2c1a171d8d7",
+              "matchNo": 19,
+              "label": "M19: ADKR vs GG",
+              "teamA": "ADKR",
+              "teamB": "GG",
+              "preferredWinner": "GG",
+              "preferredLabel": "GG beat ADKR",
+              "teamAWinProbability": 28.25,
+              "teamBWinProbability": 74.0,
+              "impact": 45.75
             }
           ]
         },
         "DV": {
           "clearRate": 0.0,
-          "possibleRate": 1.2,
-          "sharedTieAdjustedRate": 0.37,
+          "possibleRate": 2.39,
+          "sharedTieAdjustedRate": 0.73,
           "ownWinBuckets": [
             {
               "wins": 0,
@@ -1994,27 +1878,20 @@
             },
             {
               "wins": 1,
-              "scenarios": 2048,
+              "scenarios": 1536,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 2,
-              "scenarios": 3072,
+              "scenarios": 1536,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 3,
-              "scenarios": 2048,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 4,
               "scenarios": 512,
               "probability": 5.88,
               "possibleRate": 19.14,
@@ -2023,23 +1900,86 @@
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "3ec7bf44-b490-43b0-bc53-96ae8c800ccb",
-              "matchNo": 18,
-              "label": "M18: SJW vs DV",
-              "teamA": "SJW",
-              "teamB": "DV",
-              "preferredWinner": "DV",
-              "preferredLabel": "DV beat SJW",
-              "teamAWinProbability": 0.0,
-              "teamBWinProbability": 0.73,
-              "impact": 0.73
+              "fixtureId": "5375b756-6c8c-4750-9388-b2c1a171d8d7",
+              "matchNo": 19,
+              "label": "M19: ADKR vs GG",
+              "teamA": "ADKR",
+              "teamB": "GG",
+              "preferredWinner": "GG",
+              "preferredLabel": "GG beat ADKR",
+              "teamAWinProbability": 0.72,
+              "teamBWinProbability": 0.75,
+              "impact": 0.04
+            }
+          ]
+        },
+        "DUC": {
+          "clearRate": 5.62,
+          "possibleRate": 19.09,
+          "sharedTieAdjustedRate": 11.74,
+          "ownWinBuckets": [
+            {
+              "wins": 0,
+              "scenarios": 128,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 1,
+              "scenarios": 640,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 2,
+              "scenarios": 1280,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 3,
+              "scenarios": 1280,
+              "probability": 3.29,
+              "possibleRate": 10.62,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 4,
+              "scenarios": 640,
+              "probability": 49.22,
+              "possibleRate": 80.94,
+              "guaranteedRate": 17.81
+            },
+            {
+              "wins": 5,
+              "scenarios": 128,
+              "probability": 96.61,
+              "possibleRate": 100.0,
+              "guaranteedRate": 90.62
+            }
+          ],
+          "fixtureImpacts": [
+            {
+              "fixtureId": "5375b756-6c8c-4750-9388-b2c1a171d8d7",
+              "matchNo": 19,
+              "label": "M19: ADKR vs GG",
+              "teamA": "ADKR",
+              "teamB": "GG",
+              "preferredWinner": "GG",
+              "preferredLabel": "GG beat ADKR",
+              "teamAWinProbability": 11.43,
+              "teamBWinProbability": 12.05,
+              "impact": 0.63
             }
           ]
         },
         "SJW": {
-          "clearRate": 0.66,
-          "possibleRate": 4.61,
-          "sharedTieAdjustedRate": 2.34,
+          "clearRate": 0.0,
+          "possibleRate": 1.32,
+          "sharedTieAdjustedRate": 0.38,
           "ownWinBuckets": [
             {
               "wins": 0,
@@ -2050,52 +1990,45 @@
             },
             {
               "wins": 1,
-              "scenarios": 1280,
+              "scenarios": 1024,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 2,
-              "scenarios": 2560,
+              "scenarios": 1536,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 3,
-              "scenarios": 2560,
+              "scenarios": 1024,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 4,
-              "scenarios": 1280,
-              "probability": 3.26,
-              "possibleRate": 11.09,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 5,
               "scenarios": 256,
-              "probability": 58.53,
-              "possibleRate": 92.19,
-              "guaranteedRate": 21.09
+              "probability": 6.05,
+              "possibleRate": 21.09,
+              "guaranteedRate": 0.0
             }
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "3ec7bf44-b490-43b0-bc53-96ae8c800ccb",
-              "matchNo": 18,
-              "label": "M18: SJW vs DV",
-              "teamA": "SJW",
-              "teamB": "DV",
-              "preferredWinner": "SJW",
-              "preferredLabel": "SJW beat DV",
-              "teamAWinProbability": 4.3,
-              "teamBWinProbability": 0.38,
-              "impact": 3.92
+              "fixtureId": "5375b756-6c8c-4750-9388-b2c1a171d8d7",
+              "matchNo": 19,
+              "label": "M19: ADKR vs GG",
+              "teamA": "ADKR",
+              "teamB": "GG",
+              "preferredWinner": "GG",
+              "preferredLabel": "GG beat ADKR",
+              "teamAWinProbability": 0.32,
+              "teamBWinProbability": 0.44,
+              "impact": 0.11
             }
           ]
         }
@@ -2103,15 +2036,15 @@
     }
   },
   "movement": {
-    "since": "2026-12-03T08:52:48Z",
+    "since": "2026-12-03T20:14:53Z",
     "tier": "top4",
     "changes": {
-      "MIE": -0.15,
-      "ADKR": 6.63,
-      "GG": -1.82,
-      "DUC": -1.33,
-      "DV": -1.38,
-      "SJW": -1.96
+      "MIE": 0.31,
+      "ADKR": 0.53,
+      "GG": 0.18,
+      "DV": 11.12,
+      "DUC": 2.13,
+      "SJW": -14.28
     }
   }
 }
