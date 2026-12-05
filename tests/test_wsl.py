@@ -31,8 +31,9 @@ LATE_RESULT = ("Manchester United", "Liverpool", "2026-10-03 12:30:00Z", 1, 0)
 
 def build(late_result: bool) -> dict:
     config = leagues.read_config("wsl")
-    # Without ESPN, so the test stays offline; it shows no deductions this season.
-    offline = dict(config, sources={"fixturedownload": config["sources"]["fixturedownload"]})
+    # Without ESPN, so the test stays offline. The official table checked here is from early
+    # October, before Crystal Palace's 3-point deduction, so the config's deductions are left out.
+    offline = dict(config, sources={"fixturedownload": config["sources"]["fixturedownload"]}, deductions=[])
     data = json.loads((FIXTURES / "wsl-2026.json").read_text(encoding="utf-8"))
     rows = []
     for number, round_number, date, home, away, home_score, away_score in data["games"]:

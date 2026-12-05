@@ -191,6 +191,20 @@ class TableTests(unittest.TestCase):
 
         self.assertEqual(football.official_adjustments(table, official), {"Albion": -4})
 
+    def test_configured_deductions_apply_to_their_season_until_espn_shows_them(self) -> None:
+        config = {
+            "deductions": [
+                {"season": "2026-27", "team": "Albion", "points": 3},
+                {"season": "2025-26", "team": "Borough", "points": 6},
+            ]
+        }
+
+        self.assertEqual(football.configured_deductions(config, "2026-27", TEAMS, {}), {"Albion": -3})
+        # ESPN's table already has a change for Albion: that one stands, nothing is added.
+        self.assertEqual(football.configured_deductions(config, "2026-27", TEAMS, {"Albion": -3}), {})
+        with self.assertRaises(team_sports.FeedError):
+            football.configured_deductions({"deductions": [{"season": "2026-27", "team": "Nowhere", "points": 1}]}, "2026-27", TEAMS, {})
+
     def test_form_lists_the_latest_result_first(self) -> None:
         games = [
             Game("1", 1, KICKOFF, "Albion", "Borough", None, 2, 0),
