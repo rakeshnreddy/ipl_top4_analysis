@@ -1,15 +1,15 @@
 {
   "metadata": {
     "season": "2026",
-    "generated_at": "2026-12-01T09:00:49Z",
-    "source": "CricketData",
-    "source_url": "https://cricketdata.org/",
-    "data_freshness_status": "warning",
-    "season_status": "playoffs",
-    "warnings": [
-      "CricketData points table record did not match match results for HUR, REN; standings were derived from match results.",
-      "CricketData did not provide usable NRR for HUR, SIX, SCO, STA, REN, STR, THU, HEA; probabilities were generated without NRR."
-    ]
+    "generated_at": "2026-12-07T01:22:12Z",
+    "source": "Cricsheet",
+    "source_url": "https://cricsheet.org/",
+    "source_license": "ODC-By 1.0",
+    "source_license_url": "https://opendatacommons.org/licenses/by/1-0/",
+    "data_freshness_status": "fresh",
+    "season_status": "complete",
+    "warnings": [],
+    "notes": []
   },
   "league": {
     "id": "wbbl-2026-27",
@@ -105,8 +105,10 @@
       "wins": 9,
       "losses": 1,
       "noResult": 0,
+      "ties": 0,
+      "bonusPoints": 0,
       "points": 18,
-      "nrr": null,
+      "nrr": 0.893,
       "rank": 1,
       "remainingMatches": 0
     },
@@ -118,8 +120,10 @@
       "wins": 7,
       "losses": 3,
       "noResult": 0,
+      "ties": 0,
+      "bonusPoints": 0,
       "points": 14,
-      "nrr": null,
+      "nrr": 0.586,
       "rank": 2,
       "remainingMatches": 0
     },
@@ -131,22 +135,11 @@
       "wins": 5,
       "losses": 4,
       "noResult": 1,
+      "ties": 0,
+      "bonusPoints": 0,
       "points": 11,
-      "nrr": null,
+      "nrr": -0.283,
       "rank": 3,
-      "remainingMatches": 0
-    },
-    {
-      "teamKey": "STR",
-      "shortName": "STR",
-      "fullName": "Adelaide Strikers",
-      "matches": 10,
-      "wins": 5,
-      "losses": 5,
-      "noResult": 0,
-      "points": 10,
-      "nrr": null,
-      "rank": 4,
       "remainingMatches": 0
     },
     {
@@ -157,8 +150,25 @@
       "wins": 5,
       "losses": 5,
       "noResult": 0,
+      "ties": 0,
+      "bonusPoints": 0,
       "points": 10,
-      "nrr": null,
+      "nrr": 0.516,
+      "rank": 4,
+      "remainingMatches": 0
+    },
+    {
+      "teamKey": "STR",
+      "shortName": "STR",
+      "fullName": "Adelaide Strikers",
+      "matches": 10,
+      "wins": 5,
+      "losses": 5,
+      "noResult": 0,
+      "ties": 0,
+      "bonusPoints": 0,
+      "points": 10,
+      "nrr": 0.053,
       "rank": 5,
       "remainingMatches": 0
     },
@@ -170,8 +180,10 @@
       "wins": 4,
       "losses": 6,
       "noResult": 0,
+      "ties": 0,
+      "bonusPoints": 0,
       "points": 8,
-      "nrr": null,
+      "nrr": -0.097,
       "rank": 6,
       "remainingMatches": 0
     },
@@ -183,8 +195,10 @@
       "wins": 2,
       "losses": 7,
       "noResult": 1,
+      "ties": 0,
+      "bonusPoints": 0,
       "points": 5,
-      "nrr": null,
+      "nrr": -0.445,
       "rank": 7,
       "remainingMatches": 0
     },
@@ -196,88 +210,122 @@
       "wins": 2,
       "losses": 8,
       "noResult": 0,
+      "ties": 0,
+      "bonusPoints": 0,
       "points": 4,
-      "nrr": null,
+      "nrr": -1.29,
       "rank": 8,
       "remainingMatches": 0
     }
   ],
   "fixtures": [],
+  "playoffs": {
+    "matches": [
+      {
+        "id": "1543984",
+        "stage": "Knockout",
+        "date": "2026-12-01",
+        "teamA": "REN",
+        "teamB": "HEA",
+        "winner": "HEA",
+        "result": "HEA won the Super Over",
+        "venue": "Junction Oval, Melbourne"
+      },
+      {
+        "id": "1543985",
+        "stage": "Challenger",
+        "date": "2026-12-03",
+        "teamA": "SCO",
+        "teamB": "HEA",
+        "winner": "SCO",
+        "result": "SCO won the Super Over",
+        "venue": "WACA, Perth"
+      },
+      {
+        "id": "1543986",
+        "stage": "Final",
+        "date": "2026-12-05",
+        "teamA": "SCO",
+        "teamB": "SIX",
+        "winner": "SIX",
+        "result": "SIX won by 1 wicket",
+        "venue": "North Sydney Oval"
+      }
+    ],
+    "champion": "SIX",
+    "runnerUp": "SCO"
+  },
   "analysis": {
-    "method": "Exact all-combinations",
+    "method": "Final standings",
     "simulationCount": 1,
-    "generatedAt": "2026-12-01T09:00:49Z",
+    "generatedAt": "2026-12-07T01:22:12Z",
     "stateCount": 1,
     "modelNotes": [
-      "Every remaining fixture winner combination is evaluated exactly through a compressed final-state dynamic program.",
-      "Future NRR movement is excluded; teams tied on points and wins share open top-N slots fractionally.",
-      "Teams with identical records can have different probabilities because remaining fixtures and direct rival games change the exact scenario tree.",
-      "Current NRR is displayed when the source provides it; probability math does not require NRR.",
-      "Fixture-impact guidance is computed for the next 0 fixture(s)."
+      "The league stage is complete, so qualification is decided by the final table: points, then net run rate."
     ],
     "overallProbabilities": {
       "SIX": {
         "top4": 100.0,
-        "top1": 100.0,
         "top4Clear": 100.0,
-        "top1Clear": 100.0,
         "top4Possible": 100.0,
+        "top1": 100.0,
+        "top1Clear": 100.0,
         "top1Possible": 100.0
       },
       "SCO": {
         "top4": 100.0,
-        "top1": 0.0,
         "top4Clear": 100.0,
-        "top1Clear": 0.0,
         "top4Possible": 100.0,
+        "top1": 0.0,
+        "top1Clear": 0.0,
         "top1Possible": 0.0
       },
       "REN": {
         "top4": 100.0,
-        "top1": 0.0,
         "top4Clear": 100.0,
-        "top1Clear": 0.0,
         "top4Possible": 100.0,
-        "top1Possible": 0.0
-      },
-      "STR": {
-        "top4": 50.0,
         "top1": 0.0,
-        "top4Clear": 0.0,
         "top1Clear": 0.0,
-        "top4Possible": 100.0,
         "top1Possible": 0.0
       },
       "HEA": {
-        "top4": 50.0,
-        "top1": 0.0,
-        "top4Clear": 0.0,
-        "top1Clear": 0.0,
+        "top4": 100.0,
+        "top4Clear": 100.0,
         "top4Possible": 100.0,
+        "top1": 0.0,
+        "top1Clear": 0.0,
+        "top1Possible": 0.0
+      },
+      "STR": {
+        "top4": 0.0,
+        "top4Clear": 0.0,
+        "top4Possible": 0.0,
+        "top1": 0.0,
+        "top1Clear": 0.0,
         "top1Possible": 0.0
       },
       "THU": {
         "top4": 0.0,
-        "top1": 0.0,
         "top4Clear": 0.0,
-        "top1Clear": 0.0,
         "top4Possible": 0.0,
+        "top1": 0.0,
+        "top1Clear": 0.0,
         "top1Possible": 0.0
       },
       "STA": {
         "top4": 0.0,
-        "top1": 0.0,
         "top4Clear": 0.0,
-        "top1Clear": 0.0,
         "top4Possible": 0.0,
+        "top1": 0.0,
+        "top1Clear": 0.0,
         "top1Possible": 0.0
       },
       "HUR": {
         "top4": 0.0,
-        "top1": 0.0,
         "top4Clear": 0.0,
-        "top1Clear": 0.0,
         "top4Possible": 0.0,
+        "top1": 0.0,
+        "top1Clear": 0.0,
         "top1Possible": 0.0
       }
     },
@@ -295,12 +343,12 @@
           "percentage": 100.0,
           "results_df": {}
         },
-        "STR": {
-          "percentage": 50.0,
+        "HEA": {
+          "percentage": 100.0,
           "results_df": {}
         },
-        "HEA": {
-          "percentage": 50.0,
+        "STR": {
+          "percentage": 0.0,
           "results_df": {}
         },
         "THU": {
@@ -329,11 +377,11 @@
           "percentage": 0.0,
           "results_df": {}
         },
-        "STR": {
+        "HEA": {
           "percentage": 0.0,
           "results_df": {}
         },
-        "HEA": {
+        "STR": {
           "percentage": 0.0,
           "results_df": {}
         },
@@ -358,16 +406,8 @@
           "likely": 0,
           "guaranteed": 0,
           "target_matches": 0,
-          "method": "Exact all-combinations",
-          "ownWinBuckets": [
-            {
-              "wins": 0,
-              "scenarios": 1,
-              "probability": 100.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 100.0
-            }
-          ],
+          "method": "Final standings",
+          "ownWinBuckets": [],
           "fixtureImpacts": [],
           "nextFixtureImpacts": [],
           "impactFixtureWindow": 0
@@ -377,16 +417,8 @@
           "likely": 0,
           "guaranteed": 0,
           "target_matches": 0,
-          "method": "Exact all-combinations",
-          "ownWinBuckets": [
-            {
-              "wins": 0,
-              "scenarios": 1,
-              "probability": 100.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 100.0
-            }
-          ],
+          "method": "Final standings",
+          "ownWinBuckets": [],
           "fixtureImpacts": [],
           "nextFixtureImpacts": [],
           "impactFixtureWindow": 0
@@ -396,35 +428,8 @@
           "likely": 0,
           "guaranteed": 0,
           "target_matches": 0,
-          "method": "Exact all-combinations",
-          "ownWinBuckets": [
-            {
-              "wins": 0,
-              "scenarios": 1,
-              "probability": 100.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 100.0
-            }
-          ],
-          "fixtureImpacts": [],
-          "nextFixtureImpacts": [],
-          "impactFixtureWindow": 0
-        },
-        "STR": {
-          "possible": 0,
-          "likely": 0,
-          "guaranteed": null,
-          "target_matches": 0,
-          "method": "Exact all-combinations",
-          "ownWinBuckets": [
-            {
-              "wins": 0,
-              "scenarios": 1,
-              "probability": 50.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 0.0
-            }
-          ],
+          "method": "Final standings",
+          "ownWinBuckets": [],
           "fixtureImpacts": [],
           "nextFixtureImpacts": [],
           "impactFixtureWindow": 0
@@ -432,18 +437,21 @@
         "HEA": {
           "possible": 0,
           "likely": 0,
+          "guaranteed": 0,
+          "target_matches": 0,
+          "method": "Final standings",
+          "ownWinBuckets": [],
+          "fixtureImpacts": [],
+          "nextFixtureImpacts": [],
+          "impactFixtureWindow": 0
+        },
+        "STR": {
+          "possible": null,
+          "likely": null,
           "guaranteed": null,
           "target_matches": 0,
-          "method": "Exact all-combinations",
-          "ownWinBuckets": [
-            {
-              "wins": 0,
-              "scenarios": 1,
-              "probability": 50.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 0.0
-            }
-          ],
+          "method": "Final standings",
+          "ownWinBuckets": [],
           "fixtureImpacts": [],
           "nextFixtureImpacts": [],
           "impactFixtureWindow": 0
@@ -453,16 +461,8 @@
           "likely": null,
           "guaranteed": null,
           "target_matches": 0,
-          "method": "Exact all-combinations",
-          "ownWinBuckets": [
-            {
-              "wins": 0,
-              "scenarios": 1,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            }
-          ],
+          "method": "Final standings",
+          "ownWinBuckets": [],
           "fixtureImpacts": [],
           "nextFixtureImpacts": [],
           "impactFixtureWindow": 0
@@ -472,16 +472,8 @@
           "likely": null,
           "guaranteed": null,
           "target_matches": 0,
-          "method": "Exact all-combinations",
-          "ownWinBuckets": [
-            {
-              "wins": 0,
-              "scenarios": 1,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            }
-          ],
+          "method": "Final standings",
+          "ownWinBuckets": [],
           "fixtureImpacts": [],
           "nextFixtureImpacts": [],
           "impactFixtureWindow": 0
@@ -491,16 +483,8 @@
           "likely": null,
           "guaranteed": null,
           "target_matches": 0,
-          "method": "Exact all-combinations",
-          "ownWinBuckets": [
-            {
-              "wins": 0,
-              "scenarios": 1,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            }
-          ],
+          "method": "Final standings",
+          "ownWinBuckets": [],
           "fixtureImpacts": [],
           "nextFixtureImpacts": [],
           "impactFixtureWindow": 0
@@ -512,16 +496,8 @@
           "likely": 0,
           "guaranteed": 0,
           "target_matches": 0,
-          "method": "Exact all-combinations",
-          "ownWinBuckets": [
-            {
-              "wins": 0,
-              "scenarios": 1,
-              "probability": 100.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 100.0
-            }
-          ],
+          "method": "Final standings",
+          "ownWinBuckets": [],
           "fixtureImpacts": [],
           "nextFixtureImpacts": [],
           "impactFixtureWindow": 0
@@ -531,16 +507,8 @@
           "likely": null,
           "guaranteed": null,
           "target_matches": 0,
-          "method": "Exact all-combinations",
-          "ownWinBuckets": [
-            {
-              "wins": 0,
-              "scenarios": 1,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            }
-          ],
+          "method": "Final standings",
+          "ownWinBuckets": [],
           "fixtureImpacts": [],
           "nextFixtureImpacts": [],
           "impactFixtureWindow": 0
@@ -550,35 +518,8 @@
           "likely": null,
           "guaranteed": null,
           "target_matches": 0,
-          "method": "Exact all-combinations",
-          "ownWinBuckets": [
-            {
-              "wins": 0,
-              "scenarios": 1,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            }
-          ],
-          "fixtureImpacts": [],
-          "nextFixtureImpacts": [],
-          "impactFixtureWindow": 0
-        },
-        "STR": {
-          "possible": null,
-          "likely": null,
-          "guaranteed": null,
-          "target_matches": 0,
-          "method": "Exact all-combinations",
-          "ownWinBuckets": [
-            {
-              "wins": 0,
-              "scenarios": 1,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            }
-          ],
+          "method": "Final standings",
+          "ownWinBuckets": [],
           "fixtureImpacts": [],
           "nextFixtureImpacts": [],
           "impactFixtureWindow": 0
@@ -588,16 +529,19 @@
           "likely": null,
           "guaranteed": null,
           "target_matches": 0,
-          "method": "Exact all-combinations",
-          "ownWinBuckets": [
-            {
-              "wins": 0,
-              "scenarios": 1,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            }
-          ],
+          "method": "Final standings",
+          "ownWinBuckets": [],
+          "fixtureImpacts": [],
+          "nextFixtureImpacts": [],
+          "impactFixtureWindow": 0
+        },
+        "STR": {
+          "possible": null,
+          "likely": null,
+          "guaranteed": null,
+          "target_matches": 0,
+          "method": "Final standings",
+          "ownWinBuckets": [],
           "fixtureImpacts": [],
           "nextFixtureImpacts": [],
           "impactFixtureWindow": 0
@@ -607,16 +551,8 @@
           "likely": null,
           "guaranteed": null,
           "target_matches": 0,
-          "method": "Exact all-combinations",
-          "ownWinBuckets": [
-            {
-              "wins": 0,
-              "scenarios": 1,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            }
-          ],
+          "method": "Final standings",
+          "ownWinBuckets": [],
           "fixtureImpacts": [],
           "nextFixtureImpacts": [],
           "impactFixtureWindow": 0
@@ -626,16 +562,8 @@
           "likely": null,
           "guaranteed": null,
           "target_matches": 0,
-          "method": "Exact all-combinations",
-          "ownWinBuckets": [
-            {
-              "wins": 0,
-              "scenarios": 1,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            }
-          ],
+          "method": "Final standings",
+          "ownWinBuckets": [],
           "fixtureImpacts": [],
           "nextFixtureImpacts": [],
           "impactFixtureWindow": 0
@@ -645,16 +573,8 @@
           "likely": null,
           "guaranteed": null,
           "target_matches": 0,
-          "method": "Exact all-combinations",
-          "ownWinBuckets": [
-            {
-              "wins": 0,
-              "scenarios": 1,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            }
-          ],
+          "method": "Final standings",
+          "ownWinBuckets": [],
           "fixtureImpacts": [],
           "nextFixtureImpacts": [],
           "impactFixtureWindow": 0
@@ -667,120 +587,56 @@
           "clearRate": 100.0,
           "possibleRate": 100.0,
           "sharedTieAdjustedRate": 100.0,
-          "ownWinBuckets": [
-            {
-              "wins": 0,
-              "scenarios": 1,
-              "probability": 100.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 100.0
-            }
-          ],
+          "ownWinBuckets": [],
           "fixtureImpacts": []
         },
         "SCO": {
           "clearRate": 100.0,
           "possibleRate": 100.0,
           "sharedTieAdjustedRate": 100.0,
-          "ownWinBuckets": [
-            {
-              "wins": 0,
-              "scenarios": 1,
-              "probability": 100.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 100.0
-            }
-          ],
+          "ownWinBuckets": [],
           "fixtureImpacts": []
         },
         "REN": {
           "clearRate": 100.0,
           "possibleRate": 100.0,
           "sharedTieAdjustedRate": 100.0,
-          "ownWinBuckets": [
-            {
-              "wins": 0,
-              "scenarios": 1,
-              "probability": 100.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 100.0
-            }
-          ],
+          "ownWinBuckets": [],
+          "fixtureImpacts": []
+        },
+        "HEA": {
+          "clearRate": 100.0,
+          "possibleRate": 100.0,
+          "sharedTieAdjustedRate": 100.0,
+          "ownWinBuckets": [],
           "fixtureImpacts": []
         },
         "STR": {
           "clearRate": 0.0,
-          "possibleRate": 100.0,
-          "sharedTieAdjustedRate": 50.0,
-          "ownWinBuckets": [
-            {
-              "wins": 0,
-              "scenarios": 1,
-              "probability": 50.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 0.0
-            }
-          ],
-          "fixtureImpacts": []
-        },
-        "HEA": {
-          "clearRate": 0.0,
-          "possibleRate": 100.0,
-          "sharedTieAdjustedRate": 50.0,
-          "ownWinBuckets": [
-            {
-              "wins": 0,
-              "scenarios": 1,
-              "probability": 50.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 0.0
-            }
-          ],
+          "possibleRate": 0.0,
+          "sharedTieAdjustedRate": 0.0,
+          "ownWinBuckets": [],
           "fixtureImpacts": []
         },
         "THU": {
           "clearRate": 0.0,
           "possibleRate": 0.0,
           "sharedTieAdjustedRate": 0.0,
-          "ownWinBuckets": [
-            {
-              "wins": 0,
-              "scenarios": 1,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            }
-          ],
+          "ownWinBuckets": [],
           "fixtureImpacts": []
         },
         "STA": {
           "clearRate": 0.0,
           "possibleRate": 0.0,
           "sharedTieAdjustedRate": 0.0,
-          "ownWinBuckets": [
-            {
-              "wins": 0,
-              "scenarios": 1,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            }
-          ],
+          "ownWinBuckets": [],
           "fixtureImpacts": []
         },
         "HUR": {
           "clearRate": 0.0,
           "possibleRate": 0.0,
           "sharedTieAdjustedRate": 0.0,
-          "ownWinBuckets": [
-            {
-              "wins": 0,
-              "scenarios": 1,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            }
-          ],
+          "ownWinBuckets": [],
           "fixtureImpacts": []
         }
       },
@@ -789,137 +645,59 @@
           "clearRate": 100.0,
           "possibleRate": 100.0,
           "sharedTieAdjustedRate": 100.0,
-          "ownWinBuckets": [
-            {
-              "wins": 0,
-              "scenarios": 1,
-              "probability": 100.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 100.0
-            }
-          ],
+          "ownWinBuckets": [],
           "fixtureImpacts": []
         },
         "SCO": {
           "clearRate": 0.0,
           "possibleRate": 0.0,
           "sharedTieAdjustedRate": 0.0,
-          "ownWinBuckets": [
-            {
-              "wins": 0,
-              "scenarios": 1,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            }
-          ],
+          "ownWinBuckets": [],
           "fixtureImpacts": []
         },
         "REN": {
           "clearRate": 0.0,
           "possibleRate": 0.0,
           "sharedTieAdjustedRate": 0.0,
-          "ownWinBuckets": [
-            {
-              "wins": 0,
-              "scenarios": 1,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            }
-          ],
-          "fixtureImpacts": []
-        },
-        "STR": {
-          "clearRate": 0.0,
-          "possibleRate": 0.0,
-          "sharedTieAdjustedRate": 0.0,
-          "ownWinBuckets": [
-            {
-              "wins": 0,
-              "scenarios": 1,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            }
-          ],
+          "ownWinBuckets": [],
           "fixtureImpacts": []
         },
         "HEA": {
           "clearRate": 0.0,
           "possibleRate": 0.0,
           "sharedTieAdjustedRate": 0.0,
-          "ownWinBuckets": [
-            {
-              "wins": 0,
-              "scenarios": 1,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            }
-          ],
+          "ownWinBuckets": [],
+          "fixtureImpacts": []
+        },
+        "STR": {
+          "clearRate": 0.0,
+          "possibleRate": 0.0,
+          "sharedTieAdjustedRate": 0.0,
+          "ownWinBuckets": [],
           "fixtureImpacts": []
         },
         "THU": {
           "clearRate": 0.0,
           "possibleRate": 0.0,
           "sharedTieAdjustedRate": 0.0,
-          "ownWinBuckets": [
-            {
-              "wins": 0,
-              "scenarios": 1,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            }
-          ],
+          "ownWinBuckets": [],
           "fixtureImpacts": []
         },
         "STA": {
           "clearRate": 0.0,
           "possibleRate": 0.0,
           "sharedTieAdjustedRate": 0.0,
-          "ownWinBuckets": [
-            {
-              "wins": 0,
-              "scenarios": 1,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            }
-          ],
+          "ownWinBuckets": [],
           "fixtureImpacts": []
         },
         "HUR": {
           "clearRate": 0.0,
           "possibleRate": 0.0,
           "sharedTieAdjustedRate": 0.0,
-          "ownWinBuckets": [
-            {
-              "wins": 0,
-              "scenarios": 1,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            }
-          ],
+          "ownWinBuckets": [],
           "fixtureImpacts": []
         }
       }
-    }
-  },
-  "movement": {
-    "since": "2026-11-28T16:05:53Z",
-    "tier": "top4",
-    "changes": {
-      "SIX": 0.0,
-      "SCO": 0.0,
-      "REN": 0.0,
-      "STR": -37.5,
-      "HEA": 37.5,
-      "THU": 0.0,
-      "STA": 0.0,
-      "HUR": 0.0
     }
   }
 }
