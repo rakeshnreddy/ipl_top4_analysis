@@ -1,11 +1,11 @@
 {
   "metadata": {
     "season": "2026",
-    "generated_at": "2026-12-13T22:45:02Z",
+    "generated_at": "2026-12-15T03:26:01Z",
     "source": "CricketData",
     "source_url": "https://cricketdata.org/",
     "data_freshness_status": "warning",
-    "season_status": "league_stage",
+    "season_status": "playoffs",
     "warnings": [
       "CricketData points table could not be used for NRR: CricketData points payload did not contain a standings table",
       "CricketData did not provide usable NRR for DV, MIE, DUC, ADKR, GG, SJW; probabilities were generated without NRR."
@@ -86,6 +86,19 @@
   },
   "standings": [
     {
+      "teamKey": "ADKR",
+      "shortName": "ADKR",
+      "fullName": "Abu Dhabi Knight Riders",
+      "matches": 10,
+      "wins": 6,
+      "losses": 4,
+      "noResult": 0,
+      "points": 12,
+      "nrr": null,
+      "rank": 1,
+      "remainingMatches": 0
+    },
+    {
       "teamKey": "GG",
       "shortName": "GG",
       "fullName": "Gulf Giants",
@@ -95,7 +108,7 @@
       "noResult": 0,
       "points": 12,
       "nrr": null,
-      "rank": 1,
+      "rank": 2,
       "remainingMatches": 0
     },
     {
@@ -108,34 +121,21 @@
       "noResult": 0,
       "points": 12,
       "nrr": null,
-      "rank": 2,
-      "remainingMatches": 0
-    },
-    {
-      "teamKey": "ADKR",
-      "shortName": "ADKR",
-      "fullName": "Abu Dhabi Knight Riders",
-      "matches": 9,
-      "wins": 5,
-      "losses": 4,
-      "noResult": 0,
-      "points": 10,
-      "nrr": null,
       "rank": 3,
-      "remainingMatches": 1
+      "remainingMatches": 0
     },
     {
       "teamKey": "DUC",
       "shortName": "DUC",
       "fullName": "Dubai Capitals",
-      "matches": 9,
+      "matches": 10,
       "wins": 5,
-      "losses": 4,
+      "losses": 5,
       "noResult": 0,
       "points": 10,
       "nrr": null,
       "rank": 4,
-      "remainingMatches": 1
+      "remainingMatches": 0
     },
     {
       "teamKey": "SJW",
@@ -164,32 +164,28 @@
       "remainingMatches": 0
     }
   ],
-  "fixtures": [
-    {
-      "id": "415adae3-e726-4beb-af59-ff4fcf030769",
-      "matchNo": 30,
-      "teamA": "ADKR",
-      "teamB": "DUC",
-      "dateTimeGMT": "2026-12-14T14:30:00Z",
-      "dateTimeLocal": null,
-      "venue": "Zayed Cricket Stadium, Abu Dhabi",
-      "status": "scheduled",
-      "sourceUrl": "https://api.cricapi.com/v1/series_info"
-    }
-  ],
+  "fixtures": [],
   "analysis": {
     "method": "Exact all-combinations",
-    "simulationCount": 2,
-    "generatedAt": "2026-12-13T22:45:02Z",
-    "stateCount": 2,
+    "simulationCount": 1,
+    "generatedAt": "2026-12-15T03:26:01Z",
+    "stateCount": 1,
     "modelNotes": [
       "Every remaining fixture winner combination is evaluated exactly through a compressed final-state dynamic program.",
       "Future NRR movement is excluded; teams tied on points and wins share open top-N slots fractionally.",
       "Teams with identical records can have different probabilities because remaining fixtures and direct rival games change the exact scenario tree.",
       "Current NRR is displayed when the source provides it; probability math does not require NRR.",
-      "Fixture-impact guidance is computed for the next 1 fixture(s)."
+      "Fixture-impact guidance is computed for the next 0 fixture(s)."
     ],
     "overallProbabilities": {
+      "ADKR": {
+        "top4": 100.0,
+        "top2": 66.67,
+        "top4Clear": 100.0,
+        "top2Clear": 0.0,
+        "top4Possible": 100.0,
+        "top2Possible": 100.0
+      },
       "GG": {
         "top4": 100.0,
         "top2": 66.67,
@@ -206,21 +202,13 @@
         "top4Possible": 100.0,
         "top2Possible": 100.0
       },
-      "ADKR": {
-        "top4": 100.0,
-        "top2": 33.33,
-        "top4Clear": 100.0,
-        "top2Clear": 0.0,
-        "top4Possible": 100.0,
-        "top2Possible": 50.0
-      },
       "DUC": {
         "top4": 100.0,
-        "top2": 33.33,
+        "top2": 0.0,
         "top4Clear": 100.0,
         "top2Clear": 0.0,
         "top4Possible": 100.0,
-        "top2Possible": 50.0
+        "top2Possible": 0.0
       },
       "SJW": {
         "top4": 0.0,
@@ -241,120 +229,79 @@
     },
     "teamAnalysis": {
       "4": {
+        "ADKR": {
+          "percentage": 100.0,
+          "results_df": {}
+        },
         "GG": {
           "percentage": 100.0,
-          "results_df": {
-            "M30: ADKR vs DUC": {
-              "Outcome": "Either result",
-              "Impact": 0.0
-            }
-          }
+          "results_df": {}
         },
         "MIE": {
           "percentage": 100.0,
-          "results_df": {
-            "M30: ADKR vs DUC": {
-              "Outcome": "Either result",
-              "Impact": 0.0
-            }
-          }
-        },
-        "ADKR": {
-          "percentage": 100.0,
-          "results_df": {
-            "M30: ADKR vs DUC": {
-              "Outcome": "Either result",
-              "Impact": 0.0
-            }
-          }
+          "results_df": {}
         },
         "DUC": {
           "percentage": 100.0,
-          "results_df": {
-            "M30: ADKR vs DUC": {
-              "Outcome": "Either result",
-              "Impact": 0.0
-            }
-          }
+          "results_df": {}
         },
         "SJW": {
           "percentage": 0.0,
-          "results_df": {
-            "M30: ADKR vs DUC": {
-              "Outcome": "Either result",
-              "Impact": 0.0
-            }
-          }
+          "results_df": {}
         },
         "DV": {
           "percentage": 0.0,
-          "results_df": {
-            "M30: ADKR vs DUC": {
-              "Outcome": "Either result",
-              "Impact": 0.0
-            }
-          }
+          "results_df": {}
         }
       },
       "2": {
+        "ADKR": {
+          "percentage": 66.67,
+          "results_df": {}
+        },
         "GG": {
           "percentage": 66.67,
-          "results_df": {
-            "M30: ADKR vs DUC": {
-              "Outcome": "Either result",
-              "Impact": 0.0
-            }
-          }
+          "results_df": {}
         },
         "MIE": {
           "percentage": 66.67,
-          "results_df": {
-            "M30: ADKR vs DUC": {
-              "Outcome": "Either result",
-              "Impact": 0.0
-            }
-          }
-        },
-        "ADKR": {
-          "percentage": 33.33,
-          "results_df": {
-            "M30: ADKR vs DUC": {
-              "Outcome": "ADKR beat DUC",
-              "Impact": 66.67
-            }
-          }
+          "results_df": {}
         },
         "DUC": {
-          "percentage": 33.33,
-          "results_df": {
-            "M30: ADKR vs DUC": {
-              "Outcome": "DUC beat ADKR",
-              "Impact": 66.67
-            }
-          }
+          "percentage": 0.0,
+          "results_df": {}
         },
         "SJW": {
           "percentage": 0.0,
-          "results_df": {
-            "M30: ADKR vs DUC": {
-              "Outcome": "Either result",
-              "Impact": 0.0
-            }
-          }
+          "results_df": {}
         },
         "DV": {
           "percentage": 0.0,
-          "results_df": {
-            "M30: ADKR vs DUC": {
-              "Outcome": "Either result",
-              "Impact": 0.0
-            }
-          }
+          "results_df": {}
         }
       }
     },
     "qualificationPath": {
       "4": {
+        "ADKR": {
+          "possible": 0,
+          "likely": 0,
+          "guaranteed": 0,
+          "target_matches": 0,
+          "method": "Exact all-combinations",
+          "ownWinBuckets": [
+            {
+              "wins": 0,
+              "scenarios": 1,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            }
+          ],
+          "fixtureImpacts": [],
+          "nextFixtureImpacts": [],
+          "impactFixtureWindow": 0
+        },
         "GG": {
           "possible": 0,
           "likely": 0,
@@ -364,41 +311,15 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 2,
+              "scenarios": 1,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
             }
           ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "415adae3-e726-4beb-af59-ff4fcf030769",
-              "matchNo": 30,
-              "label": "M30: ADKR vs DUC",
-              "teamA": "ADKR",
-              "teamB": "DUC",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 100.0,
-              "teamBWinProbability": 100.0,
-              "impact": 0.0
-            }
-          ],
-          "nextFixtureImpacts": [
-            {
-              "fixtureId": "415adae3-e726-4beb-af59-ff4fcf030769",
-              "matchNo": 30,
-              "label": "M30: ADKR vs DUC",
-              "teamA": "ADKR",
-              "teamB": "DUC",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 100.0,
-              "teamBWinProbability": 100.0,
-              "impact": 0.0
-            }
-          ],
-          "impactFixtureWindow": 1
+          "fixtureImpacts": [],
+          "nextFixtureImpacts": [],
+          "impactFixtureWindow": 0
         },
         "MIE": {
           "possible": 0,
@@ -409,99 +330,21 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 2,
-              "probability": 100.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 100.0
-            }
-          ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "415adae3-e726-4beb-af59-ff4fcf030769",
-              "matchNo": 30,
-              "label": "M30: ADKR vs DUC",
-              "teamA": "ADKR",
-              "teamB": "DUC",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 100.0,
-              "teamBWinProbability": 100.0,
-              "impact": 0.0
-            }
-          ],
-          "nextFixtureImpacts": [
-            {
-              "fixtureId": "415adae3-e726-4beb-af59-ff4fcf030769",
-              "matchNo": 30,
-              "label": "M30: ADKR vs DUC",
-              "teamA": "ADKR",
-              "teamB": "DUC",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 100.0,
-              "teamBWinProbability": 100.0,
-              "impact": 0.0
-            }
-          ],
-          "impactFixtureWindow": 1
-        },
-        "ADKR": {
-          "possible": 0,
-          "likely": 0,
-          "guaranteed": 0,
-          "target_matches": 1,
-          "method": "Exact all-combinations",
-          "ownWinBuckets": [
-            {
-              "wins": 0,
-              "scenarios": 1,
-              "probability": 100.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 100.0
-            },
-            {
-              "wins": 1,
               "scenarios": 1,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
             }
           ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "415adae3-e726-4beb-af59-ff4fcf030769",
-              "matchNo": 30,
-              "label": "M30: ADKR vs DUC",
-              "teamA": "ADKR",
-              "teamB": "DUC",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 100.0,
-              "teamBWinProbability": 100.0,
-              "impact": 0.0
-            }
-          ],
-          "nextFixtureImpacts": [
-            {
-              "fixtureId": "415adae3-e726-4beb-af59-ff4fcf030769",
-              "matchNo": 30,
-              "label": "M30: ADKR vs DUC",
-              "teamA": "ADKR",
-              "teamB": "DUC",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 100.0,
-              "teamBWinProbability": 100.0,
-              "impact": 0.0
-            }
-          ],
-          "impactFixtureWindow": 1
+          "fixtureImpacts": [],
+          "nextFixtureImpacts": [],
+          "impactFixtureWindow": 0
         },
         "DUC": {
           "possible": 0,
           "likely": 0,
           "guaranteed": 0,
-          "target_matches": 1,
+          "target_matches": 0,
           "method": "Exact all-combinations",
           "ownWinBuckets": [
             {
@@ -510,44 +353,11 @@
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
-            },
-            {
-              "wins": 1,
-              "scenarios": 1,
-              "probability": 100.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 100.0
             }
           ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "415adae3-e726-4beb-af59-ff4fcf030769",
-              "matchNo": 30,
-              "label": "M30: ADKR vs DUC",
-              "teamA": "ADKR",
-              "teamB": "DUC",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 100.0,
-              "teamBWinProbability": 100.0,
-              "impact": 0.0
-            }
-          ],
-          "nextFixtureImpacts": [
-            {
-              "fixtureId": "415adae3-e726-4beb-af59-ff4fcf030769",
-              "matchNo": 30,
-              "label": "M30: ADKR vs DUC",
-              "teamA": "ADKR",
-              "teamB": "DUC",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 100.0,
-              "teamBWinProbability": 100.0,
-              "impact": 0.0
-            }
-          ],
-          "impactFixtureWindow": 1
+          "fixtureImpacts": [],
+          "nextFixtureImpacts": [],
+          "impactFixtureWindow": 0
         },
         "SJW": {
           "possible": null,
@@ -558,41 +368,15 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 2,
+              "scenarios": 1,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             }
           ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "415adae3-e726-4beb-af59-ff4fcf030769",
-              "matchNo": 30,
-              "label": "M30: ADKR vs DUC",
-              "teamA": "ADKR",
-              "teamB": "DUC",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 0.0,
-              "teamBWinProbability": 0.0,
-              "impact": 0.0
-            }
-          ],
-          "nextFixtureImpacts": [
-            {
-              "fixtureId": "415adae3-e726-4beb-af59-ff4fcf030769",
-              "matchNo": 30,
-              "label": "M30: ADKR vs DUC",
-              "teamA": "ADKR",
-              "teamB": "DUC",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 0.0,
-              "teamBWinProbability": 0.0,
-              "impact": 0.0
-            }
-          ],
-          "impactFixtureWindow": 1
+          "fixtureImpacts": [],
+          "nextFixtureImpacts": [],
+          "impactFixtureWindow": 0
         },
         "DV": {
           "possible": null,
@@ -603,44 +387,37 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 2,
+              "scenarios": 1,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             }
           ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "415adae3-e726-4beb-af59-ff4fcf030769",
-              "matchNo": 30,
-              "label": "M30: ADKR vs DUC",
-              "teamA": "ADKR",
-              "teamB": "DUC",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 0.0,
-              "teamBWinProbability": 0.0,
-              "impact": 0.0
-            }
-          ],
-          "nextFixtureImpacts": [
-            {
-              "fixtureId": "415adae3-e726-4beb-af59-ff4fcf030769",
-              "matchNo": 30,
-              "label": "M30: ADKR vs DUC",
-              "teamA": "ADKR",
-              "teamB": "DUC",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 0.0,
-              "teamBWinProbability": 0.0,
-              "impact": 0.0
-            }
-          ],
-          "impactFixtureWindow": 1
+          "fixtureImpacts": [],
+          "nextFixtureImpacts": [],
+          "impactFixtureWindow": 0
         }
       },
       "2": {
+        "ADKR": {
+          "possible": 0,
+          "likely": 0,
+          "guaranteed": null,
+          "target_matches": 0,
+          "method": "Exact all-combinations",
+          "ownWinBuckets": [
+            {
+              "wins": 0,
+              "scenarios": 1,
+              "probability": 66.67,
+              "possibleRate": 100.0,
+              "guaranteedRate": 0.0
+            }
+          ],
+          "fixtureImpacts": [],
+          "nextFixtureImpacts": [],
+          "impactFixtureWindow": 0
+        },
         "GG": {
           "possible": 0,
           "likely": 0,
@@ -650,41 +427,15 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 2,
+              "scenarios": 1,
               "probability": 66.67,
               "possibleRate": 100.0,
               "guaranteedRate": 0.0
             }
           ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "415adae3-e726-4beb-af59-ff4fcf030769",
-              "matchNo": 30,
-              "label": "M30: ADKR vs DUC",
-              "teamA": "ADKR",
-              "teamB": "DUC",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 66.67,
-              "teamBWinProbability": 66.67,
-              "impact": 0.0
-            }
-          ],
-          "nextFixtureImpacts": [
-            {
-              "fixtureId": "415adae3-e726-4beb-af59-ff4fcf030769",
-              "matchNo": 30,
-              "label": "M30: ADKR vs DUC",
-              "teamA": "ADKR",
-              "teamB": "DUC",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 66.67,
-              "teamBWinProbability": 66.67,
-              "impact": 0.0
-            }
-          ],
-          "impactFixtureWindow": 1
+          "fixtureImpacts": [],
+          "nextFixtureImpacts": [],
+          "impactFixtureWindow": 0
         },
         "MIE": {
           "possible": 0,
@@ -695,99 +446,21 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 2,
-              "probability": 66.67,
-              "possibleRate": 100.0,
-              "guaranteedRate": 0.0
-            }
-          ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "415adae3-e726-4beb-af59-ff4fcf030769",
-              "matchNo": 30,
-              "label": "M30: ADKR vs DUC",
-              "teamA": "ADKR",
-              "teamB": "DUC",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 66.67,
-              "teamBWinProbability": 66.67,
-              "impact": 0.0
-            }
-          ],
-          "nextFixtureImpacts": [
-            {
-              "fixtureId": "415adae3-e726-4beb-af59-ff4fcf030769",
-              "matchNo": 30,
-              "label": "M30: ADKR vs DUC",
-              "teamA": "ADKR",
-              "teamB": "DUC",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 66.67,
-              "teamBWinProbability": 66.67,
-              "impact": 0.0
-            }
-          ],
-          "impactFixtureWindow": 1
-        },
-        "ADKR": {
-          "possible": 1,
-          "likely": 1,
-          "guaranteed": null,
-          "target_matches": 1,
-          "method": "Exact all-combinations",
-          "ownWinBuckets": [
-            {
-              "wins": 0,
-              "scenarios": 1,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 1,
               "scenarios": 1,
               "probability": 66.67,
               "possibleRate": 100.0,
               "guaranteedRate": 0.0
             }
           ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "415adae3-e726-4beb-af59-ff4fcf030769",
-              "matchNo": 30,
-              "label": "M30: ADKR vs DUC",
-              "teamA": "ADKR",
-              "teamB": "DUC",
-              "preferredWinner": "ADKR",
-              "preferredLabel": "ADKR beat DUC",
-              "teamAWinProbability": 66.67,
-              "teamBWinProbability": 0.0,
-              "impact": 66.67
-            }
-          ],
-          "nextFixtureImpacts": [
-            {
-              "fixtureId": "415adae3-e726-4beb-af59-ff4fcf030769",
-              "matchNo": 30,
-              "label": "M30: ADKR vs DUC",
-              "teamA": "ADKR",
-              "teamB": "DUC",
-              "preferredWinner": "ADKR",
-              "preferredLabel": "ADKR beat DUC",
-              "teamAWinProbability": 66.67,
-              "teamBWinProbability": 0.0,
-              "impact": 66.67
-            }
-          ],
-          "impactFixtureWindow": 1
+          "fixtureImpacts": [],
+          "nextFixtureImpacts": [],
+          "impactFixtureWindow": 0
         },
         "DUC": {
-          "possible": 1,
-          "likely": 1,
+          "possible": null,
+          "likely": null,
           "guaranteed": null,
-          "target_matches": 1,
+          "target_matches": 0,
           "method": "Exact all-combinations",
           "ownWinBuckets": [
             {
@@ -796,44 +469,11 @@
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
-            },
-            {
-              "wins": 1,
-              "scenarios": 1,
-              "probability": 66.67,
-              "possibleRate": 100.0,
-              "guaranteedRate": 0.0
             }
           ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "415adae3-e726-4beb-af59-ff4fcf030769",
-              "matchNo": 30,
-              "label": "M30: ADKR vs DUC",
-              "teamA": "ADKR",
-              "teamB": "DUC",
-              "preferredWinner": "DUC",
-              "preferredLabel": "DUC beat ADKR",
-              "teamAWinProbability": 0.0,
-              "teamBWinProbability": 66.67,
-              "impact": 66.67
-            }
-          ],
-          "nextFixtureImpacts": [
-            {
-              "fixtureId": "415adae3-e726-4beb-af59-ff4fcf030769",
-              "matchNo": 30,
-              "label": "M30: ADKR vs DUC",
-              "teamA": "ADKR",
-              "teamB": "DUC",
-              "preferredWinner": "DUC",
-              "preferredLabel": "DUC beat ADKR",
-              "teamAWinProbability": 0.0,
-              "teamBWinProbability": 66.67,
-              "impact": 66.67
-            }
-          ],
-          "impactFixtureWindow": 1
+          "fixtureImpacts": [],
+          "nextFixtureImpacts": [],
+          "impactFixtureWindow": 0
         },
         "SJW": {
           "possible": null,
@@ -844,41 +484,15 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 2,
+              "scenarios": 1,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             }
           ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "415adae3-e726-4beb-af59-ff4fcf030769",
-              "matchNo": 30,
-              "label": "M30: ADKR vs DUC",
-              "teamA": "ADKR",
-              "teamB": "DUC",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 0.0,
-              "teamBWinProbability": 0.0,
-              "impact": 0.0
-            }
-          ],
-          "nextFixtureImpacts": [
-            {
-              "fixtureId": "415adae3-e726-4beb-af59-ff4fcf030769",
-              "matchNo": 30,
-              "label": "M30: ADKR vs DUC",
-              "teamA": "ADKR",
-              "teamB": "DUC",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 0.0,
-              "teamBWinProbability": 0.0,
-              "impact": 0.0
-            }
-          ],
-          "impactFixtureWindow": 1
+          "fixtureImpacts": [],
+          "nextFixtureImpacts": [],
+          "impactFixtureWindow": 0
         },
         "DV": {
           "possible": null,
@@ -889,102 +503,20 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 2,
+              "scenarios": 1,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             }
           ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "415adae3-e726-4beb-af59-ff4fcf030769",
-              "matchNo": 30,
-              "label": "M30: ADKR vs DUC",
-              "teamA": "ADKR",
-              "teamB": "DUC",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 0.0,
-              "teamBWinProbability": 0.0,
-              "impact": 0.0
-            }
-          ],
-          "nextFixtureImpacts": [
-            {
-              "fixtureId": "415adae3-e726-4beb-af59-ff4fcf030769",
-              "matchNo": 30,
-              "label": "M30: ADKR vs DUC",
-              "teamA": "ADKR",
-              "teamB": "DUC",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 0.0,
-              "teamBWinProbability": 0.0,
-              "impact": 0.0
-            }
-          ],
-          "impactFixtureWindow": 1
+          "fixtureImpacts": [],
+          "nextFixtureImpacts": [],
+          "impactFixtureWindow": 0
         }
       }
     },
     "scenarioBreakdown": {
       "4": {
-        "GG": {
-          "clearRate": 100.0,
-          "possibleRate": 100.0,
-          "sharedTieAdjustedRate": 100.0,
-          "ownWinBuckets": [
-            {
-              "wins": 0,
-              "scenarios": 2,
-              "probability": 100.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 100.0
-            }
-          ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "415adae3-e726-4beb-af59-ff4fcf030769",
-              "matchNo": 30,
-              "label": "M30: ADKR vs DUC",
-              "teamA": "ADKR",
-              "teamB": "DUC",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 100.0,
-              "teamBWinProbability": 100.0,
-              "impact": 0.0
-            }
-          ]
-        },
-        "MIE": {
-          "clearRate": 100.0,
-          "possibleRate": 100.0,
-          "sharedTieAdjustedRate": 100.0,
-          "ownWinBuckets": [
-            {
-              "wins": 0,
-              "scenarios": 2,
-              "probability": 100.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 100.0
-            }
-          ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "415adae3-e726-4beb-af59-ff4fcf030769",
-              "matchNo": 30,
-              "label": "M30: ADKR vs DUC",
-              "teamA": "ADKR",
-              "teamB": "DUC",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 100.0,
-              "teamBWinProbability": 100.0,
-              "impact": 0.0
-            }
-          ]
-        },
         "ADKR": {
           "clearRate": 100.0,
           "possibleRate": 100.0,
@@ -996,29 +528,39 @@
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
-            },
+            }
+          ],
+          "fixtureImpacts": []
+        },
+        "GG": {
+          "clearRate": 100.0,
+          "possibleRate": 100.0,
+          "sharedTieAdjustedRate": 100.0,
+          "ownWinBuckets": [
             {
-              "wins": 1,
+              "wins": 0,
               "scenarios": 1,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
             }
           ],
-          "fixtureImpacts": [
+          "fixtureImpacts": []
+        },
+        "MIE": {
+          "clearRate": 100.0,
+          "possibleRate": 100.0,
+          "sharedTieAdjustedRate": 100.0,
+          "ownWinBuckets": [
             {
-              "fixtureId": "415adae3-e726-4beb-af59-ff4fcf030769",
-              "matchNo": 30,
-              "label": "M30: ADKR vs DUC",
-              "teamA": "ADKR",
-              "teamB": "DUC",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 100.0,
-              "teamBWinProbability": 100.0,
-              "impact": 0.0
+              "wins": 0,
+              "scenarios": 1,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
             }
-          ]
+          ],
+          "fixtureImpacts": []
         },
         "DUC": {
           "clearRate": 100.0,
@@ -1031,29 +573,9 @@
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
-            },
-            {
-              "wins": 1,
-              "scenarios": 1,
-              "probability": 100.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 100.0
             }
           ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "415adae3-e726-4beb-af59-ff4fcf030769",
-              "matchNo": 30,
-              "label": "M30: ADKR vs DUC",
-              "teamA": "ADKR",
-              "teamB": "DUC",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 100.0,
-              "teamBWinProbability": 100.0,
-              "impact": 0.0
-            }
-          ]
+          "fixtureImpacts": []
         },
         "SJW": {
           "clearRate": 0.0,
@@ -1062,26 +584,13 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 2,
+              "scenarios": 1,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             }
           ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "415adae3-e726-4beb-af59-ff4fcf030769",
-              "matchNo": 30,
-              "label": "M30: ADKR vs DUC",
-              "teamA": "ADKR",
-              "teamB": "DUC",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 0.0,
-              "teamBWinProbability": 0.0,
-              "impact": 0.0
-            }
-          ]
+          "fixtureImpacts": []
         },
         "DV": {
           "clearRate": 0.0,
@@ -1090,29 +599,31 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 2,
+              "scenarios": 1,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             }
           ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "415adae3-e726-4beb-af59-ff4fcf030769",
-              "matchNo": 30,
-              "label": "M30: ADKR vs DUC",
-              "teamA": "ADKR",
-              "teamB": "DUC",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 0.0,
-              "teamBWinProbability": 0.0,
-              "impact": 0.0
-            }
-          ]
+          "fixtureImpacts": []
         }
       },
       "2": {
+        "ADKR": {
+          "clearRate": 0.0,
+          "possibleRate": 100.0,
+          "sharedTieAdjustedRate": 66.67,
+          "ownWinBuckets": [
+            {
+              "wins": 0,
+              "scenarios": 1,
+              "probability": 66.67,
+              "possibleRate": 100.0,
+              "guaranteedRate": 0.0
+            }
+          ],
+          "fixtureImpacts": []
+        },
         "GG": {
           "clearRate": 0.0,
           "possibleRate": 100.0,
@@ -1120,26 +631,13 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 2,
+              "scenarios": 1,
               "probability": 66.67,
               "possibleRate": 100.0,
               "guaranteedRate": 0.0
             }
           ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "415adae3-e726-4beb-af59-ff4fcf030769",
-              "matchNo": 30,
-              "label": "M30: ADKR vs DUC",
-              "teamA": "ADKR",
-              "teamB": "DUC",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 66.67,
-              "teamBWinProbability": 66.67,
-              "impact": 0.0
-            }
-          ]
+          "fixtureImpacts": []
         },
         "MIE": {
           "clearRate": 0.0,
@@ -1148,66 +646,18 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 2,
-              "probability": 66.67,
-              "possibleRate": 100.0,
-              "guaranteedRate": 0.0
-            }
-          ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "415adae3-e726-4beb-af59-ff4fcf030769",
-              "matchNo": 30,
-              "label": "M30: ADKR vs DUC",
-              "teamA": "ADKR",
-              "teamB": "DUC",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 66.67,
-              "teamBWinProbability": 66.67,
-              "impact": 0.0
-            }
-          ]
-        },
-        "ADKR": {
-          "clearRate": 0.0,
-          "possibleRate": 50.0,
-          "sharedTieAdjustedRate": 33.33,
-          "ownWinBuckets": [
-            {
-              "wins": 0,
-              "scenarios": 1,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 1,
               "scenarios": 1,
               "probability": 66.67,
               "possibleRate": 100.0,
               "guaranteedRate": 0.0
             }
           ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "415adae3-e726-4beb-af59-ff4fcf030769",
-              "matchNo": 30,
-              "label": "M30: ADKR vs DUC",
-              "teamA": "ADKR",
-              "teamB": "DUC",
-              "preferredWinner": "ADKR",
-              "preferredLabel": "ADKR beat DUC",
-              "teamAWinProbability": 66.67,
-              "teamBWinProbability": 0.0,
-              "impact": 66.67
-            }
-          ]
+          "fixtureImpacts": []
         },
         "DUC": {
           "clearRate": 0.0,
-          "possibleRate": 50.0,
-          "sharedTieAdjustedRate": 33.33,
+          "possibleRate": 0.0,
+          "sharedTieAdjustedRate": 0.0,
           "ownWinBuckets": [
             {
               "wins": 0,
@@ -1215,29 +665,9 @@
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
-            },
-            {
-              "wins": 1,
-              "scenarios": 1,
-              "probability": 66.67,
-              "possibleRate": 100.0,
-              "guaranteedRate": 0.0
             }
           ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "415adae3-e726-4beb-af59-ff4fcf030769",
-              "matchNo": 30,
-              "label": "M30: ADKR vs DUC",
-              "teamA": "ADKR",
-              "teamB": "DUC",
-              "preferredWinner": "DUC",
-              "preferredLabel": "DUC beat ADKR",
-              "teamAWinProbability": 0.0,
-              "teamBWinProbability": 66.67,
-              "impact": 66.67
-            }
-          ]
+          "fixtureImpacts": []
         },
         "SJW": {
           "clearRate": 0.0,
@@ -1246,26 +676,13 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 2,
+              "scenarios": 1,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             }
           ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "415adae3-e726-4beb-af59-ff4fcf030769",
-              "matchNo": 30,
-              "label": "M30: ADKR vs DUC",
-              "teamA": "ADKR",
-              "teamB": "DUC",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 0.0,
-              "teamBWinProbability": 0.0,
-              "impact": 0.0
-            }
-          ]
+          "fixtureImpacts": []
         },
         "DV": {
           "clearRate": 0.0,
@@ -1274,39 +691,26 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 2,
+              "scenarios": 1,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             }
           ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "415adae3-e726-4beb-af59-ff4fcf030769",
-              "matchNo": 30,
-              "label": "M30: ADKR vs DUC",
-              "teamA": "ADKR",
-              "teamB": "DUC",
-              "preferredWinner": "neutral",
-              "preferredLabel": "Either result",
-              "teamAWinProbability": 0.0,
-              "teamBWinProbability": 0.0,
-              "impact": 0.0
-            }
-          ]
+          "fixtureImpacts": []
         }
       }
     }
   },
   "movement": {
-    "since": "2026-12-12T23:00:02Z",
+    "since": "2026-12-13T22:45:02Z",
     "tier": "top4",
     "changes": {
+      "ADKR": 0.0,
       "GG": 0.0,
       "MIE": 0.0,
-      "ADKR": 0.0,
-      "DUC": 12.5,
-      "SJW": -12.5,
+      "DUC": 0.0,
+      "SJW": 0.0,
       "DV": 0.0
     }
   }
