@@ -425,6 +425,22 @@ def cricdata_tie(status: str) -> bool:
     return bool(re.search(r"\btied\b", status.lower()))
 
 
+PLAYOFF_NAME_WORDS = ("qualifier", "eliminator", "knockout", "challenger", "semi final", "final", "play off", "playoff")
+
+
+def is_cricdata_playoff(item: dict[str, Any]) -> bool:
+    """A playoff game by its name: CricketData gives these no "Nth Match" number.
+
+    The WBBL's "..., Knockout" and "..., Challenger" were counted as league games,
+    which put teams over their league total and stopped every build.
+    """
+    if cricdata_match_number(item) is not None:
+        return False
+    name = normalize_name(str(first_present(item, ("name", "matchName"), "")).replace("-", " "))
+    words = {normalize_name(stage.replace("-", " ")) for stage in LEAGUE.playoff_stages} | set(PLAYOFF_NAME_WORDS)
+    return any(re.search(rf"\b{re.escape(word)}\b", name) for word in words - {""})
+
+
 def derive_cricdata_standings_from_matches(payload: dict[str, Any]) -> list[dict[str, Any]]:
     table = {
         meta.key: {
@@ -453,6 +469,8 @@ def derive_cricdata_standings_from_matches(payload: dict[str, Any]) -> list[dict
             continue
         match_no = cricdata_match_number(item)
         if match_no is not None and match_no > LEAGUE_MATCH_COUNT:
+            continue
+        if is_cricdata_playoff(item):
             continue
 
         status = clean_text(str(first_present(item, ("status", "matchStatus", "state"), "")))
