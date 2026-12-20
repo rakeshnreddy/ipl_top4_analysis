@@ -1,12 +1,14 @@
 {
   "metadata": {
     "season": "2026-27",
-    "generated_at": "2026-12-20T13:10:03Z",
+    "generated_at": "2026-12-20T22:38:34Z",
     "source": "FixtureDownload",
     "source_url": "https://fixturedownload.com/",
-    "data_freshness_status": "fresh",
+    "data_freshness_status": "warning",
     "season_status": "in_progress",
-    "warnings": []
+    "warnings": [
+      "5 past fixtures have no result yet (postponed, or not yet updated at FixtureDownload); they are simulated as still to play."
+    ]
   },
   "league": {
     "id": "wsl-2026-27",
@@ -434,9 +436,8 @@
       "losses": 6,
       "goalsFor": 14,
       "goalsAgainst": 29,
-      "points": 7,
+      "points": 10,
       "goalDifference": -15,
-      "adjustment": -3,
       "form": [
         "D",
         "L",
@@ -2525,7 +2526,6 @@
       "Each remaining match is simulated 20,000 times from a Poisson goals model: team attack and defence ratings plus home advantage, fitted on this and last season with a 240-day half-life.",
       "Every simulated season also lets team strength drift (more when more of the season is left), because form, injuries and transfers change teams; without it, early-season odds were overconfident in backtests.",
       "Teams level on points are ranked by goal difference, then goals scored, then wins, then head-to-head points, then head-to-head goal difference; simulated seasons separate them by goal difference, then goals scored.",
-      "Points deductions in the official table: Crystal Palace -3.",
       "Backtested on 2025-26 in five leagues: match predictions score 0.20-0.21 (ranked probability score) against 0.22-0.23 for home/draw/away base rates; season odds were calibrated on 18 league-seasons since 2022-23.",
       "Backtested on the WSL's 2024-25 and 2025-26 seasons (263 matches): week-ahead predictions score 0.175 (ranked probability score) against 0.242 for home/draw/away base rates."
     ],
@@ -2539,26 +2539,26 @@
       "Aston Villa": {
         "title": 0.0,
         "ucl": 0.01,
-        "relegation": 0.04,
-        "bottom2": 2.06
+        "relegation": 0.06,
+        "bottom2": 3.23
       },
       "Birmingham City": {
         "title": 0.0,
         "ucl": 0.0,
-        "relegation": 5.71,
-        "bottom2": 49.78
+        "relegation": 6.27,
+        "bottom2": 61.83
       },
       "Brighton & Hove Albion": {
         "title": 0.0,
         "ucl": 0.13,
         "relegation": 0.01,
-        "bottom2": 0.12
+        "bottom2": 0.21
       },
       "Charlton Athletic": {
         "title": 0.0,
         "ucl": 0.0,
-        "relegation": 89.28,
-        "bottom2": 98.06
+        "relegation": 92.01,
+        "bottom2": 98.92
       },
       "Chelsea": {
         "title": 83.23,
@@ -2569,20 +2569,20 @@
       "Crystal Palace": {
         "title": 0.0,
         "ucl": 0.0,
-        "relegation": 4.86,
-        "bottom2": 46.12
+        "relegation": 1.49,
+        "bottom2": 29.77
       },
       "Everton": {
         "title": 0.0,
         "ucl": 0.0,
-        "relegation": 0.11,
-        "bottom2": 3.21
+        "relegation": 0.15,
+        "bottom2": 4.93
       },
       "Liverpool": {
         "title": 0.0,
         "ucl": 0.65,
         "relegation": 0.0,
-        "bottom2": 0.06
+        "bottom2": 0.09
       },
       "London City Lionesses": {
         "title": 0.84,
@@ -2611,8 +2611,8 @@
       "West Ham United": {
         "title": 0.0,
         "ucl": 0.04,
-        "relegation": 0.0,
-        "bottom2": 0.59
+        "relegation": 0.01,
+        "bottom2": 1.0
       }
     },
     "positions": {
@@ -2622,8 +2622,8 @@
         24.73,
         27.1,
         22.69,
-        14.12,
-        3.96,
+        14.11,
+        3.97,
         0.94,
         0.18,
         0.04,
@@ -2639,14 +2639,14 @@
         0.02,
         0.1,
         0.7,
-        3.76,
-        10.02,
-        18.6,
-        27.52,
-        27.64,
-        9.59,
-        2.02,
-        0.04
+        3.74,
+        9.81,
+        18.17,
+        25.83,
+        25.7,
+        12.69,
+        3.18,
+        0.06
       ],
       "Birmingham City": [
         0.0,
@@ -2656,13 +2656,13 @@
         0.0,
         0.0,
         0.1,
-        0.39,
-        1.32,
-        3.76,
-        10.12,
-        34.53,
-        44.06,
-        5.71
+        0.38,
+        1.26,
+        3.42,
+        8.63,
+        24.38,
+        55.56,
+        6.27
       ],
       "Brighton & Hove Albion": [
         0.0,
@@ -2671,13 +2671,13 @@
         0.67,
         2.28,
         7.48,
-        22.7,
-        29.68,
-        19.92,
-        11.27,
-        4.83,
-        0.92,
-        0.12,
+        22.61,
+        29.35,
+        19.68,
+        11.22,
+        5.03,
+        1.34,
+        0.21,
         0.0
       ],
       "Charlton Athletic": [
@@ -2690,11 +2690,11 @@
         0.0,
         0.0,
         0.02,
-        0.03,
-        0.1,
-        1.79,
-        8.78,
-        89.28
+        0.02,
+        0.08,
+        0.96,
+        6.92,
+        92.01
       ],
       "Chelsea": [
         83.24,
@@ -2718,15 +2718,15 @@
         0.0,
         0.0,
         0.0,
-        0.0,
-        0.08,
-        0.42,
-        1.5,
-        4.09,
-        10.71,
-        37.08,
-        41.26,
-        4.86
+        0.05,
+        0.38,
+        1.4,
+        3.66,
+        8.44,
+        16.76,
+        39.54,
+        28.28,
+        1.5
       ],
       "Everton": [
         0.0,
@@ -2735,14 +2735,14 @@
         0.0,
         0.06,
         0.48,
-        2.96,
-        7.65,
-        16.3,
-        25.28,
-        31.81,
-        12.22,
-        3.1,
-        0.11
+        2.95,
+        7.5,
+        15.72,
+        23.84,
+        28.59,
+        15.92,
+        4.78,
+        0.16
       ],
       "Liverpool": [
         0.0,
@@ -2750,14 +2750,14 @@
         0.57,
         1.94,
         5.04,
-        12.86,
-        32.82,
-        23.52,
-        13.38,
-        6.58,
-        2.64,
-        0.5,
-        0.06,
+        12.85,
+        32.75,
+        23.38,
+        13.2,
+        6.51,
+        2.76,
+        0.85,
+        0.09,
         0.0
       ],
       "London City Lionesses": [
@@ -2766,10 +2766,10 @@
         30.14,
         25.16,
         19.54,
-        10.7,
+        10.69,
         3.06,
         0.82,
-        0.11,
+        0.12,
         0.02,
         0.0,
         0.0,
@@ -2799,9 +2799,9 @@
         18.86,
         23.82,
         27.42,
-        10.77,
-        3.24,
-        0.86,
+        10.76,
+        3.25,
+        0.88,
         0.2,
         0.03,
         0.0,
@@ -2815,11 +2815,11 @@
         20.18,
         23.62,
         22.54,
-        8.47,
-        2.76,
+        8.46,
+        2.77,
         0.68,
         0.18,
-        0.02,
+        0.03,
         0.0,
         0.0,
         0.0
@@ -2831,13 +2831,13 @@
         0.2,
         0.74,
         3.07,
-        11.21,
-        20.56,
-        27.12,
-        21.04,
-        12.09,
-        3.34,
-        0.59,
+        11.14,
+        20.4,
+        26.44,
+        20.27,
+        12.38,
+        4.32,
+        1.0,
         0.0
       ]
     },
@@ -2848,15 +2848,15 @@
       },
       "Aston Villa": {
         "points": 27.4,
-        "position": 10.0
+        "position": 10.1
       },
       "Birmingham City": {
         "points": 18.0,
-        "position": 12.3
+        "position": 12.5
       },
       "Brighton & Hove Albion": {
         "points": 33.4,
-        "position": 8.1
+        "position": 8.2
       },
       "Charlton Athletic": {
         "points": 8.6,
@@ -2867,12 +2867,12 @@
         "position": 1.2
       },
       "Crystal Palace": {
-        "points": 18.5,
-        "position": 12.3
+        "points": 21.5,
+        "position": 11.8
       },
       "Everton": {
         "points": 26.4,
-        "position": 10.2
+        "position": 10.3
       },
       "Liverpool": {
         "points": 35.5,
@@ -2896,7 +2896,7 @@
       },
       "West Ham United": {
         "points": 31.0,
-        "position": 9.0
+        "position": 9.1
       }
     },
     "ratings": {
@@ -2980,23 +2980,10 @@
       "tier": "bottom2",
       "tierLabel": "Bottom 2",
       "team": "Birmingham City",
-      "swing": 23.8,
-      "ifHome": 58.9,
-      "ifDraw": 49.8,
-      "ifAway": 35.1
-    },
-    {
-      "fixtureId": "90",
-      "date": "2026-12-20T14:00:00Z",
-      "home": "Liverpool",
-      "away": "Crystal Palace",
-      "tier": "bottom2",
-      "tierLabel": "Bottom 2",
-      "team": "Crystal Palace",
-      "swing": 23.6,
-      "ifHome": 52.0,
-      "ifDraw": 42.9,
-      "ifAway": 28.4
+      "swing": 24.4,
+      "ifHome": 71.1,
+      "ifDraw": 62.3,
+      "ifAway": 46.7
     },
     {
       "fixtureId": "95",
@@ -3051,6 +3038,19 @@
       "ifAway": 33.5
     },
     {
+      "fixtureId": "90",
+      "date": "2026-12-20T14:00:00Z",
+      "home": "Liverpool",
+      "away": "Crystal Palace",
+      "tier": "bottom2",
+      "tierLabel": "Bottom 2",
+      "team": "Crystal Palace",
+      "swing": 18.6,
+      "ifHome": 34.5,
+      "ifDraw": 26.9,
+      "ifAway": 15.9
+    },
+    {
       "fixtureId": "96",
       "date": "2027-01-10T14:00:00Z",
       "home": "Crystal Palace",
@@ -3058,10 +3058,10 @@
       "tier": "bottom2",
       "tierLabel": "Bottom 2",
       "team": "Crystal Palace",
-      "swing": 19.4,
-      "ifHome": 31.8,
-      "ifDraw": 41.7,
-      "ifAway": 51.1
+      "swing": 18.0,
+      "ifHome": 16.4,
+      "ifDraw": 25.7,
+      "ifAway": 34.4
     },
     {
       "fixtureId": "93",
