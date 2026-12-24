@@ -1,7 +1,7 @@
 {
   "metadata": {
     "season": "2026-27",
-    "generated_at": "2026-12-23T14:44:39Z",
+    "generated_at": "2026-12-24T14:45:01Z",
     "source": "CricketData",
     "source_url": "https://cricketdata.org/",
     "data_freshness_status": "warning",
@@ -126,6 +126,19 @@
       "remainingMatches": 7
     },
     {
+      "teamKey": "REN",
+      "shortName": "REN",
+      "fullName": "Melbourne Renegades",
+      "matches": 3,
+      "wins": 2,
+      "losses": 1,
+      "noResult": 0,
+      "points": 4,
+      "nrr": null,
+      "rank": 3,
+      "remainingMatches": 7
+    },
+    {
       "teamKey": "SCO",
       "shortName": "SCO",
       "fullName": "Perth Scorchers",
@@ -134,19 +147,6 @@
       "losses": 0,
       "noResult": 0,
       "points": 4,
-      "nrr": null,
-      "rank": 3,
-      "remainingMatches": 8
-    },
-    {
-      "teamKey": "REN",
-      "shortName": "REN",
-      "fullName": "Melbourne Renegades",
-      "matches": 2,
-      "wins": 1,
-      "losses": 1,
-      "noResult": 0,
-      "points": 2,
       "nrr": null,
       "rank": 4,
       "remainingMatches": 8
@@ -194,28 +194,17 @@
       "teamKey": "HUR",
       "shortName": "HUR",
       "fullName": "Hobart Hurricanes",
-      "matches": 2,
+      "matches": 3,
       "wins": 0,
-      "losses": 2,
+      "losses": 3,
       "noResult": 0,
       "points": 0,
       "nrr": null,
       "rank": 8,
-      "remainingMatches": 8
+      "remainingMatches": 7
     }
   ],
   "fixtures": [
-    {
-      "id": "037e2987-ba66-4727-a989-fe39744ba201",
-      "matchNo": 11,
-      "teamA": "REN",
-      "teamB": "HUR",
-      "dateTimeGMT": "2026-12-24T08:15:00Z",
-      "dateTimeLocal": null,
-      "venue": "Junction Oval, Melbourne",
-      "status": "scheduled",
-      "sourceUrl": "https://api.cricapi.com/v1/series_info"
-    },
     {
       "id": "367da571-b359-46b1-a429-a22d10786eb4",
       "matchNo": 12,
@@ -539,51 +528,48 @@
   "analysis": {
     "method": "Monte Carlo",
     "simulationCount": 40000,
-    "generatedAt": "2026-12-23T14:44:39Z",
+    "generatedAt": "2026-12-24T14:45:01Z",
     "overallProbabilities": {
       "STR": {
-        "top4": 75.5,
-        "top2": 46.29
+        "top4": 75.18,
+        "top2": 44.81
       },
       "HEA": {
-        "top4": 73.16,
-        "top2": 40.98
-      },
-      "SCO": {
-        "top4": 69.77,
-        "top2": 41.39
+        "top4": 72.03,
+        "top2": 40.21
       },
       "REN": {
-        "top4": 52.46,
-        "top2": 24.3
+        "top4": 66.04,
+        "top2": 34.5
+      },
+      "SCO": {
+        "top4": 69.61,
+        "top2": 40.09
       },
       "STA": {
-        "top4": 47.84,
-        "top2": 21.51
+        "top4": 48.13,
+        "top2": 20.95
       },
       "SIX": {
-        "top4": 26.61,
-        "top2": 8.09
+        "top4": 26.91,
+        "top2": 8.03
       },
       "THU": {
-        "top4": 24.71,
-        "top2": 7.62
+        "top4": 24.36,
+        "top2": 7.21
       },
       "HUR": {
-        "top4": 29.96,
-        "top2": 9.8
+        "top4": 17.74,
+        "top2": 4.2
       }
     },
     "teamAnalysis": {
       "4": {
         "STR": {
-          "percentage": 75.5,
+          "percentage": 75.18,
           "results_df": {
-            "REN vs HUR": {
-              "Outcome": "HUR wins"
-            },
             "SIX vs HEA": {
-              "Outcome": "SIX wins"
+              "Outcome": "HEA wins"
             },
             "SCO vs STA": {
               "Outcome": "SCO wins"
@@ -598,31 +584,31 @@
               "Outcome": "HUR wins"
             },
             "SCO vs THU": {
-              "Outcome": "SCO wins"
+              "Outcome": "THU wins"
             },
             "STR vs STA": {
               "Outcome": "STR wins"
             },
             "REN vs SIX": {
-              "Outcome": "REN wins"
+              "Outcome": "SIX wins"
             },
             "HEA vs HUR": {
               "Outcome": "HUR wins"
             },
             "THU vs SCO": {
-              "Outcome": "SCO wins"
+              "Outcome": "THU wins"
             },
             "SIX vs STR": {
               "Outcome": "STR wins"
             },
             "STA vs REN": {
-              "Outcome": "STA wins"
+              "Outcome": "REN wins"
             },
             "SCO vs HEA": {
-              "Outcome": "HEA wins"
+              "Outcome": "SCO wins"
             },
             "HUR vs THU": {
-              "Outcome": "THU wins"
+              "Outcome": "HUR wins"
             },
             "STR vs REN": {
               "Outcome": "STR wins"
@@ -640,10 +626,10 @@
               "Outcome": "SCO wins"
             },
             "REN vs HEA": {
-              "Outcome": "HEA wins"
+              "Outcome": "REN wins"
             },
             "THU vs STA": {
-              "Outcome": "THU wins"
+              "Outcome": "STA wins"
             },
             "STR vs HUR": {
               "Outcome": "STR wins"
@@ -655,7 +641,7 @@
               "Outcome": "HUR wins"
             },
             "SIX vs THU": {
-              "Outcome": "THU wins"
+              "Outcome": "SIX wins"
             },
             "STR vs SCO": {
               "Outcome": "STR wins"
@@ -672,11 +658,8 @@
           }
         },
         "HEA": {
-          "percentage": 73.16,
+          "percentage": 72.03,
           "results_df": {
-            "REN vs HUR": {
-              "Outcome": "HUR wins"
-            },
             "SIX vs HEA": {
               "Outcome": "HEA wins"
             },
@@ -693,19 +676,19 @@
               "Outcome": "HUR wins"
             },
             "SCO vs THU": {
-              "Outcome": "SCO wins"
+              "Outcome": "THU wins"
             },
             "STR vs STA": {
               "Outcome": "STR wins"
             },
             "REN vs SIX": {
-              "Outcome": "REN wins"
+              "Outcome": "SIX wins"
             },
             "HEA vs HUR": {
               "Outcome": "HEA wins"
             },
             "THU vs SCO": {
-              "Outcome": "SCO wins"
+              "Outcome": "THU wins"
             },
             "SIX vs STR": {
               "Outcome": "STR wins"
@@ -717,7 +700,7 @@
               "Outcome": "HEA wins"
             },
             "HUR vs THU": {
-              "Outcome": "THU wins"
+              "Outcome": "HUR wins"
             },
             "STR vs REN": {
               "Outcome": "STR wins"
@@ -729,7 +712,7 @@
               "Outcome": "HEA wins"
             },
             "HUR vs STR": {
-              "Outcome": "STR wins"
+              "Outcome": "HUR wins"
             },
             "SIX vs SCO": {
               "Outcome": "SCO wins"
@@ -738,10 +721,10 @@
               "Outcome": "HEA wins"
             },
             "THU vs STA": {
-              "Outcome": "THU wins"
+              "Outcome": "STA wins"
             },
             "STR vs HUR": {
-              "Outcome": "STR wins"
+              "Outcome": "HUR wins"
             },
             "SCO vs REN": {
               "Outcome": "SCO wins"
@@ -750,7 +733,7 @@
               "Outcome": "HUR wins"
             },
             "SIX vs THU": {
-              "Outcome": "THU wins"
+              "Outcome": "SIX wins"
             },
             "STR vs SCO": {
               "Outcome": "STR wins"
@@ -763,17 +746,106 @@
             },
             "HEA vs THU": {
               "Outcome": "HEA wins"
+            }
+          }
+        },
+        "REN": {
+          "percentage": 66.04,
+          "results_df": {
+            "SIX vs HEA": {
+              "Outcome": "HEA wins"
+            },
+            "SCO vs STA": {
+              "Outcome": "SCO wins"
+            },
+            "THU vs REN": {
+              "Outcome": "REN wins"
+            },
+            "HEA vs STR": {
+              "Outcome": "HEA wins"
+            },
+            "HUR vs STA": {
+              "Outcome": "STA wins"
+            },
+            "SCO vs THU": {
+              "Outcome": "THU wins"
+            },
+            "STR vs STA": {
+              "Outcome": "STR wins"
+            },
+            "REN vs SIX": {
+              "Outcome": "REN wins"
+            },
+            "HEA vs HUR": {
+              "Outcome": "HEA wins"
+            },
+            "THU vs SCO": {
+              "Outcome": "THU wins"
+            },
+            "SIX vs STR": {
+              "Outcome": "SIX wins"
+            },
+            "STA vs REN": {
+              "Outcome": "REN wins"
+            },
+            "SCO vs HEA": {
+              "Outcome": "HEA wins"
+            },
+            "HUR vs THU": {
+              "Outcome": "THU wins"
+            },
+            "STR vs REN": {
+              "Outcome": "REN wins"
+            },
+            "STA vs SIX": {
+              "Outcome": "SIX wins"
+            },
+            "HEA vs SCO": {
+              "Outcome": "HEA wins"
+            },
+            "HUR vs STR": {
+              "Outcome": "STR wins"
+            },
+            "SIX vs SCO": {
+              "Outcome": "SIX wins"
+            },
+            "REN vs HEA": {
+              "Outcome": "REN wins"
+            },
+            "THU vs STA": {
+              "Outcome": "Result does not matter"
+            },
+            "STR vs HUR": {
+              "Outcome": "STR wins"
+            },
+            "SCO vs REN": {
+              "Outcome": "REN wins"
+            },
+            "STA vs HUR": {
+              "Outcome": "HUR wins"
+            },
+            "SIX vs THU": {
+              "Outcome": "SIX wins"
+            },
+            "STR vs SCO": {
+              "Outcome": "STR wins"
+            },
+            "REN vs STA": {
+              "Outcome": "REN wins"
+            },
+            "HUR vs SIX": {
+              "Outcome": "HUR wins"
+            },
+            "HEA vs THU": {
+              "Outcome": "THU wins"
             }
           }
         },
         "SCO": {
-          "percentage": 69.77,
+          "percentage": 69.61,
           "results_df": {
-            "REN vs HUR": {
-              "Outcome": "HUR wins"
-            },
             "SIX vs HEA": {
-              "Outcome": "SIX wins"
+              "Outcome": "HEA wins"
             },
             "SCO vs STA": {
               "Outcome": "SCO wins"
@@ -785,7 +857,7 @@
               "Outcome": "HEA wins"
             },
             "HUR vs STA": {
-              "Outcome": "HUR wins"
+              "Outcome": "STA wins"
             },
             "SCO vs THU": {
               "Outcome": "SCO wins"
@@ -803,10 +875,10 @@
               "Outcome": "SCO wins"
             },
             "SIX vs STR": {
-              "Outcome": "SIX wins"
+              "Outcome": "STR wins"
             },
             "STA vs REN": {
-              "Outcome": "STA wins"
+              "Outcome": "REN wins"
             },
             "SCO vs HEA": {
               "Outcome": "SCO wins"
@@ -815,28 +887,28 @@
               "Outcome": "THU wins"
             },
             "STR vs REN": {
-              "Outcome": "REN wins"
+              "Outcome": "STR wins"
             },
             "STA vs SIX": {
-              "Outcome": "STA wins"
+              "Outcome": "SIX wins"
             },
             "HEA vs SCO": {
               "Outcome": "SCO wins"
             },
             "HUR vs STR": {
-              "Outcome": "STR wins"
+              "Outcome": "HUR wins"
             },
             "SIX vs SCO": {
               "Outcome": "SCO wins"
             },
             "REN vs HEA": {
-              "Outcome": "HEA wins"
+              "Outcome": "REN wins"
             },
             "THU vs STA": {
-              "Outcome": "THU wins"
+              "Outcome": "STA wins"
             },
             "STR vs HUR": {
-              "Outcome": "STR wins"
+              "Outcome": "HUR wins"
             },
             "SCO vs REN": {
               "Outcome": "SCO wins"
@@ -857,111 +929,13 @@
               "Outcome": "HUR wins"
             },
             "HEA vs THU": {
-              "Outcome": "HEA wins"
-            }
-          }
-        },
-        "REN": {
-          "percentage": 52.46,
-          "results_df": {
-            "REN vs HUR": {
-              "Outcome": "REN wins"
-            },
-            "SIX vs HEA": {
-              "Outcome": "SIX wins"
-            },
-            "SCO vs STA": {
-              "Outcome": "SCO wins"
-            },
-            "THU vs REN": {
-              "Outcome": "REN wins"
-            },
-            "HEA vs STR": {
-              "Outcome": "HEA wins"
-            },
-            "HUR vs STA": {
-              "Outcome": "HUR wins"
-            },
-            "SCO vs THU": {
               "Outcome": "THU wins"
-            },
-            "STR vs STA": {
-              "Outcome": "STR wins"
-            },
-            "REN vs SIX": {
-              "Outcome": "REN wins"
-            },
-            "HEA vs HUR": {
-              "Outcome": "HEA wins"
-            },
-            "THU vs SCO": {
-              "Outcome": "THU wins"
-            },
-            "SIX vs STR": {
-              "Outcome": "SIX wins"
-            },
-            "STA vs REN": {
-              "Outcome": "REN wins"
-            },
-            "SCO vs HEA": {
-              "Outcome": "HEA wins"
-            },
-            "HUR vs THU": {
-              "Outcome": "THU wins"
-            },
-            "STR vs REN": {
-              "Outcome": "REN wins"
-            },
-            "STA vs SIX": {
-              "Outcome": "SIX wins"
-            },
-            "HEA vs SCO": {
-              "Outcome": "HEA wins"
-            },
-            "HUR vs STR": {
-              "Outcome": "STR wins"
-            },
-            "SIX vs SCO": {
-              "Outcome": "SCO wins"
-            },
-            "REN vs HEA": {
-              "Outcome": "REN wins"
-            },
-            "THU vs STA": {
-              "Outcome": "THU wins"
-            },
-            "STR vs HUR": {
-              "Outcome": "STR wins"
-            },
-            "SCO vs REN": {
-              "Outcome": "REN wins"
-            },
-            "STA vs HUR": {
-              "Outcome": "HUR wins"
-            },
-            "SIX vs THU": {
-              "Outcome": "THU wins"
-            },
-            "STR vs SCO": {
-              "Outcome": "STR wins"
-            },
-            "REN vs STA": {
-              "Outcome": "REN wins"
-            },
-            "HUR vs SIX": {
-              "Outcome": "HUR wins"
-            },
-            "HEA vs THU": {
-              "Outcome": "HEA wins"
             }
           }
         },
         "STA": {
-          "percentage": 47.84,
+          "percentage": 48.13,
           "results_df": {
-            "REN vs HUR": {
-              "Outcome": "HUR wins"
-            },
             "SIX vs HEA": {
               "Outcome": "SIX wins"
             },
@@ -972,7 +946,7 @@
               "Outcome": "THU wins"
             },
             "HEA vs STR": {
-              "Outcome": "STR wins"
+              "Outcome": "HEA wins"
             },
             "HUR vs STA": {
               "Outcome": "STA wins"
@@ -984,16 +958,16 @@
               "Outcome": "STA wins"
             },
             "REN vs SIX": {
-              "Outcome": "REN wins"
+              "Outcome": "SIX wins"
             },
             "HEA vs HUR": {
-              "Outcome": "HEA wins"
+              "Outcome": "HUR wins"
             },
             "THU vs SCO": {
               "Outcome": "THU wins"
             },
             "SIX vs STR": {
-              "Outcome": "SIX wins"
+              "Outcome": "STR wins"
             },
             "STA vs REN": {
               "Outcome": "STA wins"
@@ -1014,22 +988,22 @@
               "Outcome": "HEA wins"
             },
             "HUR vs STR": {
-              "Outcome": "STR wins"
+              "Outcome": "HUR wins"
             },
             "SIX vs SCO": {
-              "Outcome": "SIX wins"
+              "Outcome": "SCO wins"
             },
             "REN vs HEA": {
-              "Outcome": "HEA wins"
+              "Outcome": "REN wins"
             },
             "THU vs STA": {
               "Outcome": "STA wins"
             },
             "STR vs HUR": {
-              "Outcome": "STR wins"
+              "Outcome": "HUR wins"
             },
             "SCO vs REN": {
-              "Outcome": "SCO wins"
+              "Outcome": "REN wins"
             },
             "STA vs HUR": {
               "Outcome": "STA wins"
@@ -1038,7 +1012,7 @@
               "Outcome": "SIX wins"
             },
             "STR vs SCO": {
-              "Outcome": "STR wins"
+              "Outcome": "SCO wins"
             },
             "REN vs STA": {
               "Outcome": "STA wins"
@@ -1047,16 +1021,13 @@
               "Outcome": "HUR wins"
             },
             "HEA vs THU": {
-              "Outcome": "HEA wins"
+              "Outcome": "THU wins"
             }
           }
         },
         "SIX": {
-          "percentage": 26.61,
+          "percentage": 26.91,
           "results_df": {
-            "REN vs HUR": {
-              "Outcome": "REN wins"
-            },
             "SIX vs HEA": {
               "Outcome": "SIX wins"
             },
@@ -1109,7 +1080,7 @@
               "Outcome": "SCO wins"
             },
             "HUR vs STR": {
-              "Outcome": "STR wins"
+              "Outcome": "HUR wins"
             },
             "SIX vs SCO": {
               "Outcome": "SIX wins"
@@ -1147,11 +1118,8 @@
           }
         },
         "THU": {
-          "percentage": 24.71,
+          "percentage": 24.36,
           "results_df": {
-            "REN vs HUR": {
-              "Outcome": "HUR wins"
-            },
             "SIX vs HEA": {
               "Outcome": "SIX wins"
             },
@@ -1183,10 +1151,10 @@
               "Outcome": "THU wins"
             },
             "SIX vs STR": {
-              "Outcome": "STR wins"
+              "Outcome": "SIX wins"
             },
             "STA vs REN": {
-              "Outcome": "REN wins"
+              "Outcome": "STA wins"
             },
             "SCO vs HEA": {
               "Outcome": "SCO wins"
@@ -1195,7 +1163,7 @@
               "Outcome": "THU wins"
             },
             "STR vs REN": {
-              "Outcome": "REN wins"
+              "Outcome": "STR wins"
             },
             "STA vs SIX": {
               "Outcome": "STA wins"
@@ -1210,7 +1178,7 @@
               "Outcome": "SCO wins"
             },
             "REN vs HEA": {
-              "Outcome": "HEA wins"
+              "Outcome": "REN wins"
             },
             "THU vs STA": {
               "Outcome": "THU wins"
@@ -1219,7 +1187,7 @@
               "Outcome": "HUR wins"
             },
             "SCO vs REN": {
-              "Outcome": "REN wins"
+              "Outcome": "SCO wins"
             },
             "STA vs HUR": {
               "Outcome": "HUR wins"
@@ -1231,7 +1199,7 @@
               "Outcome": "SCO wins"
             },
             "REN vs STA": {
-              "Outcome": "STA wins"
+              "Outcome": "REN wins"
             },
             "HUR vs SIX": {
               "Outcome": "HUR wins"
@@ -1242,11 +1210,8 @@
           }
         },
         "HUR": {
-          "percentage": 29.96,
+          "percentage": 17.74,
           "results_df": {
-            "REN vs HUR": {
-              "Outcome": "HUR wins"
-            },
             "SIX vs HEA": {
               "Outcome": "SIX wins"
             },
@@ -1257,7 +1222,7 @@
               "Outcome": "THU wins"
             },
             "HEA vs STR": {
-              "Outcome": "HEA wins"
+              "Outcome": "STR wins"
             },
             "HUR vs STA": {
               "Outcome": "HUR wins"
@@ -1266,7 +1231,7 @@
               "Outcome": "THU wins"
             },
             "STR vs STA": {
-              "Outcome": "STA wins"
+              "Outcome": "STR wins"
             },
             "REN vs SIX": {
               "Outcome": "SIX wins"
@@ -1278,37 +1243,37 @@
               "Outcome": "THU wins"
             },
             "SIX vs STR": {
-              "Outcome": "SIX wins"
+              "Outcome": "STR wins"
             },
             "STA vs REN": {
               "Outcome": "STA wins"
             },
             "SCO vs HEA": {
-              "Outcome": "HEA wins"
+              "Outcome": "SCO wins"
             },
             "HUR vs THU": {
               "Outcome": "HUR wins"
             },
             "STR vs REN": {
-              "Outcome": "REN wins"
+              "Outcome": "STR wins"
             },
             "STA vs SIX": {
-              "Outcome": "STA wins"
+              "Outcome": "SIX wins"
             },
             "HEA vs SCO": {
-              "Outcome": "HEA wins"
+              "Outcome": "SCO wins"
             },
             "HUR vs STR": {
               "Outcome": "HUR wins"
             },
             "SIX vs SCO": {
-              "Outcome": "SCO wins"
+              "Outcome": "SIX wins"
             },
             "REN vs HEA": {
               "Outcome": "HEA wins"
             },
             "THU vs STA": {
-              "Outcome": "STA wins"
+              "Outcome": "THU wins"
             },
             "STR vs HUR": {
               "Outcome": "HUR wins"
@@ -1323,7 +1288,7 @@
               "Outcome": "THU wins"
             },
             "STR vs SCO": {
-              "Outcome": "STR wins"
+              "Outcome": "SCO wins"
             },
             "REN vs STA": {
               "Outcome": "STA wins"
@@ -1339,11 +1304,8 @@
       },
       "2": {
         "STR": {
-          "percentage": 46.29,
+          "percentage": 44.81,
           "results_df": {
-            "REN vs HUR": {
-              "Outcome": "HUR wins"
-            },
             "SIX vs HEA": {
               "Outcome": "SIX wins"
             },
@@ -1378,13 +1340,13 @@
               "Outcome": "STR wins"
             },
             "STA vs REN": {
-              "Outcome": "REN wins"
+              "Outcome": "STA wins"
             },
             "SCO vs HEA": {
-              "Outcome": "HEA wins"
+              "Outcome": "SCO wins"
             },
             "HUR vs THU": {
-              "Outcome": "THU wins"
+              "Outcome": "HUR wins"
             },
             "STR vs REN": {
               "Outcome": "STR wins"
@@ -1393,7 +1355,7 @@
               "Outcome": "SIX wins"
             },
             "HEA vs SCO": {
-              "Outcome": "SCO wins"
+              "Outcome": "HEA wins"
             },
             "HUR vs STR": {
               "Outcome": "STR wins"
@@ -1417,7 +1379,7 @@
               "Outcome": "HUR wins"
             },
             "SIX vs THU": {
-              "Outcome": "THU wins"
+              "Outcome": "SIX wins"
             },
             "STR vs SCO": {
               "Outcome": "STR wins"
@@ -1434,11 +1396,8 @@
           }
         },
         "HEA": {
-          "percentage": 40.98,
+          "percentage": 40.21,
           "results_df": {
-            "REN vs HUR": {
-              "Outcome": "HUR wins"
-            },
             "SIX vs HEA": {
               "Outcome": "HEA wins"
             },
@@ -1473,7 +1432,7 @@
               "Outcome": "SIX wins"
             },
             "STA vs REN": {
-              "Outcome": "REN wins"
+              "Outcome": "STA wins"
             },
             "SCO vs HEA": {
               "Outcome": "HEA wins"
@@ -1512,10 +1471,10 @@
               "Outcome": "HUR wins"
             },
             "SIX vs THU": {
-              "Outcome": "THU wins"
+              "Outcome": "SIX wins"
             },
             "STR vs SCO": {
-              "Outcome": "STR wins"
+              "Outcome": "SCO wins"
             },
             "REN vs STA": {
               "Outcome": "STA wins"
@@ -1525,110 +1484,12 @@
             },
             "HEA vs THU": {
               "Outcome": "HEA wins"
-            }
-          }
-        },
-        "SCO": {
-          "percentage": 41.39,
-          "results_df": {
-            "REN vs HUR": {
-              "Outcome": "HUR wins"
-            },
-            "SIX vs HEA": {
-              "Outcome": "SIX wins"
-            },
-            "SCO vs STA": {
-              "Outcome": "SCO wins"
-            },
-            "THU vs REN": {
-              "Outcome": "THU wins"
-            },
-            "HEA vs STR": {
-              "Outcome": "STR wins"
-            },
-            "HUR vs STA": {
-              "Outcome": "HUR wins"
-            },
-            "SCO vs THU": {
-              "Outcome": "SCO wins"
-            },
-            "STR vs STA": {
-              "Outcome": "STA wins"
-            },
-            "REN vs SIX": {
-              "Outcome": "SIX wins"
-            },
-            "HEA vs HUR": {
-              "Outcome": "HUR wins"
-            },
-            "THU vs SCO": {
-              "Outcome": "SCO wins"
-            },
-            "SIX vs STR": {
-              "Outcome": "SIX wins"
-            },
-            "STA vs REN": {
-              "Outcome": "STA wins"
-            },
-            "SCO vs HEA": {
-              "Outcome": "SCO wins"
-            },
-            "HUR vs THU": {
-              "Outcome": "THU wins"
-            },
-            "STR vs REN": {
-              "Outcome": "REN wins"
-            },
-            "STA vs SIX": {
-              "Outcome": "SIX wins"
-            },
-            "HEA vs SCO": {
-              "Outcome": "SCO wins"
-            },
-            "HUR vs STR": {
-              "Outcome": "HUR wins"
-            },
-            "SIX vs SCO": {
-              "Outcome": "SCO wins"
-            },
-            "REN vs HEA": {
-              "Outcome": "REN wins"
-            },
-            "THU vs STA": {
-              "Outcome": "THU wins"
-            },
-            "STR vs HUR": {
-              "Outcome": "HUR wins"
-            },
-            "SCO vs REN": {
-              "Outcome": "SCO wins"
-            },
-            "STA vs HUR": {
-              "Outcome": "HUR wins"
-            },
-            "SIX vs THU": {
-              "Outcome": "SIX wins"
-            },
-            "STR vs SCO": {
-              "Outcome": "SCO wins"
-            },
-            "REN vs STA": {
-              "Outcome": "REN wins"
-            },
-            "HUR vs SIX": {
-              "Outcome": "SIX wins"
-            },
-            "HEA vs THU": {
-              "Outcome": "THU wins"
             }
           }
         },
         "REN": {
-          "percentage": 24.3,
+          "percentage": 34.5,
           "results_df": {
-            "REN vs HUR": {
-              "Outcome": "REN wins"
-            },
             "SIX vs HEA": {
               "Outcome": "SIX wins"
             },
@@ -1639,10 +1500,10 @@
               "Outcome": "REN wins"
             },
             "HEA vs STR": {
-              "Outcome": "STR wins"
+              "Outcome": "HEA wins"
             },
             "HUR vs STA": {
-              "Outcome": "STA wins"
+              "Outcome": "HUR wins"
             },
             "SCO vs THU": {
               "Outcome": "THU wins"
@@ -1699,7 +1560,7 @@
               "Outcome": "REN wins"
             },
             "STA vs HUR": {
-              "Outcome": "STA wins"
+              "Outcome": "HUR wins"
             },
             "SIX vs THU": {
               "Outcome": "SIX wins"
@@ -1711,7 +1572,99 @@
               "Outcome": "REN wins"
             },
             "HUR vs SIX": {
+              "Outcome": "HUR wins"
+            },
+            "HEA vs THU": {
+              "Outcome": "THU wins"
+            }
+          }
+        },
+        "SCO": {
+          "percentage": 40.09,
+          "results_df": {
+            "SIX vs HEA": {
               "Outcome": "SIX wins"
+            },
+            "SCO vs STA": {
+              "Outcome": "SCO wins"
+            },
+            "THU vs REN": {
+              "Outcome": "THU wins"
+            },
+            "HEA vs STR": {
+              "Outcome": "HEA wins"
+            },
+            "HUR vs STA": {
+              "Outcome": "HUR wins"
+            },
+            "SCO vs THU": {
+              "Outcome": "SCO wins"
+            },
+            "STR vs STA": {
+              "Outcome": "STA wins"
+            },
+            "REN vs SIX": {
+              "Outcome": "SIX wins"
+            },
+            "HEA vs HUR": {
+              "Outcome": "HUR wins"
+            },
+            "THU vs SCO": {
+              "Outcome": "SCO wins"
+            },
+            "SIX vs STR": {
+              "Outcome": "SIX wins"
+            },
+            "STA vs REN": {
+              "Outcome": "STA wins"
+            },
+            "SCO vs HEA": {
+              "Outcome": "SCO wins"
+            },
+            "HUR vs THU": {
+              "Outcome": "THU wins"
+            },
+            "STR vs REN": {
+              "Outcome": "STR wins"
+            },
+            "STA vs SIX": {
+              "Outcome": "SIX wins"
+            },
+            "HEA vs SCO": {
+              "Outcome": "SCO wins"
+            },
+            "HUR vs STR": {
+              "Outcome": "HUR wins"
+            },
+            "SIX vs SCO": {
+              "Outcome": "SCO wins"
+            },
+            "REN vs HEA": {
+              "Outcome": "REN wins"
+            },
+            "THU vs STA": {
+              "Outcome": "THU wins"
+            },
+            "STR vs HUR": {
+              "Outcome": "HUR wins"
+            },
+            "SCO vs REN": {
+              "Outcome": "SCO wins"
+            },
+            "STA vs HUR": {
+              "Outcome": "HUR wins"
+            },
+            "SIX vs THU": {
+              "Outcome": "SIX wins"
+            },
+            "STR vs SCO": {
+              "Outcome": "SCO wins"
+            },
+            "REN vs STA": {
+              "Outcome": "STA wins"
+            },
+            "HUR vs SIX": {
+              "Outcome": "HUR wins"
             },
             "HEA vs THU": {
               "Outcome": "THU wins"
@@ -1719,11 +1672,8 @@
           }
         },
         "STA": {
-          "percentage": 21.51,
+          "percentage": 20.95,
           "results_df": {
-            "REN vs HUR": {
-              "Outcome": "HUR wins"
-            },
             "SIX vs HEA": {
               "Outcome": "SIX wins"
             },
@@ -1767,7 +1717,7 @@
               "Outcome": "THU wins"
             },
             "STR vs REN": {
-              "Outcome": "REN wins"
+              "Outcome": "STR wins"
             },
             "STA vs SIX": {
               "Outcome": "STA wins"
@@ -1791,7 +1741,7 @@
               "Outcome": "HUR wins"
             },
             "SCO vs REN": {
-              "Outcome": "REN wins"
+              "Outcome": "SCO wins"
             },
             "STA vs HUR": {
               "Outcome": "STA wins"
@@ -1814,11 +1764,8 @@
           }
         },
         "SIX": {
-          "percentage": 8.09,
+          "percentage": 8.03,
           "results_df": {
-            "REN vs HUR": {
-              "Outcome": "HUR wins"
-            },
             "SIX vs HEA": {
               "Outcome": "SIX wins"
             },
@@ -1859,7 +1806,7 @@
               "Outcome": "HEA wins"
             },
             "HUR vs THU": {
-              "Outcome": "THU wins"
+              "Outcome": "HUR wins"
             },
             "STR vs REN": {
               "Outcome": "REN wins"
@@ -1868,7 +1815,7 @@
               "Outcome": "SIX wins"
             },
             "HEA vs SCO": {
-              "Outcome": "SCO wins"
+              "Outcome": "HEA wins"
             },
             "HUR vs STR": {
               "Outcome": "HUR wins"
@@ -1886,7 +1833,7 @@
               "Outcome": "HUR wins"
             },
             "SCO vs REN": {
-              "Outcome": "REN wins"
+              "Outcome": "SCO wins"
             },
             "STA vs HUR": {
               "Outcome": "HUR wins"
@@ -1895,10 +1842,10 @@
               "Outcome": "SIX wins"
             },
             "STR vs SCO": {
-              "Outcome": "STR wins"
+              "Outcome": "SCO wins"
             },
             "REN vs STA": {
-              "Outcome": "REN wins"
+              "Outcome": "STA wins"
             },
             "HUR vs SIX": {
               "Outcome": "SIX wins"
@@ -1909,11 +1856,8 @@
           }
         },
         "THU": {
-          "percentage": 7.62,
+          "percentage": 7.21,
           "results_df": {
-            "REN vs HUR": {
-              "Outcome": "HUR wins"
-            },
             "SIX vs HEA": {
               "Outcome": "SIX wins"
             },
@@ -1951,7 +1895,7 @@
               "Outcome": "STA wins"
             },
             "SCO vs HEA": {
-              "Outcome": "HEA wins"
+              "Outcome": "SCO wins"
             },
             "HUR vs THU": {
               "Outcome": "THU wins"
@@ -1981,7 +1925,7 @@
               "Outcome": "HUR wins"
             },
             "SCO vs REN": {
-              "Outcome": "REN wins"
+              "Outcome": "SCO wins"
             },
             "STA vs HUR": {
               "Outcome": "HUR wins"
@@ -1990,10 +1934,10 @@
               "Outcome": "THU wins"
             },
             "STR vs SCO": {
-              "Outcome": "STR wins"
+              "Outcome": "SCO wins"
             },
             "REN vs STA": {
-              "Outcome": "REN wins"
+              "Outcome": "STA wins"
             },
             "HUR vs SIX": {
               "Outcome": "HUR wins"
@@ -2004,11 +1948,8 @@
           }
         },
         "HUR": {
-          "percentage": 9.8,
+          "percentage": 4.2,
           "results_df": {
-            "REN vs HUR": {
-              "Outcome": "HUR wins"
-            },
             "SIX vs HEA": {
               "Outcome": "SIX wins"
             },
@@ -2019,7 +1960,7 @@
               "Outcome": "THU wins"
             },
             "HEA vs STR": {
-              "Outcome": "HEA wins"
+              "Outcome": "STR wins"
             },
             "HUR vs STA": {
               "Outcome": "HUR wins"
@@ -2046,7 +1987,7 @@
               "Outcome": "STA wins"
             },
             "SCO vs HEA": {
-              "Outcome": "SCO wins"
+              "Outcome": "HEA wins"
             },
             "HUR vs THU": {
               "Outcome": "HUR wins"
@@ -2076,7 +2017,7 @@
               "Outcome": "HUR wins"
             },
             "SCO vs REN": {
-              "Outcome": "REN wins"
+              "Outcome": "Result does not matter"
             },
             "STA vs HUR": {
               "Outcome": "HUR wins"
@@ -2104,7 +2045,7 @@
       "4": {
         "STR": {
           "possible": 2,
-          "guaranteed": 4,
+          "guaranteed": 5,
           "target_matches": 7,
           "method": "Monte Carlo"
         },
@@ -2114,15 +2055,15 @@
           "target_matches": 7,
           "method": "Monte Carlo"
         },
+        "REN": {
+          "possible": 2,
+          "guaranteed": 5,
+          "target_matches": 7,
+          "method": "Monte Carlo"
+        },
         "SCO": {
           "possible": 2,
           "guaranteed": 5,
-          "target_matches": 8,
-          "method": "Monte Carlo"
-        },
-        "REN": {
-          "possible": 3,
-          "guaranteed": 6,
           "target_matches": 8,
           "method": "Monte Carlo"
         },
@@ -2147,7 +2088,7 @@
         "HUR": {
           "possible": 4,
           "guaranteed": 7,
-          "target_matches": 8,
+          "target_matches": 7,
           "method": "Monte Carlo"
         }
       },
@@ -2164,14 +2105,14 @@
           "target_matches": 7,
           "method": "Monte Carlo"
         },
-        "SCO": {
-          "possible": 4,
-          "guaranteed": 7,
-          "target_matches": 8,
+        "REN": {
+          "possible": 3,
+          "guaranteed": 6,
+          "target_matches": 7,
           "method": "Monte Carlo"
         },
-        "REN": {
-          "possible": 4,
+        "SCO": {
+          "possible": 3,
           "guaranteed": 7,
           "target_matches": 8,
           "method": "Monte Carlo"
@@ -2183,38 +2124,38 @@
           "method": "Monte Carlo"
         },
         "SIX": {
-          "possible": 4,
+          "possible": 5,
           "guaranteed": 7,
           "target_matches": 7,
           "method": "Monte Carlo"
         },
         "THU": {
           "possible": 5,
-          "guaranteed": null,
+          "guaranteed": 7,
           "target_matches": 7,
           "method": "Monte Carlo"
         },
         "HUR": {
           "possible": 5,
-          "guaranteed": 8,
-          "target_matches": 8,
+          "guaranteed": null,
+          "target_matches": 7,
           "method": "Monte Carlo"
         }
       }
     }
   },
   "movement": {
-    "since": "2026-12-22T14:53:09Z",
+    "since": "2026-12-23T14:44:39Z",
     "tier": "top4",
     "changes": {
-      "STR": 13.98,
-      "HEA": 0.6,
-      "SCO": 0.01,
-      "REN": 0.47,
-      "STA": -0.64,
-      "SIX": -0.48,
-      "THU": -13.24,
-      "HUR": -0.7
+      "STR": -0.32,
+      "HEA": -1.13,
+      "REN": 13.58,
+      "SCO": -0.16,
+      "STA": 0.29,
+      "SIX": 0.3,
+      "THU": -0.35,
+      "HUR": -12.22
     }
   }
 }
