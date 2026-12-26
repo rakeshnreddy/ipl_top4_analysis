@@ -286,6 +286,31 @@ class ExtractTableTests(unittest.TestCase):
         self.assertEqual((rows["AA"]["wins"], rows["AA"]["points"]), (1, 4))
         extract_table.validate_source_data(list(rows.values()), [], datetime(2027, 2, 1, tzinfo=timezone.utc), strict_zero_fixtures=False)
 
+    def test_derive_cricdata_standings_leaves_out_unnumbered_playoff_games(self) -> None:
+        # CricketData names WBBL playoffs "..., Knockout" and "..., Challenger" with no match number;
+        # counting them put teams over 10 games and stopped the build (December 2026).
+        extract_table.use_league(load_league("wbbl-2026-27"))
+        self.addCleanup(extract_table.use_league, load_league(DEFAULT_LEAGUE_ID))
+        games = [
+            ("Hobart Hurricanes Women vs Melbourne Renegades Women, 40th Match", "Hobart Hurricanes Women won by 4 runs"),
+            ("Hobart Hurricanes Women vs Melbourne Renegades Women, Knockout", "Hobart Hurricanes Women won by 6 wickets"),
+            ("Perth Scorchers Women vs Hobart Hurricanes Women, The Challenger", "Hobart Hurricanes Women won by 9 runs"),
+            ("Melbourne Stars Women vs Hobart Hurricanes Women, Final", "Match not started"),
+        ]
+        info_payload = {
+            "status": "success",
+            "data": {"matchList": [
+                {"id": f"m{index}", "name": name, "teams": name.split(",")[0].split(" vs "), "status": status, "matchEnded": "won" in status}
+                for index, (name, status) in enumerate(games)
+            ]},
+        }
+
+        rows = {row["teamKey"]: row for row in extract_table.derive_cricdata_standings_from_matches(info_payload)}
+
+        self.assertEqual((rows["HUR"]["matches"], rows["HUR"]["wins"]), (1, 1))
+        self.assertEqual((rows["REN"]["matches"], rows["SCO"]["matches"]), (1, 0))
+        self.assertFalse(extract_table.is_cricdata_playoff({"name": "Royal Challengers Bengaluru vs Punjab Kings"}))
+
     def test_cricketdata_team_names_from_last_season_rebuild_the_official_tables(self) -> None:
         self.addCleanup(extract_table.use_league, load_league(DEFAULT_LEAGUE_ID))
         # Records from the official 2025-26 tables (see OFFICIAL_TABLES in test_cricsheet.py): W-L-NR-T, then the
