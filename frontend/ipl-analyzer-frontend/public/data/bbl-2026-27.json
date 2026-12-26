@@ -1,7 +1,7 @@
 {
   "metadata": {
     "season": "2026-27",
-    "generated_at": "2026-12-24T14:45:01Z",
+    "generated_at": "2026-12-26T14:02:56Z",
     "source": "CricketData",
     "source_url": "https://cricketdata.org/",
     "data_freshness_status": "warning",
@@ -116,14 +116,14 @@
       "teamKey": "HEA",
       "shortName": "HEA",
       "fullName": "Brisbane Heat",
-      "matches": 3,
+      "matches": 4,
       "wins": 2,
-      "losses": 1,
+      "losses": 2,
       "noResult": 0,
       "points": 4,
       "nrr": null,
       "rank": 2,
-      "remainingMatches": 7
+      "remainingMatches": 6
     },
     {
       "teamKey": "REN",
@@ -139,43 +139,43 @@
       "remainingMatches": 7
     },
     {
-      "teamKey": "SCO",
-      "shortName": "SCO",
-      "fullName": "Perth Scorchers",
-      "matches": 2,
+      "teamKey": "STA",
+      "shortName": "STA",
+      "fullName": "Melbourne Stars",
+      "matches": 3,
       "wins": 2,
-      "losses": 0,
+      "losses": 1,
       "noResult": 0,
       "points": 4,
       "nrr": null,
       "rank": 4,
-      "remainingMatches": 8
+      "remainingMatches": 7
     },
     {
-      "teamKey": "STA",
-      "shortName": "STA",
-      "fullName": "Melbourne Stars",
-      "matches": 2,
-      "wins": 1,
+      "teamKey": "SCO",
+      "shortName": "SCO",
+      "fullName": "Perth Scorchers",
+      "matches": 3,
+      "wins": 2,
       "losses": 1,
       "noResult": 0,
-      "points": 2,
+      "points": 4,
       "nrr": null,
       "rank": 5,
-      "remainingMatches": 8
+      "remainingMatches": 7
     },
     {
       "teamKey": "SIX",
       "shortName": "SIX",
       "fullName": "Sydney Sixers",
-      "matches": 3,
-      "wins": 1,
+      "matches": 4,
+      "wins": 2,
       "losses": 2,
       "noResult": 0,
-      "points": 2,
+      "points": 4,
       "nrr": null,
       "rank": 6,
-      "remainingMatches": 7
+      "remainingMatches": 6
     },
     {
       "teamKey": "THU",
@@ -205,28 +205,6 @@
     }
   ],
   "fixtures": [
-    {
-      "id": "367da571-b359-46b1-a429-a22d10786eb4",
-      "matchNo": 12,
-      "teamA": "SIX",
-      "teamB": "HEA",
-      "dateTimeGMT": "2026-12-26T07:00:00Z",
-      "dateTimeLocal": null,
-      "venue": "Sydney Cricket Ground, Sydney",
-      "status": "scheduled",
-      "sourceUrl": "https://api.cricapi.com/v1/series_info"
-    },
-    {
-      "id": "7938840e-ef01-4724-acbb-271c992160e9",
-      "matchNo": 13,
-      "teamA": "SCO",
-      "teamB": "STA",
-      "dateTimeGMT": "2026-12-26T10:15:00Z",
-      "dateTimeLocal": null,
-      "venue": "Perth Stadium, Perth",
-      "status": "scheduled",
-      "sourceUrl": "https://api.cricapi.com/v1/series_info"
-    },
     {
       "id": "80718e75-246e-4bc0-a974-f7f27564031d",
       "matchNo": 14,
@@ -526,1516 +504,228 @@
     }
   ],
   "analysis": {
-    "method": "Monte Carlo",
-    "simulationCount": 40000,
-    "generatedAt": "2026-12-24T14:45:01Z",
+    "method": "Exact all-combinations",
+    "simulationCount": 134217728,
+    "generatedAt": "2026-12-26T14:02:56Z",
+    "stateCount": 374842,
+    "modelNotes": [
+      "Every remaining fixture winner combination is evaluated exactly through a compressed final-state dynamic program.",
+      "Future NRR movement is excluded; teams tied on points and wins share open top-N slots fractionally.",
+      "Teams with identical records can have different probabilities because remaining fixtures and direct rival games change the exact scenario tree.",
+      "Current NRR is displayed when the source provides it; probability math does not require NRR.",
+      "Fixture-impact guidance is computed for the next 1 fixture(s)."
+    ],
     "overallProbabilities": {
       "STR": {
-        "top4": 75.18,
-        "top2": 44.81
+        "top4": 62.97,
+        "top2": 34.66,
+        "top4Clear": 50.75,
+        "top2Clear": 24.06,
+        "top4Possible": 75.04,
+        "top2Possible": 46.78
       },
       "HEA": {
-        "top4": 72.03,
-        "top2": 40.21
+        "top4": 49.06,
+        "top2": 21.33,
+        "top4Clear": 35.49,
+        "top2Clear": 12.58,
+        "top4Possible": 62.88,
+        "top2Possible": 31.81
       },
       "REN": {
-        "top4": 66.04,
-        "top2": 34.5
-      },
-      "SCO": {
-        "top4": 69.61,
-        "top2": 40.09
+        "top4": 62.71,
+        "top2": 35.09,
+        "top4Clear": 50.71,
+        "top2Clear": 24.59,
+        "top4Possible": 74.73,
+        "top2Possible": 46.96
       },
       "STA": {
-        "top4": 48.13,
-        "top2": 20.95
+        "top4": 62.97,
+        "top2": 34.63,
+        "top4Clear": 50.67,
+        "top2Clear": 23.95,
+        "top4Possible": 75.1,
+        "top2Possible": 46.87
+      },
+      "SCO": {
+        "top4": 62.71,
+        "top2": 34.99,
+        "top4Clear": 50.66,
+        "top2Clear": 24.39,
+        "top4Possible": 74.74,
+        "top2Possible": 47.03
       },
       "SIX": {
-        "top4": 26.91,
-        "top2": 8.03
+        "top4": 49.12,
+        "top2": 21.32,
+        "top4Clear": 35.57,
+        "top2Clear": 12.6,
+        "top4Possible": 62.9,
+        "top2Possible": 31.76
       },
       "THU": {
-        "top4": 24.36,
-        "top2": 7.21
+        "top4": 35.67,
+        "top2": 14.03,
+        "top4Clear": 23.91,
+        "top2Clear": 7.81,
+        "top4Possible": 47.94,
+        "top2Possible": 21.62
       },
       "HUR": {
-        "top4": 17.74,
-        "top2": 4.2
+        "top4": 14.79,
+        "top2": 3.95,
+        "top4Clear": 7.45,
+        "top2Clear": 1.69,
+        "top4Possible": 22.49,
+        "top2Possible": 7.01
       }
     },
     "teamAnalysis": {
       "4": {
         "STR": {
-          "percentage": 75.18,
+          "percentage": 62.97,
           "results_df": {
-            "SIX vs HEA": {
-              "Outcome": "HEA wins"
-            },
-            "SCO vs STA": {
-              "Outcome": "SCO wins"
-            },
-            "THU vs REN": {
-              "Outcome": "REN wins"
-            },
-            "HEA vs STR": {
-              "Outcome": "STR wins"
-            },
-            "HUR vs STA": {
-              "Outcome": "HUR wins"
-            },
-            "SCO vs THU": {
-              "Outcome": "THU wins"
-            },
-            "STR vs STA": {
-              "Outcome": "STR wins"
-            },
-            "REN vs SIX": {
-              "Outcome": "SIX wins"
-            },
-            "HEA vs HUR": {
-              "Outcome": "HUR wins"
-            },
-            "THU vs SCO": {
-              "Outcome": "THU wins"
-            },
-            "SIX vs STR": {
-              "Outcome": "STR wins"
-            },
-            "STA vs REN": {
-              "Outcome": "REN wins"
-            },
-            "SCO vs HEA": {
-              "Outcome": "SCO wins"
-            },
-            "HUR vs THU": {
-              "Outcome": "HUR wins"
-            },
-            "STR vs REN": {
-              "Outcome": "STR wins"
-            },
-            "STA vs SIX": {
-              "Outcome": "STA wins"
-            },
-            "HEA vs SCO": {
-              "Outcome": "SCO wins"
-            },
-            "HUR vs STR": {
-              "Outcome": "STR wins"
-            },
-            "SIX vs SCO": {
-              "Outcome": "SCO wins"
-            },
-            "REN vs HEA": {
-              "Outcome": "REN wins"
-            },
-            "THU vs STA": {
-              "Outcome": "STA wins"
-            },
-            "STR vs HUR": {
-              "Outcome": "STR wins"
-            },
-            "SCO vs REN": {
-              "Outcome": "SCO wins"
-            },
-            "STA vs HUR": {
-              "Outcome": "HUR wins"
-            },
-            "SIX vs THU": {
-              "Outcome": "SIX wins"
-            },
-            "STR vs SCO": {
-              "Outcome": "STR wins"
-            },
-            "REN vs STA": {
-              "Outcome": "REN wins"
-            },
-            "HUR vs SIX": {
-              "Outcome": "HUR wins"
-            },
-            "HEA vs THU": {
-              "Outcome": "HEA wins"
+            "M14: THU vs REN": {
+              "Outcome": "THU beat REN",
+              "Impact": 0.02
             }
           }
         },
         "HEA": {
-          "percentage": 72.03,
+          "percentage": 49.06,
           "results_df": {
-            "SIX vs HEA": {
-              "Outcome": "HEA wins"
-            },
-            "SCO vs STA": {
-              "Outcome": "SCO wins"
-            },
-            "THU vs REN": {
-              "Outcome": "THU wins"
-            },
-            "HEA vs STR": {
-              "Outcome": "HEA wins"
-            },
-            "HUR vs STA": {
-              "Outcome": "HUR wins"
-            },
-            "SCO vs THU": {
-              "Outcome": "THU wins"
-            },
-            "STR vs STA": {
-              "Outcome": "STR wins"
-            },
-            "REN vs SIX": {
-              "Outcome": "SIX wins"
-            },
-            "HEA vs HUR": {
-              "Outcome": "HEA wins"
-            },
-            "THU vs SCO": {
-              "Outcome": "THU wins"
-            },
-            "SIX vs STR": {
-              "Outcome": "STR wins"
-            },
-            "STA vs REN": {
-              "Outcome": "STA wins"
-            },
-            "SCO vs HEA": {
-              "Outcome": "HEA wins"
-            },
-            "HUR vs THU": {
-              "Outcome": "HUR wins"
-            },
-            "STR vs REN": {
-              "Outcome": "STR wins"
-            },
-            "STA vs SIX": {
-              "Outcome": "STA wins"
-            },
-            "HEA vs SCO": {
-              "Outcome": "HEA wins"
-            },
-            "HUR vs STR": {
-              "Outcome": "HUR wins"
-            },
-            "SIX vs SCO": {
-              "Outcome": "SCO wins"
-            },
-            "REN vs HEA": {
-              "Outcome": "HEA wins"
-            },
-            "THU vs STA": {
-              "Outcome": "STA wins"
-            },
-            "STR vs HUR": {
-              "Outcome": "HUR wins"
-            },
-            "SCO vs REN": {
-              "Outcome": "SCO wins"
-            },
-            "STA vs HUR": {
-              "Outcome": "HUR wins"
-            },
-            "SIX vs THU": {
-              "Outcome": "SIX wins"
-            },
-            "STR vs SCO": {
-              "Outcome": "STR wins"
-            },
-            "REN vs STA": {
-              "Outcome": "REN wins"
-            },
-            "HUR vs SIX": {
-              "Outcome": "HUR wins"
-            },
-            "HEA vs THU": {
-              "Outcome": "HEA wins"
+            "M14: THU vs REN": {
+              "Outcome": "THU beat REN",
+              "Impact": 0.14
             }
           }
         },
         "REN": {
-          "percentage": 66.04,
+          "percentage": 62.71,
           "results_df": {
-            "SIX vs HEA": {
-              "Outcome": "HEA wins"
-            },
-            "SCO vs STA": {
-              "Outcome": "SCO wins"
-            },
-            "THU vs REN": {
-              "Outcome": "REN wins"
-            },
-            "HEA vs STR": {
-              "Outcome": "HEA wins"
-            },
-            "HUR vs STA": {
-              "Outcome": "STA wins"
-            },
-            "SCO vs THU": {
-              "Outcome": "THU wins"
-            },
-            "STR vs STA": {
-              "Outcome": "STR wins"
-            },
-            "REN vs SIX": {
-              "Outcome": "REN wins"
-            },
-            "HEA vs HUR": {
-              "Outcome": "HEA wins"
-            },
-            "THU vs SCO": {
-              "Outcome": "THU wins"
-            },
-            "SIX vs STR": {
-              "Outcome": "SIX wins"
-            },
-            "STA vs REN": {
-              "Outcome": "REN wins"
-            },
-            "SCO vs HEA": {
-              "Outcome": "HEA wins"
-            },
-            "HUR vs THU": {
-              "Outcome": "THU wins"
-            },
-            "STR vs REN": {
-              "Outcome": "REN wins"
-            },
-            "STA vs SIX": {
-              "Outcome": "SIX wins"
-            },
-            "HEA vs SCO": {
-              "Outcome": "HEA wins"
-            },
-            "HUR vs STR": {
-              "Outcome": "STR wins"
-            },
-            "SIX vs SCO": {
-              "Outcome": "SIX wins"
-            },
-            "REN vs HEA": {
-              "Outcome": "REN wins"
-            },
-            "THU vs STA": {
-              "Outcome": "Result does not matter"
-            },
-            "STR vs HUR": {
-              "Outcome": "STR wins"
-            },
-            "SCO vs REN": {
-              "Outcome": "REN wins"
-            },
-            "STA vs HUR": {
-              "Outcome": "HUR wins"
-            },
-            "SIX vs THU": {
-              "Outcome": "SIX wins"
-            },
-            "STR vs SCO": {
-              "Outcome": "STR wins"
-            },
-            "REN vs STA": {
-              "Outcome": "REN wins"
-            },
-            "HUR vs SIX": {
-              "Outcome": "HUR wins"
-            },
-            "HEA vs THU": {
-              "Outcome": "THU wins"
-            }
-          }
-        },
-        "SCO": {
-          "percentage": 69.61,
-          "results_df": {
-            "SIX vs HEA": {
-              "Outcome": "HEA wins"
-            },
-            "SCO vs STA": {
-              "Outcome": "SCO wins"
-            },
-            "THU vs REN": {
-              "Outcome": "REN wins"
-            },
-            "HEA vs STR": {
-              "Outcome": "HEA wins"
-            },
-            "HUR vs STA": {
-              "Outcome": "STA wins"
-            },
-            "SCO vs THU": {
-              "Outcome": "SCO wins"
-            },
-            "STR vs STA": {
-              "Outcome": "STR wins"
-            },
-            "REN vs SIX": {
-              "Outcome": "SIX wins"
-            },
-            "HEA vs HUR": {
-              "Outcome": "HEA wins"
-            },
-            "THU vs SCO": {
-              "Outcome": "SCO wins"
-            },
-            "SIX vs STR": {
-              "Outcome": "STR wins"
-            },
-            "STA vs REN": {
-              "Outcome": "REN wins"
-            },
-            "SCO vs HEA": {
-              "Outcome": "SCO wins"
-            },
-            "HUR vs THU": {
-              "Outcome": "THU wins"
-            },
-            "STR vs REN": {
-              "Outcome": "STR wins"
-            },
-            "STA vs SIX": {
-              "Outcome": "SIX wins"
-            },
-            "HEA vs SCO": {
-              "Outcome": "SCO wins"
-            },
-            "HUR vs STR": {
-              "Outcome": "HUR wins"
-            },
-            "SIX vs SCO": {
-              "Outcome": "SCO wins"
-            },
-            "REN vs HEA": {
-              "Outcome": "REN wins"
-            },
-            "THU vs STA": {
-              "Outcome": "STA wins"
-            },
-            "STR vs HUR": {
-              "Outcome": "HUR wins"
-            },
-            "SCO vs REN": {
-              "Outcome": "SCO wins"
-            },
-            "STA vs HUR": {
-              "Outcome": "HUR wins"
-            },
-            "SIX vs THU": {
-              "Outcome": "SIX wins"
-            },
-            "STR vs SCO": {
-              "Outcome": "SCO wins"
-            },
-            "REN vs STA": {
-              "Outcome": "REN wins"
-            },
-            "HUR vs SIX": {
-              "Outcome": "HUR wins"
-            },
-            "HEA vs THU": {
-              "Outcome": "THU wins"
+            "M14: THU vs REN": {
+              "Outcome": "REN beat THU",
+              "Impact": 27.07
             }
           }
         },
         "STA": {
-          "percentage": 48.13,
+          "percentage": 62.97,
           "results_df": {
-            "SIX vs HEA": {
-              "Outcome": "SIX wins"
-            },
-            "SCO vs STA": {
-              "Outcome": "STA wins"
-            },
-            "THU vs REN": {
-              "Outcome": "THU wins"
-            },
-            "HEA vs STR": {
-              "Outcome": "HEA wins"
-            },
-            "HUR vs STA": {
-              "Outcome": "STA wins"
-            },
-            "SCO vs THU": {
-              "Outcome": "THU wins"
-            },
-            "STR vs STA": {
-              "Outcome": "STA wins"
-            },
-            "REN vs SIX": {
-              "Outcome": "SIX wins"
-            },
-            "HEA vs HUR": {
-              "Outcome": "HUR wins"
-            },
-            "THU vs SCO": {
-              "Outcome": "THU wins"
-            },
-            "SIX vs STR": {
-              "Outcome": "STR wins"
-            },
-            "STA vs REN": {
-              "Outcome": "STA wins"
-            },
-            "SCO vs HEA": {
-              "Outcome": "HEA wins"
-            },
-            "HUR vs THU": {
-              "Outcome": "THU wins"
-            },
-            "STR vs REN": {
-              "Outcome": "STR wins"
-            },
-            "STA vs SIX": {
-              "Outcome": "STA wins"
-            },
-            "HEA vs SCO": {
-              "Outcome": "HEA wins"
-            },
-            "HUR vs STR": {
-              "Outcome": "HUR wins"
-            },
-            "SIX vs SCO": {
-              "Outcome": "SCO wins"
-            },
-            "REN vs HEA": {
-              "Outcome": "REN wins"
-            },
-            "THU vs STA": {
-              "Outcome": "STA wins"
-            },
-            "STR vs HUR": {
-              "Outcome": "HUR wins"
-            },
-            "SCO vs REN": {
-              "Outcome": "REN wins"
-            },
-            "STA vs HUR": {
-              "Outcome": "STA wins"
-            },
-            "SIX vs THU": {
-              "Outcome": "SIX wins"
-            },
-            "STR vs SCO": {
-              "Outcome": "SCO wins"
-            },
-            "REN vs STA": {
-              "Outcome": "STA wins"
-            },
-            "HUR vs SIX": {
-              "Outcome": "HUR wins"
-            },
-            "HEA vs THU": {
-              "Outcome": "THU wins"
+            "M14: THU vs REN": {
+              "Outcome": "REN beat THU",
+              "Impact": 0.07
+            }
+          }
+        },
+        "SCO": {
+          "percentage": 62.71,
+          "results_df": {
+            "M14: THU vs REN": {
+              "Outcome": "REN beat THU",
+              "Impact": 0.14
             }
           }
         },
         "SIX": {
-          "percentage": 26.91,
+          "percentage": 49.12,
           "results_df": {
-            "SIX vs HEA": {
-              "Outcome": "SIX wins"
-            },
-            "SCO vs STA": {
-              "Outcome": "SCO wins"
-            },
-            "THU vs REN": {
-              "Outcome": "THU wins"
-            },
-            "HEA vs STR": {
-              "Outcome": "HEA wins"
-            },
-            "HUR vs STA": {
-              "Outcome": "HUR wins"
-            },
-            "SCO vs THU": {
-              "Outcome": "THU wins"
-            },
-            "STR vs STA": {
-              "Outcome": "STR wins"
-            },
-            "REN vs SIX": {
-              "Outcome": "SIX wins"
-            },
-            "HEA vs HUR": {
-              "Outcome": "HUR wins"
-            },
-            "THU vs SCO": {
-              "Outcome": "THU wins"
-            },
-            "SIX vs STR": {
-              "Outcome": "SIX wins"
-            },
-            "STA vs REN": {
-              "Outcome": "STA wins"
-            },
-            "SCO vs HEA": {
-              "Outcome": "SCO wins"
-            },
-            "HUR vs THU": {
-              "Outcome": "THU wins"
-            },
-            "STR vs REN": {
-              "Outcome": "STR wins"
-            },
-            "STA vs SIX": {
-              "Outcome": "SIX wins"
-            },
-            "HEA vs SCO": {
-              "Outcome": "SCO wins"
-            },
-            "HUR vs STR": {
-              "Outcome": "HUR wins"
-            },
-            "SIX vs SCO": {
-              "Outcome": "SIX wins"
-            },
-            "REN vs HEA": {
-              "Outcome": "REN wins"
-            },
-            "THU vs STA": {
-              "Outcome": "THU wins"
-            },
-            "STR vs HUR": {
-              "Outcome": "HUR wins"
-            },
-            "SCO vs REN": {
-              "Outcome": "SCO wins"
-            },
-            "STA vs HUR": {
-              "Outcome": "HUR wins"
-            },
-            "SIX vs THU": {
-              "Outcome": "SIX wins"
-            },
-            "STR vs SCO": {
-              "Outcome": "SCO wins"
-            },
-            "REN vs STA": {
-              "Outcome": "REN wins"
-            },
-            "HUR vs SIX": {
-              "Outcome": "SIX wins"
-            },
-            "HEA vs THU": {
-              "Outcome": "THU wins"
+            "M14: THU vs REN": {
+              "Outcome": "THU beat REN",
+              "Impact": 0.11
             }
           }
         },
         "THU": {
-          "percentage": 24.36,
+          "percentage": 35.67,
           "results_df": {
-            "SIX vs HEA": {
-              "Outcome": "SIX wins"
-            },
-            "SCO vs STA": {
-              "Outcome": "SCO wins"
-            },
-            "THU vs REN": {
-              "Outcome": "THU wins"
-            },
-            "HEA vs STR": {
-              "Outcome": "HEA wins"
-            },
-            "HUR vs STA": {
-              "Outcome": "HUR wins"
-            },
-            "SCO vs THU": {
-              "Outcome": "THU wins"
-            },
-            "STR vs STA": {
-              "Outcome": "STR wins"
-            },
-            "REN vs SIX": {
-              "Outcome": "SIX wins"
-            },
-            "HEA vs HUR": {
-              "Outcome": "HUR wins"
-            },
-            "THU vs SCO": {
-              "Outcome": "THU wins"
-            },
-            "SIX vs STR": {
-              "Outcome": "SIX wins"
-            },
-            "STA vs REN": {
-              "Outcome": "STA wins"
-            },
-            "SCO vs HEA": {
-              "Outcome": "SCO wins"
-            },
-            "HUR vs THU": {
-              "Outcome": "THU wins"
-            },
-            "STR vs REN": {
-              "Outcome": "STR wins"
-            },
-            "STA vs SIX": {
-              "Outcome": "STA wins"
-            },
-            "HEA vs SCO": {
-              "Outcome": "SCO wins"
-            },
-            "HUR vs STR": {
-              "Outcome": "HUR wins"
-            },
-            "SIX vs SCO": {
-              "Outcome": "SCO wins"
-            },
-            "REN vs HEA": {
-              "Outcome": "REN wins"
-            },
-            "THU vs STA": {
-              "Outcome": "THU wins"
-            },
-            "STR vs HUR": {
-              "Outcome": "HUR wins"
-            },
-            "SCO vs REN": {
-              "Outcome": "SCO wins"
-            },
-            "STA vs HUR": {
-              "Outcome": "HUR wins"
-            },
-            "SIX vs THU": {
-              "Outcome": "THU wins"
-            },
-            "STR vs SCO": {
-              "Outcome": "SCO wins"
-            },
-            "REN vs STA": {
-              "Outcome": "REN wins"
-            },
-            "HUR vs SIX": {
-              "Outcome": "HUR wins"
-            },
-            "HEA vs THU": {
-              "Outcome": "THU wins"
+            "M14: THU vs REN": {
+              "Outcome": "THU beat REN",
+              "Impact": 26.93
             }
           }
         },
         "HUR": {
-          "percentage": 17.74,
+          "percentage": 14.79,
           "results_df": {
-            "SIX vs HEA": {
-              "Outcome": "SIX wins"
-            },
-            "SCO vs STA": {
-              "Outcome": "SCO wins"
-            },
-            "THU vs REN": {
-              "Outcome": "THU wins"
-            },
-            "HEA vs STR": {
-              "Outcome": "STR wins"
-            },
-            "HUR vs STA": {
-              "Outcome": "HUR wins"
-            },
-            "SCO vs THU": {
-              "Outcome": "THU wins"
-            },
-            "STR vs STA": {
-              "Outcome": "STR wins"
-            },
-            "REN vs SIX": {
-              "Outcome": "SIX wins"
-            },
-            "HEA vs HUR": {
-              "Outcome": "HUR wins"
-            },
-            "THU vs SCO": {
-              "Outcome": "THU wins"
-            },
-            "SIX vs STR": {
-              "Outcome": "STR wins"
-            },
-            "STA vs REN": {
-              "Outcome": "STA wins"
-            },
-            "SCO vs HEA": {
-              "Outcome": "SCO wins"
-            },
-            "HUR vs THU": {
-              "Outcome": "HUR wins"
-            },
-            "STR vs REN": {
-              "Outcome": "STR wins"
-            },
-            "STA vs SIX": {
-              "Outcome": "SIX wins"
-            },
-            "HEA vs SCO": {
-              "Outcome": "SCO wins"
-            },
-            "HUR vs STR": {
-              "Outcome": "HUR wins"
-            },
-            "SIX vs SCO": {
-              "Outcome": "SIX wins"
-            },
-            "REN vs HEA": {
-              "Outcome": "HEA wins"
-            },
-            "THU vs STA": {
-              "Outcome": "THU wins"
-            },
-            "STR vs HUR": {
-              "Outcome": "HUR wins"
-            },
-            "SCO vs REN": {
-              "Outcome": "SCO wins"
-            },
-            "STA vs HUR": {
-              "Outcome": "HUR wins"
-            },
-            "SIX vs THU": {
-              "Outcome": "THU wins"
-            },
-            "STR vs SCO": {
-              "Outcome": "SCO wins"
-            },
-            "REN vs STA": {
-              "Outcome": "STA wins"
-            },
-            "HUR vs SIX": {
-              "Outcome": "HUR wins"
-            },
-            "HEA vs THU": {
-              "Outcome": "THU wins"
+            "M14: THU vs REN": {
+              "Outcome": "THU beat REN",
+              "Impact": 0.06
             }
           }
         }
       },
       "2": {
         "STR": {
-          "percentage": 44.81,
+          "percentage": 34.66,
           "results_df": {
-            "SIX vs HEA": {
-              "Outcome": "SIX wins"
-            },
-            "SCO vs STA": {
-              "Outcome": "STA wins"
-            },
-            "THU vs REN": {
-              "Outcome": "THU wins"
-            },
-            "HEA vs STR": {
-              "Outcome": "STR wins"
-            },
-            "HUR vs STA": {
-              "Outcome": "HUR wins"
-            },
-            "SCO vs THU": {
-              "Outcome": "THU wins"
-            },
-            "STR vs STA": {
-              "Outcome": "STR wins"
-            },
-            "REN vs SIX": {
-              "Outcome": "SIX wins"
-            },
-            "HEA vs HUR": {
-              "Outcome": "HUR wins"
-            },
-            "THU vs SCO": {
-              "Outcome": "THU wins"
-            },
-            "SIX vs STR": {
-              "Outcome": "STR wins"
-            },
-            "STA vs REN": {
-              "Outcome": "STA wins"
-            },
-            "SCO vs HEA": {
-              "Outcome": "SCO wins"
-            },
-            "HUR vs THU": {
-              "Outcome": "HUR wins"
-            },
-            "STR vs REN": {
-              "Outcome": "STR wins"
-            },
-            "STA vs SIX": {
-              "Outcome": "SIX wins"
-            },
-            "HEA vs SCO": {
-              "Outcome": "HEA wins"
-            },
-            "HUR vs STR": {
-              "Outcome": "STR wins"
-            },
-            "SIX vs SCO": {
-              "Outcome": "SIX wins"
-            },
-            "REN vs HEA": {
-              "Outcome": "REN wins"
-            },
-            "THU vs STA": {
-              "Outcome": "THU wins"
-            },
-            "STR vs HUR": {
-              "Outcome": "STR wins"
-            },
-            "SCO vs REN": {
-              "Outcome": "REN wins"
-            },
-            "STA vs HUR": {
-              "Outcome": "HUR wins"
-            },
-            "SIX vs THU": {
-              "Outcome": "SIX wins"
-            },
-            "STR vs SCO": {
-              "Outcome": "STR wins"
-            },
-            "REN vs STA": {
-              "Outcome": "REN wins"
-            },
-            "HUR vs SIX": {
-              "Outcome": "HUR wins"
-            },
-            "HEA vs THU": {
-              "Outcome": "THU wins"
+            "M14: THU vs REN": {
+              "Outcome": "THU beat REN",
+              "Impact": 1.6
             }
           }
         },
         "HEA": {
-          "percentage": 40.21,
+          "percentage": 21.33,
           "results_df": {
-            "SIX vs HEA": {
-              "Outcome": "HEA wins"
-            },
-            "SCO vs STA": {
-              "Outcome": "STA wins"
-            },
-            "THU vs REN": {
-              "Outcome": "THU wins"
-            },
-            "HEA vs STR": {
-              "Outcome": "HEA wins"
-            },
-            "HUR vs STA": {
-              "Outcome": "HUR wins"
-            },
-            "SCO vs THU": {
-              "Outcome": "THU wins"
-            },
-            "STR vs STA": {
-              "Outcome": "STA wins"
-            },
-            "REN vs SIX": {
-              "Outcome": "SIX wins"
-            },
-            "HEA vs HUR": {
-              "Outcome": "HEA wins"
-            },
-            "THU vs SCO": {
-              "Outcome": "THU wins"
-            },
-            "SIX vs STR": {
-              "Outcome": "SIX wins"
-            },
-            "STA vs REN": {
-              "Outcome": "STA wins"
-            },
-            "SCO vs HEA": {
-              "Outcome": "HEA wins"
-            },
-            "HUR vs THU": {
-              "Outcome": "THU wins"
-            },
-            "STR vs REN": {
-              "Outcome": "REN wins"
-            },
-            "STA vs SIX": {
-              "Outcome": "SIX wins"
-            },
-            "HEA vs SCO": {
-              "Outcome": "HEA wins"
-            },
-            "HUR vs STR": {
-              "Outcome": "HUR wins"
-            },
-            "SIX vs SCO": {
-              "Outcome": "SIX wins"
-            },
-            "REN vs HEA": {
-              "Outcome": "HEA wins"
-            },
-            "THU vs STA": {
-              "Outcome": "THU wins"
-            },
-            "STR vs HUR": {
-              "Outcome": "HUR wins"
-            },
-            "SCO vs REN": {
-              "Outcome": "REN wins"
-            },
-            "STA vs HUR": {
-              "Outcome": "HUR wins"
-            },
-            "SIX vs THU": {
-              "Outcome": "SIX wins"
-            },
-            "STR vs SCO": {
-              "Outcome": "SCO wins"
-            },
-            "REN vs STA": {
-              "Outcome": "STA wins"
-            },
-            "HUR vs SIX": {
-              "Outcome": "HUR wins"
-            },
-            "HEA vs THU": {
-              "Outcome": "HEA wins"
+            "M14: THU vs REN": {
+              "Outcome": "THU beat REN",
+              "Impact": 1.49
             }
           }
         },
         "REN": {
-          "percentage": 34.5,
+          "percentage": 35.09,
           "results_df": {
-            "SIX vs HEA": {
-              "Outcome": "SIX wins"
-            },
-            "SCO vs STA": {
-              "Outcome": "STA wins"
-            },
-            "THU vs REN": {
-              "Outcome": "REN wins"
-            },
-            "HEA vs STR": {
-              "Outcome": "HEA wins"
-            },
-            "HUR vs STA": {
-              "Outcome": "HUR wins"
-            },
-            "SCO vs THU": {
-              "Outcome": "THU wins"
-            },
-            "STR vs STA": {
-              "Outcome": "STA wins"
-            },
-            "REN vs SIX": {
-              "Outcome": "REN wins"
-            },
-            "HEA vs HUR": {
-              "Outcome": "HUR wins"
-            },
-            "THU vs SCO": {
-              "Outcome": "THU wins"
-            },
-            "SIX vs STR": {
-              "Outcome": "SIX wins"
-            },
-            "STA vs REN": {
-              "Outcome": "REN wins"
-            },
-            "SCO vs HEA": {
-              "Outcome": "SCO wins"
-            },
-            "HUR vs THU": {
-              "Outcome": "THU wins"
-            },
-            "STR vs REN": {
-              "Outcome": "REN wins"
-            },
-            "STA vs SIX": {
-              "Outcome": "SIX wins"
-            },
-            "HEA vs SCO": {
-              "Outcome": "SCO wins"
-            },
-            "HUR vs STR": {
-              "Outcome": "HUR wins"
-            },
-            "SIX vs SCO": {
-              "Outcome": "SIX wins"
-            },
-            "REN vs HEA": {
-              "Outcome": "REN wins"
-            },
-            "THU vs STA": {
-              "Outcome": "THU wins"
-            },
-            "STR vs HUR": {
-              "Outcome": "HUR wins"
-            },
-            "SCO vs REN": {
-              "Outcome": "REN wins"
-            },
-            "STA vs HUR": {
-              "Outcome": "HUR wins"
-            },
-            "SIX vs THU": {
-              "Outcome": "SIX wins"
-            },
-            "STR vs SCO": {
-              "Outcome": "SCO wins"
-            },
-            "REN vs STA": {
-              "Outcome": "REN wins"
-            },
-            "HUR vs SIX": {
-              "Outcome": "HUR wins"
-            },
-            "HEA vs THU": {
-              "Outcome": "THU wins"
-            }
-          }
-        },
-        "SCO": {
-          "percentage": 40.09,
-          "results_df": {
-            "SIX vs HEA": {
-              "Outcome": "SIX wins"
-            },
-            "SCO vs STA": {
-              "Outcome": "SCO wins"
-            },
-            "THU vs REN": {
-              "Outcome": "THU wins"
-            },
-            "HEA vs STR": {
-              "Outcome": "HEA wins"
-            },
-            "HUR vs STA": {
-              "Outcome": "HUR wins"
-            },
-            "SCO vs THU": {
-              "Outcome": "SCO wins"
-            },
-            "STR vs STA": {
-              "Outcome": "STA wins"
-            },
-            "REN vs SIX": {
-              "Outcome": "SIX wins"
-            },
-            "HEA vs HUR": {
-              "Outcome": "HUR wins"
-            },
-            "THU vs SCO": {
-              "Outcome": "SCO wins"
-            },
-            "SIX vs STR": {
-              "Outcome": "SIX wins"
-            },
-            "STA vs REN": {
-              "Outcome": "STA wins"
-            },
-            "SCO vs HEA": {
-              "Outcome": "SCO wins"
-            },
-            "HUR vs THU": {
-              "Outcome": "THU wins"
-            },
-            "STR vs REN": {
-              "Outcome": "STR wins"
-            },
-            "STA vs SIX": {
-              "Outcome": "SIX wins"
-            },
-            "HEA vs SCO": {
-              "Outcome": "SCO wins"
-            },
-            "HUR vs STR": {
-              "Outcome": "HUR wins"
-            },
-            "SIX vs SCO": {
-              "Outcome": "SCO wins"
-            },
-            "REN vs HEA": {
-              "Outcome": "REN wins"
-            },
-            "THU vs STA": {
-              "Outcome": "THU wins"
-            },
-            "STR vs HUR": {
-              "Outcome": "HUR wins"
-            },
-            "SCO vs REN": {
-              "Outcome": "SCO wins"
-            },
-            "STA vs HUR": {
-              "Outcome": "HUR wins"
-            },
-            "SIX vs THU": {
-              "Outcome": "SIX wins"
-            },
-            "STR vs SCO": {
-              "Outcome": "SCO wins"
-            },
-            "REN vs STA": {
-              "Outcome": "STA wins"
-            },
-            "HUR vs SIX": {
-              "Outcome": "HUR wins"
-            },
-            "HEA vs THU": {
-              "Outcome": "THU wins"
+            "M14: THU vs REN": {
+              "Outcome": "REN beat THU",
+              "Impact": 25.0
             }
           }
         },
         "STA": {
-          "percentage": 20.95,
+          "percentage": 34.63,
           "results_df": {
-            "SIX vs HEA": {
-              "Outcome": "SIX wins"
-            },
-            "SCO vs STA": {
-              "Outcome": "STA wins"
-            },
-            "THU vs REN": {
-              "Outcome": "THU wins"
-            },
-            "HEA vs STR": {
-              "Outcome": "HEA wins"
-            },
-            "HUR vs STA": {
-              "Outcome": "STA wins"
-            },
-            "SCO vs THU": {
-              "Outcome": "THU wins"
-            },
-            "STR vs STA": {
-              "Outcome": "STA wins"
-            },
-            "REN vs SIX": {
-              "Outcome": "SIX wins"
-            },
-            "HEA vs HUR": {
-              "Outcome": "HUR wins"
-            },
-            "THU vs SCO": {
-              "Outcome": "THU wins"
-            },
-            "SIX vs STR": {
-              "Outcome": "SIX wins"
-            },
-            "STA vs REN": {
-              "Outcome": "STA wins"
-            },
-            "SCO vs HEA": {
-              "Outcome": "SCO wins"
-            },
-            "HUR vs THU": {
-              "Outcome": "THU wins"
-            },
-            "STR vs REN": {
-              "Outcome": "STR wins"
-            },
-            "STA vs SIX": {
-              "Outcome": "STA wins"
-            },
-            "HEA vs SCO": {
-              "Outcome": "SCO wins"
-            },
-            "HUR vs STR": {
-              "Outcome": "HUR wins"
-            },
-            "SIX vs SCO": {
-              "Outcome": "SIX wins"
-            },
-            "REN vs HEA": {
-              "Outcome": "REN wins"
-            },
-            "THU vs STA": {
-              "Outcome": "STA wins"
-            },
-            "STR vs HUR": {
-              "Outcome": "HUR wins"
-            },
-            "SCO vs REN": {
-              "Outcome": "SCO wins"
-            },
-            "STA vs HUR": {
-              "Outcome": "STA wins"
-            },
-            "SIX vs THU": {
-              "Outcome": "THU wins"
-            },
-            "STR vs SCO": {
-              "Outcome": "SCO wins"
-            },
-            "REN vs STA": {
-              "Outcome": "STA wins"
-            },
-            "HUR vs SIX": {
-              "Outcome": "SIX wins"
-            },
-            "HEA vs THU": {
-              "Outcome": "THU wins"
+            "M14: THU vs REN": {
+              "Outcome": "THU beat REN",
+              "Impact": 1.79
+            }
+          }
+        },
+        "SCO": {
+          "percentage": 34.99,
+          "results_df": {
+            "M14: THU vs REN": {
+              "Outcome": "THU beat REN",
+              "Impact": 1.98
             }
           }
         },
         "SIX": {
-          "percentage": 8.03,
+          "percentage": 21.32,
           "results_df": {
-            "SIX vs HEA": {
-              "Outcome": "SIX wins"
-            },
-            "SCO vs STA": {
-              "Outcome": "STA wins"
-            },
-            "THU vs REN": {
-              "Outcome": "THU wins"
-            },
-            "HEA vs STR": {
-              "Outcome": "HEA wins"
-            },
-            "HUR vs STA": {
-              "Outcome": "HUR wins"
-            },
-            "SCO vs THU": {
-              "Outcome": "THU wins"
-            },
-            "STR vs STA": {
-              "Outcome": "STA wins"
-            },
-            "REN vs SIX": {
-              "Outcome": "SIX wins"
-            },
-            "HEA vs HUR": {
-              "Outcome": "HUR wins"
-            },
-            "THU vs SCO": {
-              "Outcome": "THU wins"
-            },
-            "SIX vs STR": {
-              "Outcome": "SIX wins"
-            },
-            "STA vs REN": {
-              "Outcome": "STA wins"
-            },
-            "SCO vs HEA": {
-              "Outcome": "HEA wins"
-            },
-            "HUR vs THU": {
-              "Outcome": "HUR wins"
-            },
-            "STR vs REN": {
-              "Outcome": "REN wins"
-            },
-            "STA vs SIX": {
-              "Outcome": "SIX wins"
-            },
-            "HEA vs SCO": {
-              "Outcome": "HEA wins"
-            },
-            "HUR vs STR": {
-              "Outcome": "HUR wins"
-            },
-            "SIX vs SCO": {
-              "Outcome": "SIX wins"
-            },
-            "REN vs HEA": {
-              "Outcome": "REN wins"
-            },
-            "THU vs STA": {
-              "Outcome": "THU wins"
-            },
-            "STR vs HUR": {
-              "Outcome": "HUR wins"
-            },
-            "SCO vs REN": {
-              "Outcome": "SCO wins"
-            },
-            "STA vs HUR": {
-              "Outcome": "HUR wins"
-            },
-            "SIX vs THU": {
-              "Outcome": "SIX wins"
-            },
-            "STR vs SCO": {
-              "Outcome": "SCO wins"
-            },
-            "REN vs STA": {
-              "Outcome": "STA wins"
-            },
-            "HUR vs SIX": {
-              "Outcome": "SIX wins"
-            },
-            "HEA vs THU": {
-              "Outcome": "THU wins"
+            "M14: THU vs REN": {
+              "Outcome": "THU beat REN",
+              "Impact": 1.52
             }
           }
         },
         "THU": {
-          "percentage": 7.21,
+          "percentage": 14.03,
           "results_df": {
-            "SIX vs HEA": {
-              "Outcome": "SIX wins"
-            },
-            "SCO vs STA": {
-              "Outcome": "STA wins"
-            },
-            "THU vs REN": {
-              "Outcome": "THU wins"
-            },
-            "HEA vs STR": {
-              "Outcome": "HEA wins"
-            },
-            "HUR vs STA": {
-              "Outcome": "HUR wins"
-            },
-            "SCO vs THU": {
-              "Outcome": "THU wins"
-            },
-            "STR vs STA": {
-              "Outcome": "STA wins"
-            },
-            "REN vs SIX": {
-              "Outcome": "SIX wins"
-            },
-            "HEA vs HUR": {
-              "Outcome": "HUR wins"
-            },
-            "THU vs SCO": {
-              "Outcome": "THU wins"
-            },
-            "SIX vs STR": {
-              "Outcome": "SIX wins"
-            },
-            "STA vs REN": {
-              "Outcome": "STA wins"
-            },
-            "SCO vs HEA": {
-              "Outcome": "SCO wins"
-            },
-            "HUR vs THU": {
-              "Outcome": "THU wins"
-            },
-            "STR vs REN": {
-              "Outcome": "REN wins"
-            },
-            "STA vs SIX": {
-              "Outcome": "SIX wins"
-            },
-            "HEA vs SCO": {
-              "Outcome": "SCO wins"
-            },
-            "HUR vs STR": {
-              "Outcome": "HUR wins"
-            },
-            "SIX vs SCO": {
-              "Outcome": "SIX wins"
-            },
-            "REN vs HEA": {
-              "Outcome": "REN wins"
-            },
-            "THU vs STA": {
-              "Outcome": "THU wins"
-            },
-            "STR vs HUR": {
-              "Outcome": "HUR wins"
-            },
-            "SCO vs REN": {
-              "Outcome": "SCO wins"
-            },
-            "STA vs HUR": {
-              "Outcome": "HUR wins"
-            },
-            "SIX vs THU": {
-              "Outcome": "THU wins"
-            },
-            "STR vs SCO": {
-              "Outcome": "SCO wins"
-            },
-            "REN vs STA": {
-              "Outcome": "STA wins"
-            },
-            "HUR vs SIX": {
-              "Outcome": "HUR wins"
-            },
-            "HEA vs THU": {
-              "Outcome": "THU wins"
+            "M14: THU vs REN": {
+              "Outcome": "THU beat REN",
+              "Impact": 16.13
             }
           }
         },
         "HUR": {
-          "percentage": 4.2,
+          "percentage": 3.95,
           "results_df": {
-            "SIX vs HEA": {
-              "Outcome": "SIX wins"
-            },
-            "SCO vs STA": {
-              "Outcome": "STA wins"
-            },
-            "THU vs REN": {
-              "Outcome": "THU wins"
-            },
-            "HEA vs STR": {
-              "Outcome": "STR wins"
-            },
-            "HUR vs STA": {
-              "Outcome": "HUR wins"
-            },
-            "SCO vs THU": {
-              "Outcome": "THU wins"
-            },
-            "STR vs STA": {
-              "Outcome": "STA wins"
-            },
-            "REN vs SIX": {
-              "Outcome": "SIX wins"
-            },
-            "HEA vs HUR": {
-              "Outcome": "HUR wins"
-            },
-            "THU vs SCO": {
-              "Outcome": "THU wins"
-            },
-            "SIX vs STR": {
-              "Outcome": "SIX wins"
-            },
-            "STA vs REN": {
-              "Outcome": "STA wins"
-            },
-            "SCO vs HEA": {
-              "Outcome": "HEA wins"
-            },
-            "HUR vs THU": {
-              "Outcome": "HUR wins"
-            },
-            "STR vs REN": {
-              "Outcome": "REN wins"
-            },
-            "STA vs SIX": {
-              "Outcome": "SIX wins"
-            },
-            "HEA vs SCO": {
-              "Outcome": "SCO wins"
-            },
-            "HUR vs STR": {
-              "Outcome": "HUR wins"
-            },
-            "SIX vs SCO": {
-              "Outcome": "SIX wins"
-            },
-            "REN vs HEA": {
-              "Outcome": "REN wins"
-            },
-            "THU vs STA": {
-              "Outcome": "STA wins"
-            },
-            "STR vs HUR": {
-              "Outcome": "HUR wins"
-            },
-            "SCO vs REN": {
-              "Outcome": "Result does not matter"
-            },
-            "STA vs HUR": {
-              "Outcome": "HUR wins"
-            },
-            "SIX vs THU": {
-              "Outcome": "THU wins"
-            },
-            "STR vs SCO": {
-              "Outcome": "SCO wins"
-            },
-            "REN vs STA": {
-              "Outcome": "STA wins"
-            },
-            "HUR vs SIX": {
-              "Outcome": "HUR wins"
-            },
-            "HEA vs THU": {
-              "Outcome": "THU wins"
+            "M14: THU vs REN": {
+              "Outcome": "THU beat REN",
+              "Impact": 0.5
             }
           }
         }
@@ -2045,117 +735,2707 @@
       "4": {
         "STR": {
           "possible": 2,
-          "guaranteed": 5,
+          "likely": 4,
+          "guaranteed": 6,
           "target_matches": 7,
-          "method": "Monte Carlo"
+          "method": "Exact all-combinations",
+          "ownWinBuckets": [
+            {
+              "wins": 0,
+              "scenarios": 1048576,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 1,
+              "scenarios": 7340032,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 2,
+              "scenarios": 22020096,
+              "probability": 0.96,
+              "possibleRate": 3.9,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 3,
+              "scenarios": 36700160,
+              "probability": 48.3,
+              "possibleRate": 89.24,
+              "guaranteedRate": 8.44
+            },
+            {
+              "wins": 4,
+              "scenarios": 36700160,
+              "probability": 98.56,
+              "possibleRate": 100.0,
+              "guaranteedRate": 94.3
+            },
+            {
+              "wins": 5,
+              "scenarios": 22020096,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            },
+            {
+              "wins": 6,
+              "scenarios": 7340032,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            },
+            {
+              "wins": 7,
+              "scenarios": 1048576,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            }
+          ],
+          "fixtureImpacts": [
+            {
+              "fixtureId": "80718e75-246e-4bc0-a974-f7f27564031d",
+              "matchNo": 14,
+              "label": "M14: THU vs REN",
+              "teamA": "THU",
+              "teamB": "REN",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat REN",
+              "teamAWinProbability": 62.98,
+              "teamBWinProbability": 62.96,
+              "impact": 0.02
+            }
+          ],
+          "nextFixtureImpacts": [
+            {
+              "fixtureId": "80718e75-246e-4bc0-a974-f7f27564031d",
+              "matchNo": 14,
+              "label": "M14: THU vs REN",
+              "teamA": "THU",
+              "teamB": "REN",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat REN",
+              "teamAWinProbability": 62.98,
+              "teamBWinProbability": 62.96,
+              "impact": 0.02
+            }
+          ],
+          "impactFixtureWindow": 1
         },
         "HEA": {
-          "possible": 2,
-          "guaranteed": 5,
-          "target_matches": 7,
-          "method": "Monte Carlo"
+          "possible": 1,
+          "likely": 4,
+          "guaranteed": 6,
+          "target_matches": 6,
+          "method": "Exact all-combinations",
+          "ownWinBuckets": [
+            {
+              "wins": 0,
+              "scenarios": 2097152,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 1,
+              "scenarios": 12582912,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 2,
+              "scenarios": 31457280,
+              "probability": 1.01,
+              "possibleRate": 4.06,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 3,
+              "scenarios": 41943040,
+              "probability": 47.42,
+              "possibleRate": 88.16,
+              "guaranteedRate": 8.2
+            },
+            {
+              "wins": 4,
+              "scenarios": 31457280,
+              "probability": 98.42,
+              "possibleRate": 100.0,
+              "guaranteedRate": 93.82
+            },
+            {
+              "wins": 5,
+              "scenarios": 12582912,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            },
+            {
+              "wins": 6,
+              "scenarios": 2097152,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            }
+          ],
+          "fixtureImpacts": [
+            {
+              "fixtureId": "80718e75-246e-4bc0-a974-f7f27564031d",
+              "matchNo": 14,
+              "label": "M14: THU vs REN",
+              "teamA": "THU",
+              "teamB": "REN",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat REN",
+              "teamAWinProbability": 49.13,
+              "teamBWinProbability": 48.99,
+              "impact": 0.14
+            }
+          ],
+          "nextFixtureImpacts": [
+            {
+              "fixtureId": "80718e75-246e-4bc0-a974-f7f27564031d",
+              "matchNo": 14,
+              "label": "M14: THU vs REN",
+              "teamA": "THU",
+              "teamB": "REN",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat REN",
+              "teamAWinProbability": 49.13,
+              "teamBWinProbability": 48.99,
+              "impact": 0.14
+            }
+          ],
+          "impactFixtureWindow": 1
         },
         "REN": {
-          "possible": 2,
+          "possible": 1,
+          "likely": 4,
           "guaranteed": 5,
           "target_matches": 7,
-          "method": "Monte Carlo"
+          "method": "Exact all-combinations",
+          "ownWinBuckets": [
+            {
+              "wins": 0,
+              "scenarios": 1048576,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 1,
+              "scenarios": 7340032,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 2,
+              "scenarios": 22020096,
+              "probability": 0.92,
+              "possibleRate": 3.66,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 3,
+              "scenarios": 36700160,
+              "probability": 47.28,
+              "possibleRate": 88.24,
+              "guaranteedRate": 8.0
+            },
+            {
+              "wins": 4,
+              "scenarios": 36700160,
+              "probability": 98.64,
+              "possibleRate": 100.0,
+              "guaranteedRate": 94.59
+            },
+            {
+              "wins": 5,
+              "scenarios": 22020096,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            },
+            {
+              "wins": 6,
+              "scenarios": 7340032,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            },
+            {
+              "wins": 7,
+              "scenarios": 1048576,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            }
+          ],
+          "fixtureImpacts": [
+            {
+              "fixtureId": "80718e75-246e-4bc0-a974-f7f27564031d",
+              "matchNo": 14,
+              "label": "M14: THU vs REN",
+              "teamA": "THU",
+              "teamB": "REN",
+              "preferredWinner": "REN",
+              "preferredLabel": "REN beat THU",
+              "teamAWinProbability": 49.17,
+              "teamBWinProbability": 76.24,
+              "impact": 27.07
+            }
+          ],
+          "nextFixtureImpacts": [
+            {
+              "fixtureId": "80718e75-246e-4bc0-a974-f7f27564031d",
+              "matchNo": 14,
+              "label": "M14: THU vs REN",
+              "teamA": "THU",
+              "teamB": "REN",
+              "preferredWinner": "REN",
+              "preferredLabel": "REN beat THU",
+              "teamAWinProbability": 49.17,
+              "teamBWinProbability": 76.24,
+              "impact": 27.07
+            }
+          ],
+          "impactFixtureWindow": 1
+        },
+        "STA": {
+          "possible": 2,
+          "likely": 4,
+          "guaranteed": 6,
+          "target_matches": 7,
+          "method": "Exact all-combinations",
+          "ownWinBuckets": [
+            {
+              "wins": 0,
+              "scenarios": 1048576,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 1,
+              "scenarios": 7340032,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 2,
+              "scenarios": 22020096,
+              "probability": 0.95,
+              "possibleRate": 3.89,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 3,
+              "scenarios": 36700160,
+              "probability": 48.3,
+              "possibleRate": 89.45,
+              "guaranteedRate": 8.22
+            },
+            {
+              "wins": 4,
+              "scenarios": 36700160,
+              "probability": 98.55,
+              "possibleRate": 100.0,
+              "guaranteedRate": 94.23
+            },
+            {
+              "wins": 5,
+              "scenarios": 22020096,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            },
+            {
+              "wins": 6,
+              "scenarios": 7340032,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            },
+            {
+              "wins": 7,
+              "scenarios": 1048576,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            }
+          ],
+          "fixtureImpacts": [
+            {
+              "fixtureId": "80718e75-246e-4bc0-a974-f7f27564031d",
+              "matchNo": 14,
+              "label": "M14: THU vs REN",
+              "teamA": "THU",
+              "teamB": "REN",
+              "preferredWinner": "REN",
+              "preferredLabel": "REN beat THU",
+              "teamAWinProbability": 62.93,
+              "teamBWinProbability": 63.0,
+              "impact": 0.07
+            }
+          ],
+          "nextFixtureImpacts": [
+            {
+              "fixtureId": "80718e75-246e-4bc0-a974-f7f27564031d",
+              "matchNo": 14,
+              "label": "M14: THU vs REN",
+              "teamA": "THU",
+              "teamB": "REN",
+              "preferredWinner": "REN",
+              "preferredLabel": "REN beat THU",
+              "teamAWinProbability": 62.93,
+              "teamBWinProbability": 63.0,
+              "impact": 0.07
+            }
+          ],
+          "impactFixtureWindow": 1
         },
         "SCO": {
           "possible": 2,
-          "guaranteed": 5,
-          "target_matches": 8,
-          "method": "Monte Carlo"
-        },
-        "STA": {
-          "possible": 3,
+          "likely": 4,
           "guaranteed": 6,
-          "target_matches": 8,
-          "method": "Monte Carlo"
+          "target_matches": 7,
+          "method": "Exact all-combinations",
+          "ownWinBuckets": [
+            {
+              "wins": 0,
+              "scenarios": 1048576,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 1,
+              "scenarios": 7340032,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 2,
+              "scenarios": 22020096,
+              "probability": 0.76,
+              "possibleRate": 3.16,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 3,
+              "scenarios": 36700160,
+              "probability": 47.37,
+              "possibleRate": 88.59,
+              "guaranteedRate": 7.73
+            },
+            {
+              "wins": 4,
+              "scenarios": 36700160,
+              "probability": 98.66,
+              "possibleRate": 100.0,
+              "guaranteedRate": 94.68
+            },
+            {
+              "wins": 5,
+              "scenarios": 22020096,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            },
+            {
+              "wins": 6,
+              "scenarios": 7340032,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            },
+            {
+              "wins": 7,
+              "scenarios": 1048576,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            }
+          ],
+          "fixtureImpacts": [
+            {
+              "fixtureId": "80718e75-246e-4bc0-a974-f7f27564031d",
+              "matchNo": 14,
+              "label": "M14: THU vs REN",
+              "teamA": "THU",
+              "teamB": "REN",
+              "preferredWinner": "REN",
+              "preferredLabel": "REN beat THU",
+              "teamAWinProbability": 62.64,
+              "teamBWinProbability": 62.78,
+              "impact": 0.14
+            }
+          ],
+          "nextFixtureImpacts": [
+            {
+              "fixtureId": "80718e75-246e-4bc0-a974-f7f27564031d",
+              "matchNo": 14,
+              "label": "M14: THU vs REN",
+              "teamA": "THU",
+              "teamB": "REN",
+              "preferredWinner": "REN",
+              "preferredLabel": "REN beat THU",
+              "teamAWinProbability": 62.64,
+              "teamBWinProbability": 62.78,
+              "impact": 0.14
+            }
+          ],
+          "impactFixtureWindow": 1
         },
         "SIX": {
-          "possible": 4,
+          "possible": 1,
+          "likely": 4,
           "guaranteed": 6,
-          "target_matches": 7,
-          "method": "Monte Carlo"
+          "target_matches": 6,
+          "method": "Exact all-combinations",
+          "ownWinBuckets": [
+            {
+              "wins": 0,
+              "scenarios": 2097152,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 1,
+              "scenarios": 12582912,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 2,
+              "scenarios": 31457280,
+              "probability": 1.03,
+              "possibleRate": 4.11,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 3,
+              "scenarios": 41943040,
+              "probability": 47.61,
+              "possibleRate": 88.19,
+              "guaranteedRate": 8.45
+            },
+            {
+              "wins": 4,
+              "scenarios": 31457280,
+              "probability": 98.42,
+              "possibleRate": 100.0,
+              "guaranteedRate": 93.84
+            },
+            {
+              "wins": 5,
+              "scenarios": 12582912,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            },
+            {
+              "wins": 6,
+              "scenarios": 2097152,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            }
+          ],
+          "fixtureImpacts": [
+            {
+              "fixtureId": "80718e75-246e-4bc0-a974-f7f27564031d",
+              "matchNo": 14,
+              "label": "M14: THU vs REN",
+              "teamA": "THU",
+              "teamB": "REN",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat REN",
+              "teamAWinProbability": 49.18,
+              "teamBWinProbability": 49.07,
+              "impact": 0.11
+            }
+          ],
+          "nextFixtureImpacts": [
+            {
+              "fixtureId": "80718e75-246e-4bc0-a974-f7f27564031d",
+              "matchNo": 14,
+              "label": "M14: THU vs REN",
+              "teamA": "THU",
+              "teamB": "REN",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat REN",
+              "teamAWinProbability": 49.18,
+              "teamBWinProbability": 49.07,
+              "impact": 0.11
+            }
+          ],
+          "impactFixtureWindow": 1
         },
         "THU": {
-          "possible": 4,
-          "guaranteed": 6,
-          "target_matches": 7,
-          "method": "Monte Carlo"
-        },
-        "HUR": {
-          "possible": 4,
+          "possible": 2,
+          "likely": 5,
           "guaranteed": 7,
           "target_matches": 7,
-          "method": "Monte Carlo"
+          "method": "Exact all-combinations",
+          "ownWinBuckets": [
+            {
+              "wins": 0,
+              "scenarios": 1048576,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 1,
+              "scenarios": 7340032,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 2,
+              "scenarios": 22020096,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 3,
+              "scenarios": 36700160,
+              "probability": 0.9,
+              "possibleRate": 3.66,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 4,
+              "scenarios": 36700160,
+              "probability": 47.49,
+              "possibleRate": 88.8,
+              "guaranteedRate": 7.84
+            },
+            {
+              "wins": 5,
+              "scenarios": 22020096,
+              "probability": 98.65,
+              "possibleRate": 100.0,
+              "guaranteedRate": 94.59
+            },
+            {
+              "wins": 6,
+              "scenarios": 7340032,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            },
+            {
+              "wins": 7,
+              "scenarios": 1048576,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            }
+          ],
+          "fixtureImpacts": [
+            {
+              "fixtureId": "80718e75-246e-4bc0-a974-f7f27564031d",
+              "matchNo": 14,
+              "label": "M14: THU vs REN",
+              "teamA": "THU",
+              "teamB": "REN",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat REN",
+              "teamAWinProbability": 49.13,
+              "teamBWinProbability": 22.2,
+              "impact": 26.93
+            }
+          ],
+          "nextFixtureImpacts": [
+            {
+              "fixtureId": "80718e75-246e-4bc0-a974-f7f27564031d",
+              "matchNo": 14,
+              "label": "M14: THU vs REN",
+              "teamA": "THU",
+              "teamB": "REN",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat REN",
+              "teamAWinProbability": 49.13,
+              "teamBWinProbability": 22.2,
+              "impact": 26.93
+            }
+          ],
+          "impactFixtureWindow": 1
+        },
+        "HUR": {
+          "possible": 3,
+          "likely": 5,
+          "guaranteed": 7,
+          "target_matches": 7,
+          "method": "Exact all-combinations",
+          "ownWinBuckets": [
+            {
+              "wins": 0,
+              "scenarios": 1048576,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 1,
+              "scenarios": 7340032,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 2,
+              "scenarios": 22020096,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 3,
+              "scenarios": 36700160,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 4,
+              "scenarios": 36700160,
+              "probability": 0.86,
+              "possibleRate": 3.62,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 5,
+              "scenarios": 22020096,
+              "probability": 50.85,
+              "possibleRate": 92.97,
+              "guaranteedRate": 8.21
+            },
+            {
+              "wins": 6,
+              "scenarios": 7340032,
+              "probability": 99.38,
+              "possibleRate": 100.0,
+              "guaranteedRate": 97.31
+            },
+            {
+              "wins": 7,
+              "scenarios": 1048576,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            }
+          ],
+          "fixtureImpacts": [
+            {
+              "fixtureId": "80718e75-246e-4bc0-a974-f7f27564031d",
+              "matchNo": 14,
+              "label": "M14: THU vs REN",
+              "teamA": "THU",
+              "teamB": "REN",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat REN",
+              "teamAWinProbability": 14.83,
+              "teamBWinProbability": 14.76,
+              "impact": 0.06
+            }
+          ],
+          "nextFixtureImpacts": [
+            {
+              "fixtureId": "80718e75-246e-4bc0-a974-f7f27564031d",
+              "matchNo": 14,
+              "label": "M14: THU vs REN",
+              "teamA": "THU",
+              "teamB": "REN",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat REN",
+              "teamAWinProbability": 14.83,
+              "teamBWinProbability": 14.76,
+              "impact": 0.06
+            }
+          ],
+          "impactFixtureWindow": 1
         }
       },
       "2": {
         "STR": {
           "possible": 3,
-          "guaranteed": 6,
+          "likely": 5,
+          "guaranteed": 7,
           "target_matches": 7,
-          "method": "Monte Carlo"
+          "method": "Exact all-combinations",
+          "ownWinBuckets": [
+            {
+              "wins": 0,
+              "scenarios": 1048576,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 1,
+              "scenarios": 7340032,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 2,
+              "scenarios": 22020096,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 3,
+              "scenarios": 36700160,
+              "probability": 1.24,
+              "possibleRate": 6.29,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 4,
+              "scenarios": 36700160,
+              "probability": 45.51,
+              "possibleRate": 82.11,
+              "guaranteedRate": 12.27
+            },
+            {
+              "wins": 5,
+              "scenarios": 22020096,
+              "probability": 95.25,
+              "possibleRate": 99.72,
+              "guaranteedRate": 88.11
+            },
+            {
+              "wins": 6,
+              "scenarios": 7340032,
+              "probability": 99.97,
+              "possibleRate": 100.0,
+              "guaranteedRate": 99.91
+            },
+            {
+              "wins": 7,
+              "scenarios": 1048576,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            }
+          ],
+          "fixtureImpacts": [
+            {
+              "fixtureId": "80718e75-246e-4bc0-a974-f7f27564031d",
+              "matchNo": 14,
+              "label": "M14: THU vs REN",
+              "teamA": "THU",
+              "teamB": "REN",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat REN",
+              "teamAWinProbability": 35.46,
+              "teamBWinProbability": 33.86,
+              "impact": 1.6
+            }
+          ],
+          "nextFixtureImpacts": [
+            {
+              "fixtureId": "80718e75-246e-4bc0-a974-f7f27564031d",
+              "matchNo": 14,
+              "label": "M14: THU vs REN",
+              "teamA": "THU",
+              "teamB": "REN",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat REN",
+              "teamAWinProbability": 35.46,
+              "teamBWinProbability": 33.86,
+              "impact": 1.6
+            }
+          ],
+          "impactFixtureWindow": 1
         },
         "HEA": {
           "possible": 3,
-          "guaranteed": 6,
-          "target_matches": 7,
-          "method": "Monte Carlo"
+          "likely": 5,
+          "guaranteed": null,
+          "target_matches": 6,
+          "method": "Exact all-combinations",
+          "ownWinBuckets": [
+            {
+              "wins": 0,
+              "scenarios": 2097152,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 1,
+              "scenarios": 12582912,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 2,
+              "scenarios": 31457280,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 3,
+              "scenarios": 41943040,
+              "probability": 1.15,
+              "possibleRate": 5.81,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 4,
+              "scenarios": 31457280,
+              "probability": 44.73,
+              "possibleRate": 81.41,
+              "guaranteedRate": 11.82
+            },
+            {
+              "wins": 5,
+              "scenarios": 12582912,
+              "probability": 95.22,
+              "possibleRate": 99.78,
+              "guaranteedRate": 87.94
+            },
+            {
+              "wins": 6,
+              "scenarios": 2097152,
+              "probability": 99.98,
+              "possibleRate": 100.0,
+              "guaranteedRate": 99.95
+            }
+          ],
+          "fixtureImpacts": [
+            {
+              "fixtureId": "80718e75-246e-4bc0-a974-f7f27564031d",
+              "matchNo": 14,
+              "label": "M14: THU vs REN",
+              "teamA": "THU",
+              "teamB": "REN",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat REN",
+              "teamAWinProbability": 22.08,
+              "teamBWinProbability": 20.59,
+              "impact": 1.49
+            }
+          ],
+          "nextFixtureImpacts": [
+            {
+              "fixtureId": "80718e75-246e-4bc0-a974-f7f27564031d",
+              "matchNo": 14,
+              "label": "M14: THU vs REN",
+              "teamA": "THU",
+              "teamB": "REN",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat REN",
+              "teamAWinProbability": 22.08,
+              "teamBWinProbability": 20.59,
+              "impact": 1.49
+            }
+          ],
+          "impactFixtureWindow": 1
         },
         "REN": {
           "possible": 3,
-          "guaranteed": 6,
+          "likely": 5,
+          "guaranteed": 7,
           "target_matches": 7,
-          "method": "Monte Carlo"
+          "method": "Exact all-combinations",
+          "ownWinBuckets": [
+            {
+              "wins": 0,
+              "scenarios": 1048576,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 1,
+              "scenarios": 7340032,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 2,
+              "scenarios": 22020096,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 3,
+              "scenarios": 36700160,
+              "probability": 1.17,
+              "possibleRate": 5.95,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 4,
+              "scenarios": 36700160,
+              "probability": 46.6,
+              "possibleRate": 83.02,
+              "guaranteedRate": 12.96
+            },
+            {
+              "wins": 5,
+              "scenarios": 22020096,
+              "probability": 96.16,
+              "possibleRate": 99.83,
+              "guaranteedRate": 90.19
+            },
+            {
+              "wins": 6,
+              "scenarios": 7340032,
+              "probability": 99.99,
+              "possibleRate": 100.0,
+              "guaranteedRate": 99.97
+            },
+            {
+              "wins": 7,
+              "scenarios": 1048576,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            }
+          ],
+          "fixtureImpacts": [
+            {
+              "fixtureId": "80718e75-246e-4bc0-a974-f7f27564031d",
+              "matchNo": 14,
+              "label": "M14: THU vs REN",
+              "teamA": "THU",
+              "teamB": "REN",
+              "preferredWinner": "REN",
+              "preferredLabel": "REN beat THU",
+              "teamAWinProbability": 22.58,
+              "teamBWinProbability": 47.59,
+              "impact": 25.0
+            }
+          ],
+          "nextFixtureImpacts": [
+            {
+              "fixtureId": "80718e75-246e-4bc0-a974-f7f27564031d",
+              "matchNo": 14,
+              "label": "M14: THU vs REN",
+              "teamA": "THU",
+              "teamB": "REN",
+              "preferredWinner": "REN",
+              "preferredLabel": "REN beat THU",
+              "teamAWinProbability": 22.58,
+              "teamBWinProbability": 47.59,
+              "impact": 25.0
+            }
+          ],
+          "impactFixtureWindow": 1
+        },
+        "STA": {
+          "possible": 3,
+          "likely": 5,
+          "guaranteed": 7,
+          "target_matches": 7,
+          "method": "Exact all-combinations",
+          "ownWinBuckets": [
+            {
+              "wins": 0,
+              "scenarios": 1048576,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 1,
+              "scenarios": 7340032,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 2,
+              "scenarios": 22020096,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 3,
+              "scenarios": 36700160,
+              "probability": 1.26,
+              "possibleRate": 6.37,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 4,
+              "scenarios": 36700160,
+              "probability": 45.47,
+              "possibleRate": 82.34,
+              "guaranteedRate": 12.12
+            },
+            {
+              "wins": 5,
+              "scenarios": 22020096,
+              "probability": 95.14,
+              "possibleRate": 99.76,
+              "guaranteedRate": 87.75
+            },
+            {
+              "wins": 6,
+              "scenarios": 7340032,
+              "probability": 99.96,
+              "possibleRate": 100.0,
+              "guaranteedRate": 99.9
+            },
+            {
+              "wins": 7,
+              "scenarios": 1048576,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            }
+          ],
+          "fixtureImpacts": [
+            {
+              "fixtureId": "80718e75-246e-4bc0-a974-f7f27564031d",
+              "matchNo": 14,
+              "label": "M14: THU vs REN",
+              "teamA": "THU",
+              "teamB": "REN",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat REN",
+              "teamAWinProbability": 35.53,
+              "teamBWinProbability": 33.74,
+              "impact": 1.79
+            }
+          ],
+          "nextFixtureImpacts": [
+            {
+              "fixtureId": "80718e75-246e-4bc0-a974-f7f27564031d",
+              "matchNo": 14,
+              "label": "M14: THU vs REN",
+              "teamA": "THU",
+              "teamB": "REN",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat REN",
+              "teamAWinProbability": 35.53,
+              "teamBWinProbability": 33.74,
+              "impact": 1.79
+            }
+          ],
+          "impactFixtureWindow": 1
         },
         "SCO": {
           "possible": 3,
+          "likely": 5,
           "guaranteed": 7,
-          "target_matches": 8,
-          "method": "Monte Carlo"
-        },
-        "STA": {
-          "possible": 4,
-          "guaranteed": 8,
-          "target_matches": 8,
-          "method": "Monte Carlo"
+          "target_matches": 7,
+          "method": "Exact all-combinations",
+          "ownWinBuckets": [
+            {
+              "wins": 0,
+              "scenarios": 1048576,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 1,
+              "scenarios": 7340032,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 2,
+              "scenarios": 22020096,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 3,
+              "scenarios": 36700160,
+              "probability": 1.23,
+              "possibleRate": 6.26,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 4,
+              "scenarios": 36700160,
+              "probability": 46.56,
+              "possibleRate": 83.01,
+              "guaranteedRate": 13.05
+            },
+            {
+              "wins": 5,
+              "scenarios": 22020096,
+              "probability": 95.56,
+              "possibleRate": 99.77,
+              "guaranteedRate": 88.88
+            },
+            {
+              "wins": 6,
+              "scenarios": 7340032,
+              "probability": 99.97,
+              "possibleRate": 100.0,
+              "guaranteedRate": 99.9
+            },
+            {
+              "wins": 7,
+              "scenarios": 1048576,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            }
+          ],
+          "fixtureImpacts": [
+            {
+              "fixtureId": "80718e75-246e-4bc0-a974-f7f27564031d",
+              "matchNo": 14,
+              "label": "M14: THU vs REN",
+              "teamA": "THU",
+              "teamB": "REN",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat REN",
+              "teamAWinProbability": 35.98,
+              "teamBWinProbability": 34.01,
+              "impact": 1.98
+            }
+          ],
+          "nextFixtureImpacts": [
+            {
+              "fixtureId": "80718e75-246e-4bc0-a974-f7f27564031d",
+              "matchNo": 14,
+              "label": "M14: THU vs REN",
+              "teamA": "THU",
+              "teamB": "REN",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat REN",
+              "teamAWinProbability": 35.98,
+              "teamBWinProbability": 34.01,
+              "impact": 1.98
+            }
+          ],
+          "impactFixtureWindow": 1
         },
         "SIX": {
-          "possible": 5,
-          "guaranteed": 7,
-          "target_matches": 7,
-          "method": "Monte Carlo"
+          "possible": 3,
+          "likely": 5,
+          "guaranteed": null,
+          "target_matches": 6,
+          "method": "Exact all-combinations",
+          "ownWinBuckets": [
+            {
+              "wins": 0,
+              "scenarios": 2097152,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 1,
+              "scenarios": 12582912,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 2,
+              "scenarios": 31457280,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 3,
+              "scenarios": 41943040,
+              "probability": 1.14,
+              "possibleRate": 5.78,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 4,
+              "scenarios": 31457280,
+              "probability": 44.62,
+              "possibleRate": 81.22,
+              "guaranteedRate": 11.79
+            },
+            {
+              "wins": 5,
+              "scenarios": 12582912,
+              "probability": 95.37,
+              "possibleRate": 99.79,
+              "guaranteedRate": 88.26
+            },
+            {
+              "wins": 6,
+              "scenarios": 2097152,
+              "probability": 99.98,
+              "possibleRate": 100.0,
+              "guaranteedRate": 99.95
+            }
+          ],
+          "fixtureImpacts": [
+            {
+              "fixtureId": "80718e75-246e-4bc0-a974-f7f27564031d",
+              "matchNo": 14,
+              "label": "M14: THU vs REN",
+              "teamA": "THU",
+              "teamB": "REN",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat REN",
+              "teamAWinProbability": 22.08,
+              "teamBWinProbability": 20.56,
+              "impact": 1.52
+            }
+          ],
+          "nextFixtureImpacts": [
+            {
+              "fixtureId": "80718e75-246e-4bc0-a974-f7f27564031d",
+              "matchNo": 14,
+              "label": "M14: THU vs REN",
+              "teamA": "THU",
+              "teamB": "REN",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat REN",
+              "teamAWinProbability": 22.08,
+              "teamBWinProbability": 20.56,
+              "impact": 1.52
+            }
+          ],
+          "impactFixtureWindow": 1
         },
         "THU": {
-          "possible": 5,
-          "guaranteed": 7,
+          "possible": 4,
+          "likely": 6,
+          "guaranteed": null,
           "target_matches": 7,
-          "method": "Monte Carlo"
+          "method": "Exact all-combinations",
+          "ownWinBuckets": [
+            {
+              "wins": 0,
+              "scenarios": 1048576,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 1,
+              "scenarios": 7340032,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 2,
+              "scenarios": 22020096,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 3,
+              "scenarios": 36700160,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 4,
+              "scenarios": 36700160,
+              "probability": 1.22,
+              "possibleRate": 6.2,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 5,
+              "scenarios": 22020096,
+              "probability": 46.71,
+              "possibleRate": 83.43,
+              "guaranteedRate": 12.9
+            },
+            {
+              "wins": 6,
+              "scenarios": 7340032,
+              "probability": 96.0,
+              "possibleRate": 99.82,
+              "guaranteedRate": 89.82
+            },
+            {
+              "wins": 7,
+              "scenarios": 1048576,
+              "probability": 99.98,
+              "possibleRate": 100.0,
+              "guaranteedRate": 99.95
+            }
+          ],
+          "fixtureImpacts": [
+            {
+              "fixtureId": "80718e75-246e-4bc0-a974-f7f27564031d",
+              "matchNo": 14,
+              "label": "M14: THU vs REN",
+              "teamA": "THU",
+              "teamB": "REN",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat REN",
+              "teamAWinProbability": 22.1,
+              "teamBWinProbability": 5.96,
+              "impact": 16.13
+            }
+          ],
+          "nextFixtureImpacts": [
+            {
+              "fixtureId": "80718e75-246e-4bc0-a974-f7f27564031d",
+              "matchNo": 14,
+              "label": "M14: THU vs REN",
+              "teamA": "THU",
+              "teamB": "REN",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat REN",
+              "teamAWinProbability": 22.1,
+              "teamBWinProbability": 5.96,
+              "impact": 16.13
+            }
+          ],
+          "impactFixtureWindow": 1
         },
         "HUR": {
           "possible": 5,
+          "likely": 6,
           "guaranteed": null,
           "target_matches": 7,
-          "method": "Monte Carlo"
+          "method": "Exact all-combinations",
+          "ownWinBuckets": [
+            {
+              "wins": 0,
+              "scenarios": 1048576,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 1,
+              "scenarios": 7340032,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 2,
+              "scenarios": 22020096,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 3,
+              "scenarios": 36700160,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 4,
+              "scenarios": 36700160,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 5,
+              "scenarios": 22020096,
+              "probability": 1.66,
+              "possibleRate": 8.49,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 6,
+              "scenarios": 7340032,
+              "probability": 53.26,
+              "possibleRate": 88.45,
+              "guaranteedRate": 17.5
+            },
+            {
+              "wins": 7,
+              "scenarios": 1048576,
+              "probability": 97.33,
+              "possibleRate": 99.83,
+              "guaranteedRate": 93.28
+            }
+          ],
+          "fixtureImpacts": [
+            {
+              "fixtureId": "80718e75-246e-4bc0-a974-f7f27564031d",
+              "matchNo": 14,
+              "label": "M14: THU vs REN",
+              "teamA": "THU",
+              "teamB": "REN",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat REN",
+              "teamAWinProbability": 4.19,
+              "teamBWinProbability": 3.7,
+              "impact": 0.5
+            }
+          ],
+          "nextFixtureImpacts": [
+            {
+              "fixtureId": "80718e75-246e-4bc0-a974-f7f27564031d",
+              "matchNo": 14,
+              "label": "M14: THU vs REN",
+              "teamA": "THU",
+              "teamB": "REN",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat REN",
+              "teamAWinProbability": 4.19,
+              "teamBWinProbability": 3.7,
+              "impact": 0.5
+            }
+          ],
+          "impactFixtureWindow": 1
+        }
+      }
+    },
+    "scenarioBreakdown": {
+      "4": {
+        "STR": {
+          "clearRate": 50.75,
+          "possibleRate": 75.04,
+          "sharedTieAdjustedRate": 62.97,
+          "ownWinBuckets": [
+            {
+              "wins": 0,
+              "scenarios": 1048576,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 1,
+              "scenarios": 7340032,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 2,
+              "scenarios": 22020096,
+              "probability": 0.96,
+              "possibleRate": 3.9,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 3,
+              "scenarios": 36700160,
+              "probability": 48.3,
+              "possibleRate": 89.24,
+              "guaranteedRate": 8.44
+            },
+            {
+              "wins": 4,
+              "scenarios": 36700160,
+              "probability": 98.56,
+              "possibleRate": 100.0,
+              "guaranteedRate": 94.3
+            },
+            {
+              "wins": 5,
+              "scenarios": 22020096,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            },
+            {
+              "wins": 6,
+              "scenarios": 7340032,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            },
+            {
+              "wins": 7,
+              "scenarios": 1048576,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            }
+          ],
+          "fixtureImpacts": [
+            {
+              "fixtureId": "80718e75-246e-4bc0-a974-f7f27564031d",
+              "matchNo": 14,
+              "label": "M14: THU vs REN",
+              "teamA": "THU",
+              "teamB": "REN",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat REN",
+              "teamAWinProbability": 62.98,
+              "teamBWinProbability": 62.96,
+              "impact": 0.02
+            }
+          ]
+        },
+        "HEA": {
+          "clearRate": 35.49,
+          "possibleRate": 62.88,
+          "sharedTieAdjustedRate": 49.06,
+          "ownWinBuckets": [
+            {
+              "wins": 0,
+              "scenarios": 2097152,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 1,
+              "scenarios": 12582912,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 2,
+              "scenarios": 31457280,
+              "probability": 1.01,
+              "possibleRate": 4.06,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 3,
+              "scenarios": 41943040,
+              "probability": 47.42,
+              "possibleRate": 88.16,
+              "guaranteedRate": 8.2
+            },
+            {
+              "wins": 4,
+              "scenarios": 31457280,
+              "probability": 98.42,
+              "possibleRate": 100.0,
+              "guaranteedRate": 93.82
+            },
+            {
+              "wins": 5,
+              "scenarios": 12582912,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            },
+            {
+              "wins": 6,
+              "scenarios": 2097152,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            }
+          ],
+          "fixtureImpacts": [
+            {
+              "fixtureId": "80718e75-246e-4bc0-a974-f7f27564031d",
+              "matchNo": 14,
+              "label": "M14: THU vs REN",
+              "teamA": "THU",
+              "teamB": "REN",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat REN",
+              "teamAWinProbability": 49.13,
+              "teamBWinProbability": 48.99,
+              "impact": 0.14
+            }
+          ]
+        },
+        "REN": {
+          "clearRate": 50.71,
+          "possibleRate": 74.73,
+          "sharedTieAdjustedRate": 62.71,
+          "ownWinBuckets": [
+            {
+              "wins": 0,
+              "scenarios": 1048576,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 1,
+              "scenarios": 7340032,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 2,
+              "scenarios": 22020096,
+              "probability": 0.92,
+              "possibleRate": 3.66,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 3,
+              "scenarios": 36700160,
+              "probability": 47.28,
+              "possibleRate": 88.24,
+              "guaranteedRate": 8.0
+            },
+            {
+              "wins": 4,
+              "scenarios": 36700160,
+              "probability": 98.64,
+              "possibleRate": 100.0,
+              "guaranteedRate": 94.59
+            },
+            {
+              "wins": 5,
+              "scenarios": 22020096,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            },
+            {
+              "wins": 6,
+              "scenarios": 7340032,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            },
+            {
+              "wins": 7,
+              "scenarios": 1048576,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            }
+          ],
+          "fixtureImpacts": [
+            {
+              "fixtureId": "80718e75-246e-4bc0-a974-f7f27564031d",
+              "matchNo": 14,
+              "label": "M14: THU vs REN",
+              "teamA": "THU",
+              "teamB": "REN",
+              "preferredWinner": "REN",
+              "preferredLabel": "REN beat THU",
+              "teamAWinProbability": 49.17,
+              "teamBWinProbability": 76.24,
+              "impact": 27.07
+            }
+          ]
+        },
+        "STA": {
+          "clearRate": 50.67,
+          "possibleRate": 75.1,
+          "sharedTieAdjustedRate": 62.97,
+          "ownWinBuckets": [
+            {
+              "wins": 0,
+              "scenarios": 1048576,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 1,
+              "scenarios": 7340032,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 2,
+              "scenarios": 22020096,
+              "probability": 0.95,
+              "possibleRate": 3.89,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 3,
+              "scenarios": 36700160,
+              "probability": 48.3,
+              "possibleRate": 89.45,
+              "guaranteedRate": 8.22
+            },
+            {
+              "wins": 4,
+              "scenarios": 36700160,
+              "probability": 98.55,
+              "possibleRate": 100.0,
+              "guaranteedRate": 94.23
+            },
+            {
+              "wins": 5,
+              "scenarios": 22020096,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            },
+            {
+              "wins": 6,
+              "scenarios": 7340032,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            },
+            {
+              "wins": 7,
+              "scenarios": 1048576,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            }
+          ],
+          "fixtureImpacts": [
+            {
+              "fixtureId": "80718e75-246e-4bc0-a974-f7f27564031d",
+              "matchNo": 14,
+              "label": "M14: THU vs REN",
+              "teamA": "THU",
+              "teamB": "REN",
+              "preferredWinner": "REN",
+              "preferredLabel": "REN beat THU",
+              "teamAWinProbability": 62.93,
+              "teamBWinProbability": 63.0,
+              "impact": 0.07
+            }
+          ]
+        },
+        "SCO": {
+          "clearRate": 50.66,
+          "possibleRate": 74.74,
+          "sharedTieAdjustedRate": 62.71,
+          "ownWinBuckets": [
+            {
+              "wins": 0,
+              "scenarios": 1048576,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 1,
+              "scenarios": 7340032,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 2,
+              "scenarios": 22020096,
+              "probability": 0.76,
+              "possibleRate": 3.16,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 3,
+              "scenarios": 36700160,
+              "probability": 47.37,
+              "possibleRate": 88.59,
+              "guaranteedRate": 7.73
+            },
+            {
+              "wins": 4,
+              "scenarios": 36700160,
+              "probability": 98.66,
+              "possibleRate": 100.0,
+              "guaranteedRate": 94.68
+            },
+            {
+              "wins": 5,
+              "scenarios": 22020096,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            },
+            {
+              "wins": 6,
+              "scenarios": 7340032,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            },
+            {
+              "wins": 7,
+              "scenarios": 1048576,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            }
+          ],
+          "fixtureImpacts": [
+            {
+              "fixtureId": "80718e75-246e-4bc0-a974-f7f27564031d",
+              "matchNo": 14,
+              "label": "M14: THU vs REN",
+              "teamA": "THU",
+              "teamB": "REN",
+              "preferredWinner": "REN",
+              "preferredLabel": "REN beat THU",
+              "teamAWinProbability": 62.64,
+              "teamBWinProbability": 62.78,
+              "impact": 0.14
+            }
+          ]
+        },
+        "SIX": {
+          "clearRate": 35.57,
+          "possibleRate": 62.9,
+          "sharedTieAdjustedRate": 49.12,
+          "ownWinBuckets": [
+            {
+              "wins": 0,
+              "scenarios": 2097152,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 1,
+              "scenarios": 12582912,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 2,
+              "scenarios": 31457280,
+              "probability": 1.03,
+              "possibleRate": 4.11,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 3,
+              "scenarios": 41943040,
+              "probability": 47.61,
+              "possibleRate": 88.19,
+              "guaranteedRate": 8.45
+            },
+            {
+              "wins": 4,
+              "scenarios": 31457280,
+              "probability": 98.42,
+              "possibleRate": 100.0,
+              "guaranteedRate": 93.84
+            },
+            {
+              "wins": 5,
+              "scenarios": 12582912,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            },
+            {
+              "wins": 6,
+              "scenarios": 2097152,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            }
+          ],
+          "fixtureImpacts": [
+            {
+              "fixtureId": "80718e75-246e-4bc0-a974-f7f27564031d",
+              "matchNo": 14,
+              "label": "M14: THU vs REN",
+              "teamA": "THU",
+              "teamB": "REN",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat REN",
+              "teamAWinProbability": 49.18,
+              "teamBWinProbability": 49.07,
+              "impact": 0.11
+            }
+          ]
+        },
+        "THU": {
+          "clearRate": 23.91,
+          "possibleRate": 47.94,
+          "sharedTieAdjustedRate": 35.67,
+          "ownWinBuckets": [
+            {
+              "wins": 0,
+              "scenarios": 1048576,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 1,
+              "scenarios": 7340032,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 2,
+              "scenarios": 22020096,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 3,
+              "scenarios": 36700160,
+              "probability": 0.9,
+              "possibleRate": 3.66,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 4,
+              "scenarios": 36700160,
+              "probability": 47.49,
+              "possibleRate": 88.8,
+              "guaranteedRate": 7.84
+            },
+            {
+              "wins": 5,
+              "scenarios": 22020096,
+              "probability": 98.65,
+              "possibleRate": 100.0,
+              "guaranteedRate": 94.59
+            },
+            {
+              "wins": 6,
+              "scenarios": 7340032,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            },
+            {
+              "wins": 7,
+              "scenarios": 1048576,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            }
+          ],
+          "fixtureImpacts": [
+            {
+              "fixtureId": "80718e75-246e-4bc0-a974-f7f27564031d",
+              "matchNo": 14,
+              "label": "M14: THU vs REN",
+              "teamA": "THU",
+              "teamB": "REN",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat REN",
+              "teamAWinProbability": 49.13,
+              "teamBWinProbability": 22.2,
+              "impact": 26.93
+            }
+          ]
+        },
+        "HUR": {
+          "clearRate": 7.45,
+          "possibleRate": 22.49,
+          "sharedTieAdjustedRate": 14.79,
+          "ownWinBuckets": [
+            {
+              "wins": 0,
+              "scenarios": 1048576,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 1,
+              "scenarios": 7340032,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 2,
+              "scenarios": 22020096,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 3,
+              "scenarios": 36700160,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 4,
+              "scenarios": 36700160,
+              "probability": 0.86,
+              "possibleRate": 3.62,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 5,
+              "scenarios": 22020096,
+              "probability": 50.85,
+              "possibleRate": 92.97,
+              "guaranteedRate": 8.21
+            },
+            {
+              "wins": 6,
+              "scenarios": 7340032,
+              "probability": 99.38,
+              "possibleRate": 100.0,
+              "guaranteedRate": 97.31
+            },
+            {
+              "wins": 7,
+              "scenarios": 1048576,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            }
+          ],
+          "fixtureImpacts": [
+            {
+              "fixtureId": "80718e75-246e-4bc0-a974-f7f27564031d",
+              "matchNo": 14,
+              "label": "M14: THU vs REN",
+              "teamA": "THU",
+              "teamB": "REN",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat REN",
+              "teamAWinProbability": 14.83,
+              "teamBWinProbability": 14.76,
+              "impact": 0.06
+            }
+          ]
+        }
+      },
+      "2": {
+        "STR": {
+          "clearRate": 24.06,
+          "possibleRate": 46.78,
+          "sharedTieAdjustedRate": 34.66,
+          "ownWinBuckets": [
+            {
+              "wins": 0,
+              "scenarios": 1048576,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 1,
+              "scenarios": 7340032,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 2,
+              "scenarios": 22020096,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 3,
+              "scenarios": 36700160,
+              "probability": 1.24,
+              "possibleRate": 6.29,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 4,
+              "scenarios": 36700160,
+              "probability": 45.51,
+              "possibleRate": 82.11,
+              "guaranteedRate": 12.27
+            },
+            {
+              "wins": 5,
+              "scenarios": 22020096,
+              "probability": 95.25,
+              "possibleRate": 99.72,
+              "guaranteedRate": 88.11
+            },
+            {
+              "wins": 6,
+              "scenarios": 7340032,
+              "probability": 99.97,
+              "possibleRate": 100.0,
+              "guaranteedRate": 99.91
+            },
+            {
+              "wins": 7,
+              "scenarios": 1048576,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            }
+          ],
+          "fixtureImpacts": [
+            {
+              "fixtureId": "80718e75-246e-4bc0-a974-f7f27564031d",
+              "matchNo": 14,
+              "label": "M14: THU vs REN",
+              "teamA": "THU",
+              "teamB": "REN",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat REN",
+              "teamAWinProbability": 35.46,
+              "teamBWinProbability": 33.86,
+              "impact": 1.6
+            }
+          ]
+        },
+        "HEA": {
+          "clearRate": 12.58,
+          "possibleRate": 31.81,
+          "sharedTieAdjustedRate": 21.33,
+          "ownWinBuckets": [
+            {
+              "wins": 0,
+              "scenarios": 2097152,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 1,
+              "scenarios": 12582912,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 2,
+              "scenarios": 31457280,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 3,
+              "scenarios": 41943040,
+              "probability": 1.15,
+              "possibleRate": 5.81,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 4,
+              "scenarios": 31457280,
+              "probability": 44.73,
+              "possibleRate": 81.41,
+              "guaranteedRate": 11.82
+            },
+            {
+              "wins": 5,
+              "scenarios": 12582912,
+              "probability": 95.22,
+              "possibleRate": 99.78,
+              "guaranteedRate": 87.94
+            },
+            {
+              "wins": 6,
+              "scenarios": 2097152,
+              "probability": 99.98,
+              "possibleRate": 100.0,
+              "guaranteedRate": 99.95
+            }
+          ],
+          "fixtureImpacts": [
+            {
+              "fixtureId": "80718e75-246e-4bc0-a974-f7f27564031d",
+              "matchNo": 14,
+              "label": "M14: THU vs REN",
+              "teamA": "THU",
+              "teamB": "REN",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat REN",
+              "teamAWinProbability": 22.08,
+              "teamBWinProbability": 20.59,
+              "impact": 1.49
+            }
+          ]
+        },
+        "REN": {
+          "clearRate": 24.59,
+          "possibleRate": 46.96,
+          "sharedTieAdjustedRate": 35.09,
+          "ownWinBuckets": [
+            {
+              "wins": 0,
+              "scenarios": 1048576,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 1,
+              "scenarios": 7340032,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 2,
+              "scenarios": 22020096,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 3,
+              "scenarios": 36700160,
+              "probability": 1.17,
+              "possibleRate": 5.95,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 4,
+              "scenarios": 36700160,
+              "probability": 46.6,
+              "possibleRate": 83.02,
+              "guaranteedRate": 12.96
+            },
+            {
+              "wins": 5,
+              "scenarios": 22020096,
+              "probability": 96.16,
+              "possibleRate": 99.83,
+              "guaranteedRate": 90.19
+            },
+            {
+              "wins": 6,
+              "scenarios": 7340032,
+              "probability": 99.99,
+              "possibleRate": 100.0,
+              "guaranteedRate": 99.97
+            },
+            {
+              "wins": 7,
+              "scenarios": 1048576,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            }
+          ],
+          "fixtureImpacts": [
+            {
+              "fixtureId": "80718e75-246e-4bc0-a974-f7f27564031d",
+              "matchNo": 14,
+              "label": "M14: THU vs REN",
+              "teamA": "THU",
+              "teamB": "REN",
+              "preferredWinner": "REN",
+              "preferredLabel": "REN beat THU",
+              "teamAWinProbability": 22.58,
+              "teamBWinProbability": 47.59,
+              "impact": 25.0
+            }
+          ]
+        },
+        "STA": {
+          "clearRate": 23.95,
+          "possibleRate": 46.87,
+          "sharedTieAdjustedRate": 34.63,
+          "ownWinBuckets": [
+            {
+              "wins": 0,
+              "scenarios": 1048576,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 1,
+              "scenarios": 7340032,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 2,
+              "scenarios": 22020096,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 3,
+              "scenarios": 36700160,
+              "probability": 1.26,
+              "possibleRate": 6.37,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 4,
+              "scenarios": 36700160,
+              "probability": 45.47,
+              "possibleRate": 82.34,
+              "guaranteedRate": 12.12
+            },
+            {
+              "wins": 5,
+              "scenarios": 22020096,
+              "probability": 95.14,
+              "possibleRate": 99.76,
+              "guaranteedRate": 87.75
+            },
+            {
+              "wins": 6,
+              "scenarios": 7340032,
+              "probability": 99.96,
+              "possibleRate": 100.0,
+              "guaranteedRate": 99.9
+            },
+            {
+              "wins": 7,
+              "scenarios": 1048576,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            }
+          ],
+          "fixtureImpacts": [
+            {
+              "fixtureId": "80718e75-246e-4bc0-a974-f7f27564031d",
+              "matchNo": 14,
+              "label": "M14: THU vs REN",
+              "teamA": "THU",
+              "teamB": "REN",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat REN",
+              "teamAWinProbability": 35.53,
+              "teamBWinProbability": 33.74,
+              "impact": 1.79
+            }
+          ]
+        },
+        "SCO": {
+          "clearRate": 24.39,
+          "possibleRate": 47.03,
+          "sharedTieAdjustedRate": 34.99,
+          "ownWinBuckets": [
+            {
+              "wins": 0,
+              "scenarios": 1048576,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 1,
+              "scenarios": 7340032,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 2,
+              "scenarios": 22020096,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 3,
+              "scenarios": 36700160,
+              "probability": 1.23,
+              "possibleRate": 6.26,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 4,
+              "scenarios": 36700160,
+              "probability": 46.56,
+              "possibleRate": 83.01,
+              "guaranteedRate": 13.05
+            },
+            {
+              "wins": 5,
+              "scenarios": 22020096,
+              "probability": 95.56,
+              "possibleRate": 99.77,
+              "guaranteedRate": 88.88
+            },
+            {
+              "wins": 6,
+              "scenarios": 7340032,
+              "probability": 99.97,
+              "possibleRate": 100.0,
+              "guaranteedRate": 99.9
+            },
+            {
+              "wins": 7,
+              "scenarios": 1048576,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            }
+          ],
+          "fixtureImpacts": [
+            {
+              "fixtureId": "80718e75-246e-4bc0-a974-f7f27564031d",
+              "matchNo": 14,
+              "label": "M14: THU vs REN",
+              "teamA": "THU",
+              "teamB": "REN",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat REN",
+              "teamAWinProbability": 35.98,
+              "teamBWinProbability": 34.01,
+              "impact": 1.98
+            }
+          ]
+        },
+        "SIX": {
+          "clearRate": 12.6,
+          "possibleRate": 31.76,
+          "sharedTieAdjustedRate": 21.32,
+          "ownWinBuckets": [
+            {
+              "wins": 0,
+              "scenarios": 2097152,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 1,
+              "scenarios": 12582912,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 2,
+              "scenarios": 31457280,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 3,
+              "scenarios": 41943040,
+              "probability": 1.14,
+              "possibleRate": 5.78,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 4,
+              "scenarios": 31457280,
+              "probability": 44.62,
+              "possibleRate": 81.22,
+              "guaranteedRate": 11.79
+            },
+            {
+              "wins": 5,
+              "scenarios": 12582912,
+              "probability": 95.37,
+              "possibleRate": 99.79,
+              "guaranteedRate": 88.26
+            },
+            {
+              "wins": 6,
+              "scenarios": 2097152,
+              "probability": 99.98,
+              "possibleRate": 100.0,
+              "guaranteedRate": 99.95
+            }
+          ],
+          "fixtureImpacts": [
+            {
+              "fixtureId": "80718e75-246e-4bc0-a974-f7f27564031d",
+              "matchNo": 14,
+              "label": "M14: THU vs REN",
+              "teamA": "THU",
+              "teamB": "REN",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat REN",
+              "teamAWinProbability": 22.08,
+              "teamBWinProbability": 20.56,
+              "impact": 1.52
+            }
+          ]
+        },
+        "THU": {
+          "clearRate": 7.81,
+          "possibleRate": 21.62,
+          "sharedTieAdjustedRate": 14.03,
+          "ownWinBuckets": [
+            {
+              "wins": 0,
+              "scenarios": 1048576,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 1,
+              "scenarios": 7340032,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 2,
+              "scenarios": 22020096,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 3,
+              "scenarios": 36700160,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 4,
+              "scenarios": 36700160,
+              "probability": 1.22,
+              "possibleRate": 6.2,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 5,
+              "scenarios": 22020096,
+              "probability": 46.71,
+              "possibleRate": 83.43,
+              "guaranteedRate": 12.9
+            },
+            {
+              "wins": 6,
+              "scenarios": 7340032,
+              "probability": 96.0,
+              "possibleRate": 99.82,
+              "guaranteedRate": 89.82
+            },
+            {
+              "wins": 7,
+              "scenarios": 1048576,
+              "probability": 99.98,
+              "possibleRate": 100.0,
+              "guaranteedRate": 99.95
+            }
+          ],
+          "fixtureImpacts": [
+            {
+              "fixtureId": "80718e75-246e-4bc0-a974-f7f27564031d",
+              "matchNo": 14,
+              "label": "M14: THU vs REN",
+              "teamA": "THU",
+              "teamB": "REN",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat REN",
+              "teamAWinProbability": 22.1,
+              "teamBWinProbability": 5.96,
+              "impact": 16.13
+            }
+          ]
+        },
+        "HUR": {
+          "clearRate": 1.69,
+          "possibleRate": 7.01,
+          "sharedTieAdjustedRate": 3.95,
+          "ownWinBuckets": [
+            {
+              "wins": 0,
+              "scenarios": 1048576,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 1,
+              "scenarios": 7340032,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 2,
+              "scenarios": 22020096,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 3,
+              "scenarios": 36700160,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 4,
+              "scenarios": 36700160,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 5,
+              "scenarios": 22020096,
+              "probability": 1.66,
+              "possibleRate": 8.49,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 6,
+              "scenarios": 7340032,
+              "probability": 53.26,
+              "possibleRate": 88.45,
+              "guaranteedRate": 17.5
+            },
+            {
+              "wins": 7,
+              "scenarios": 1048576,
+              "probability": 97.33,
+              "possibleRate": 99.83,
+              "guaranteedRate": 93.28
+            }
+          ],
+          "fixtureImpacts": [
+            {
+              "fixtureId": "80718e75-246e-4bc0-a974-f7f27564031d",
+              "matchNo": 14,
+              "label": "M14: THU vs REN",
+              "teamA": "THU",
+              "teamB": "REN",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat REN",
+              "teamAWinProbability": 4.19,
+              "teamBWinProbability": 3.7,
+              "impact": 0.5
+            }
+          ]
         }
       }
     }
   },
   "movement": {
-    "since": "2026-12-23T14:44:39Z",
+    "since": "2026-12-24T14:45:01Z",
     "tier": "top4",
     "changes": {
-      "STR": -0.32,
-      "HEA": -1.13,
-      "REN": 13.58,
-      "SCO": -0.16,
-      "STA": 0.29,
-      "SIX": 0.3,
-      "THU": -0.35,
-      "HUR": -12.22
+      "STR": -12.21,
+      "HEA": -22.97,
+      "REN": -3.33,
+      "STA": 14.84,
+      "SCO": -6.9,
+      "SIX": 22.21,
+      "THU": 11.31,
+      "HUR": -2.95
     }
   }
 }
