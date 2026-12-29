@@ -1,7 +1,7 @@
 {
   "metadata": {
     "season": "2026-27",
-    "generated_at": "2026-12-28T17:38:09Z",
+    "generated_at": "2026-12-29T15:42:08Z",
     "source": "CricketData",
     "source_url": "https://cricketdata.org/",
     "data_freshness_status": "warning",
@@ -113,6 +113,19 @@
       "remainingMatches": 5
     },
     {
+      "teamKey": "STA",
+      "shortName": "STA",
+      "fullName": "Melbourne Stars",
+      "matches": 4,
+      "wins": 3,
+      "losses": 1,
+      "noResult": 0,
+      "points": 6,
+      "nrr": null,
+      "rank": 2,
+      "remainingMatches": 6
+    },
+    {
       "teamKey": "STR",
       "shortName": "STR",
       "fullName": "Adelaide Strikers",
@@ -122,7 +135,7 @@
       "noResult": 0,
       "points": 4,
       "nrr": null,
-      "rank": 2,
+      "rank": 3,
       "remainingMatches": 6
     },
     {
@@ -135,21 +148,8 @@
       "noResult": 0,
       "points": 4,
       "nrr": null,
-      "rank": 3,
-      "remainingMatches": 6
-    },
-    {
-      "teamKey": "STA",
-      "shortName": "STA",
-      "fullName": "Melbourne Stars",
-      "matches": 3,
-      "wins": 2,
-      "losses": 1,
-      "noResult": 0,
-      "points": 4,
-      "nrr": null,
       "rank": 4,
-      "remainingMatches": 7
+      "remainingMatches": 6
     },
     {
       "teamKey": "SCO",
@@ -194,28 +194,17 @@
       "teamKey": "HUR",
       "shortName": "HUR",
       "fullName": "Hobart Hurricanes",
-      "matches": 3,
+      "matches": 4,
       "wins": 0,
-      "losses": 3,
+      "losses": 4,
       "noResult": 0,
       "points": 0,
       "nrr": null,
       "rank": 8,
-      "remainingMatches": 7
+      "remainingMatches": 6
     }
   ],
   "fixtures": [
-    {
-      "id": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
-      "matchNo": 16,
-      "teamA": "HUR",
-      "teamB": "STA",
-      "dateTimeGMT": "2026-12-29T08:15:00Z",
-      "dateTimeLocal": null,
-      "venue": "Bellerive Oval, Hobart",
-      "status": "scheduled",
-      "sourceUrl": "https://api.cricapi.com/v1/series_info"
-    },
     {
       "id": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
       "matchNo": 17,
@@ -483,9 +472,9 @@
   ],
   "analysis": {
     "method": "Exact all-combinations",
-    "simulationCount": 33554432,
-    "generatedAt": "2026-12-28T17:38:09Z",
-    "stateCount": 216706,
+    "simulationCount": 16777216,
+    "generatedAt": "2026-12-29T15:42:08Z",
+    "stateCount": 171450,
     "modelNotes": [
       "Every remaining fixture winner combination is evaluated exactly through a compressed final-state dynamic program.",
       "Future NRR movement is excluded; teams tied on points and wins share open top-N slots fractionally.",
@@ -495,215 +484,215 @@
     ],
     "overallProbabilities": {
       "HEA": {
-        "top4": 64.67,
-        "top2": 33.74,
-        "top4Clear": 50.71,
-        "top2Clear": 21.54,
-        "top4Possible": 78.63,
-        "top2Possible": 47.5
-      },
-      "STR": {
-        "top4": 48.95,
-        "top2": 21.9,
-        "top4Clear": 35.17,
-        "top2Clear": 12.83,
-        "top4Possible": 63.02,
-        "top2Possible": 32.68
-      },
-      "REN": {
-        "top4": 48.89,
-        "top2": 22.96,
-        "top4Clear": 35.4,
-        "top2Clear": 13.82,
-        "top4Possible": 62.88,
-        "top2Possible": 33.51
+        "top4": 63.92,
+        "top2": 31.78,
+        "top4Clear": 50.23,
+        "top2Clear": 19.97,
+        "top4Possible": 77.79,
+        "top2Possible": 45.56
       },
       "STA": {
-        "top4": 62.63,
-        "top2": 35.9,
-        "top4Clear": 50.27,
-        "top2Clear": 24.9,
-        "top4Possible": 75.01,
-        "top2Possible": 48.33
+        "top4": 75.6,
+        "top2": 48.16,
+        "top4Clear": 64.89,
+        "top2Clear": 35.57,
+        "top4Possible": 86.24,
+        "top2Possible": 62.16
+      },
+      "STR": {
+        "top4": 48.12,
+        "top2": 20.39,
+        "top4Clear": 34.67,
+        "top2Clear": 11.67,
+        "top4Possible": 62.15,
+        "top2Possible": 31.02
+      },
+      "REN": {
+        "top4": 48.06,
+        "top2": 21.74,
+        "top4Clear": 35.01,
+        "top2Clear": 12.92,
+        "top4Possible": 61.93,
+        "top2Possible": 32.14
       },
       "SCO": {
-        "top4": 62.33,
-        "top2": 36.46,
-        "top4Clear": 50.34,
-        "top2Clear": 25.61,
-        "top4Possible": 74.65,
-        "top2Possible": 48.41
+        "top4": 61.59,
+        "top2": 34.84,
+        "top4Clear": 49.91,
+        "top2Clear": 24.29,
+        "top4Possible": 73.76,
+        "top2Possible": 46.88
       },
       "SIX": {
-        "top4": 48.88,
-        "top2": 22.25,
-        "top4Clear": 35.27,
-        "top2Clear": 13.19,
-        "top4Possible": 62.88,
-        "top2Possible": 32.89
+        "top4": 48.09,
+        "top2": 20.82,
+        "top4Clear": 34.87,
+        "top2Clear": 12.1,
+        "top4Possible": 62.0,
+        "top2Possible": 31.31
       },
       "THU": {
-        "top4": 48.86,
-        "top2": 22.56,
-        "top4Clear": 35.24,
-        "top2Clear": 13.42,
-        "top4Possible": 62.94,
-        "top2Possible": 33.2
+        "top4": 48.06,
+        "top2": 21.2,
+        "top4Clear": 34.81,
+        "top2Clear": 12.41,
+        "top4Possible": 62.05,
+        "top2Possible": 31.74
       },
       "HUR": {
-        "top4": 14.77,
-        "top2": 4.23,
-        "top4Clear": 7.28,
-        "top2Clear": 1.86,
-        "top4Possible": 22.52,
-        "top2Possible": 7.45
+        "top4": 6.56,
+        "top2": 1.06,
+        "top4Clear": 2.25,
+        "top2Clear": 0.31,
+        "top4Possible": 11.2,
+        "top2Possible": 2.34
       }
     },
     "teamAnalysis": {
       "4": {
         "HEA": {
-          "percentage": 64.67,
+          "percentage": 63.92,
           "results_df": {
-            "M16: HUR vs STA": {
-              "Outcome": "HUR beat STA",
-              "Impact": 1.49
-            }
-          }
-        },
-        "STR": {
-          "percentage": 48.95,
-          "results_df": {
-            "M16: HUR vs STA": {
-              "Outcome": "HUR beat STA",
-              "Impact": 1.66
-            }
-          }
-        },
-        "REN": {
-          "percentage": 48.89,
-          "results_df": {
-            "M16: HUR vs STA": {
-              "Outcome": "HUR beat STA",
-              "Impact": 1.67
+            "M17: SCO vs THU": {
+              "Outcome": "SCO beat THU",
+              "Impact": 0.81
             }
           }
         },
         "STA": {
-          "percentage": 62.63,
+          "percentage": 75.6,
           "results_df": {
-            "M16: HUR vs STA": {
-              "Outcome": "STA beat HUR",
-              "Impact": 25.92
+            "M17: SCO vs THU": {
+              "Outcome": "SCO beat THU",
+              "Impact": 0.44
+            }
+          }
+        },
+        "STR": {
+          "percentage": 48.12,
+          "results_df": {
+            "M17: SCO vs THU": {
+              "Outcome": "SCO beat THU",
+              "Impact": 0.67
+            }
+          }
+        },
+        "REN": {
+          "percentage": 48.06,
+          "results_df": {
+            "M17: SCO vs THU": {
+              "Outcome": "SCO beat THU",
+              "Impact": 0.67
             }
           }
         },
         "SCO": {
-          "percentage": 62.33,
+          "percentage": 61.59,
           "results_df": {
-            "M16: HUR vs STA": {
-              "Outcome": "HUR beat STA",
-              "Impact": 1.48
+            "M17: SCO vs THU": {
+              "Outcome": "SCO beat THU",
+              "Impact": 27.64
             }
           }
         },
         "SIX": {
-          "percentage": 48.88,
+          "percentage": 48.09,
           "results_df": {
-            "M16: HUR vs STA": {
-              "Outcome": "HUR beat STA",
-              "Impact": 1.59
+            "M17: SCO vs THU": {
+              "Outcome": "SCO beat THU",
+              "Impact": 0.67
             }
           }
         },
         "THU": {
-          "percentage": 48.86,
+          "percentage": 48.06,
           "results_df": {
-            "M16: HUR vs STA": {
-              "Outcome": "HUR beat STA",
-              "Impact": 1.61
+            "M17: SCO vs THU": {
+              "Outcome": "THU beat SCO",
+              "Impact": 31.15
             }
           }
         },
         "HUR": {
-          "percentage": 14.77,
+          "percentage": 6.56,
           "results_df": {
-            "M16: HUR vs STA": {
-              "Outcome": "HUR beat STA",
-              "Impact": 16.42
+            "M17: SCO vs THU": {
+              "Outcome": "SCO beat THU",
+              "Impact": 0.25
             }
           }
         }
       },
       "2": {
         "HEA": {
-          "percentage": 33.74,
+          "percentage": 31.78,
           "results_df": {
-            "M16: HUR vs STA": {
-              "Outcome": "HUR beat STA",
-              "Impact": 3.92
-            }
-          }
-        },
-        "STR": {
-          "percentage": 21.9,
-          "results_df": {
-            "M16: HUR vs STA": {
-              "Outcome": "HUR beat STA",
-              "Impact": 3.02
-            }
-          }
-        },
-        "REN": {
-          "percentage": 22.96,
-          "results_df": {
-            "M16: HUR vs STA": {
-              "Outcome": "HUR beat STA",
-              "Impact": 2.45
+            "M17: SCO vs THU": {
+              "Outcome": "THU beat SCO",
+              "Impact": 1.02
             }
           }
         },
         "STA": {
-          "percentage": 35.9,
+          "percentage": 48.16,
           "results_df": {
-            "M16: HUR vs STA": {
-              "Outcome": "STA beat HUR",
-              "Impact": 24.52
+            "M17: SCO vs THU": {
+              "Outcome": "THU beat SCO",
+              "Impact": 0.78
+            }
+          }
+        },
+        "STR": {
+          "percentage": 20.39,
+          "results_df": {
+            "M17: SCO vs THU": {
+              "Outcome": "THU beat SCO",
+              "Impact": 0.42
+            }
+          }
+        },
+        "REN": {
+          "percentage": 21.74,
+          "results_df": {
+            "M17: SCO vs THU": {
+              "Outcome": "THU beat SCO",
+              "Impact": 0.37
             }
           }
         },
         "SCO": {
-          "percentage": 36.46,
+          "percentage": 34.84,
           "results_df": {
-            "M16: HUR vs STA": {
-              "Outcome": "HUR beat STA",
-              "Impact": 3.22
+            "M17: SCO vs THU": {
+              "Outcome": "SCO beat THU",
+              "Impact": 25.85
             }
           }
         },
         "SIX": {
-          "percentage": 22.25,
+          "percentage": 20.82,
           "results_df": {
-            "M16: HUR vs STA": {
-              "Outcome": "HUR beat STA",
-              "Impact": 2.86
+            "M17: SCO vs THU": {
+              "Outcome": "THU beat SCO",
+              "Impact": 0.81
             }
           }
         },
         "THU": {
-          "percentage": 22.56,
+          "percentage": 21.2,
           "results_df": {
-            "M16: HUR vs STA": {
-              "Outcome": "HUR beat STA",
-              "Impact": 2.71
+            "M17: SCO vs THU": {
+              "Outcome": "THU beat SCO",
+              "Impact": 22.33
             }
           }
         },
         "HUR": {
-          "percentage": 4.23,
+          "percentage": 1.06,
           "results_df": {
-            "M16: HUR vs STA": {
-              "Outcome": "HUR beat STA",
-              "Impact": 6.34
+            "M17: SCO vs THU": {
+              "Outcome": "THU beat SCO",
+              "Impact": 0.1
             }
           }
         }
@@ -720,42 +709,42 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 1048576,
+              "scenarios": 524288,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 1,
-              "scenarios": 5242880,
-              "probability": 0.86,
-              "possibleRate": 3.55,
+              "scenarios": 2621440,
+              "probability": 0.99,
+              "possibleRate": 3.95,
               "guaranteedRate": 0.0
             },
             {
               "wins": 2,
-              "scenarios": 10485760,
-              "probability": 47.76,
-              "possibleRate": 89.83,
-              "guaranteedRate": 7.34
+              "scenarios": 5242880,
+              "probability": 45.82,
+              "possibleRate": 86.96,
+              "guaranteedRate": 7.71
             },
             {
               "wins": 3,
-              "scenarios": 10485760,
-              "probability": 98.75,
+              "scenarios": 5242880,
+              "probability": 98.24,
               "possibleRate": 100.0,
-              "guaranteedRate": 94.92
+              "guaranteedRate": 93.02
             },
             {
               "wins": 4,
-              "scenarios": 5242880,
+              "scenarios": 2621440,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
             },
             {
               "wins": 5,
-              "scenarios": 1048576,
+              "scenarios": 524288,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
@@ -763,30 +752,117 @@
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
-              "matchNo": 16,
-              "label": "M16: HUR vs STA",
-              "teamA": "HUR",
-              "teamB": "STA",
-              "preferredWinner": "HUR",
-              "preferredLabel": "HUR beat STA",
-              "teamAWinProbability": 65.41,
-              "teamBWinProbability": 63.92,
-              "impact": 1.49
+              "fixtureId": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
+              "matchNo": 17,
+              "label": "M17: SCO vs THU",
+              "teamA": "SCO",
+              "teamB": "THU",
+              "preferredWinner": "SCO",
+              "preferredLabel": "SCO beat THU",
+              "teamAWinProbability": 64.33,
+              "teamBWinProbability": 63.52,
+              "impact": 0.81
             }
           ],
           "nextFixtureImpacts": [
             {
-              "fixtureId": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
-              "matchNo": 16,
-              "label": "M16: HUR vs STA",
-              "teamA": "HUR",
-              "teamB": "STA",
-              "preferredWinner": "HUR",
-              "preferredLabel": "HUR beat STA",
-              "teamAWinProbability": 65.41,
-              "teamBWinProbability": 63.92,
-              "impact": 1.49
+              "fixtureId": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
+              "matchNo": 17,
+              "label": "M17: SCO vs THU",
+              "teamA": "SCO",
+              "teamB": "THU",
+              "preferredWinner": "SCO",
+              "preferredLabel": "SCO beat THU",
+              "teamAWinProbability": 64.33,
+              "teamBWinProbability": 63.52,
+              "impact": 0.81
+            }
+          ],
+          "impactFixtureWindow": 1
+        },
+        "STA": {
+          "possible": 1,
+          "likely": 3,
+          "guaranteed": 5,
+          "target_matches": 6,
+          "method": "Exact all-combinations",
+          "ownWinBuckets": [
+            {
+              "wins": 0,
+              "scenarios": 262144,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 1,
+              "scenarios": 1572864,
+              "probability": 0.49,
+              "possibleRate": 2.16,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 2,
+              "scenarios": 3932160,
+              "probability": 44.53,
+              "possibleRate": 87.11,
+              "guaranteedRate": 5.72
+            },
+            {
+              "wins": 3,
+              "scenarios": 5242880,
+              "probability": 98.36,
+              "possibleRate": 100.0,
+              "guaranteedRate": 93.36
+            },
+            {
+              "wins": 4,
+              "scenarios": 3932160,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            },
+            {
+              "wins": 5,
+              "scenarios": 1572864,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            },
+            {
+              "wins": 6,
+              "scenarios": 262144,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            }
+          ],
+          "fixtureImpacts": [
+            {
+              "fixtureId": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
+              "matchNo": 17,
+              "label": "M17: SCO vs THU",
+              "teamA": "SCO",
+              "teamB": "THU",
+              "preferredWinner": "SCO",
+              "preferredLabel": "SCO beat THU",
+              "teamAWinProbability": 75.81,
+              "teamBWinProbability": 75.38,
+              "impact": 0.44
+            }
+          ],
+          "nextFixtureImpacts": [
+            {
+              "fixtureId": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
+              "matchNo": 17,
+              "label": "M17: SCO vs THU",
+              "teamA": "SCO",
+              "teamB": "THU",
+              "preferredWinner": "SCO",
+              "preferredLabel": "SCO beat THU",
+              "teamAWinProbability": 75.81,
+              "teamBWinProbability": 75.38,
+              "impact": 0.44
             }
           ],
           "impactFixtureWindow": 1
@@ -800,49 +876,49 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 524288,
+              "scenarios": 262144,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 1,
-              "scenarios": 3145728,
+              "scenarios": 1572864,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 2,
-              "scenarios": 7864320,
-              "probability": 0.77,
-              "possibleRate": 3.19,
+              "scenarios": 3932160,
+              "probability": 0.92,
+              "possibleRate": 3.68,
               "guaranteedRate": 0.0
             },
             {
               "wins": 3,
-              "scenarios": 10485760,
-              "probability": 47.18,
-              "possibleRate": 89.29,
-              "guaranteedRate": 7.04
+              "scenarios": 5242880,
+              "probability": 44.89,
+              "possibleRate": 86.14,
+              "guaranteedRate": 7.19
             },
             {
               "wins": 4,
-              "scenarios": 7864320,
-              "probability": 98.5,
-              "possibleRate": 100.0,
-              "guaranteedRate": 94.01
+              "scenarios": 3932160,
+              "probability": 97.87,
+              "possibleRate": 99.99,
+              "guaranteedRate": 91.68
             },
             {
               "wins": 5,
-              "scenarios": 3145728,
+              "scenarios": 1572864,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
             },
             {
               "wins": 6,
-              "scenarios": 524288,
+              "scenarios": 262144,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
@@ -850,30 +926,30 @@
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
-              "matchNo": 16,
-              "label": "M16: HUR vs STA",
-              "teamA": "HUR",
-              "teamB": "STA",
-              "preferredWinner": "HUR",
-              "preferredLabel": "HUR beat STA",
-              "teamAWinProbability": 49.78,
-              "teamBWinProbability": 48.12,
-              "impact": 1.66
+              "fixtureId": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
+              "matchNo": 17,
+              "label": "M17: SCO vs THU",
+              "teamA": "SCO",
+              "teamB": "THU",
+              "preferredWinner": "SCO",
+              "preferredLabel": "SCO beat THU",
+              "teamAWinProbability": 48.45,
+              "teamBWinProbability": 47.79,
+              "impact": 0.67
             }
           ],
           "nextFixtureImpacts": [
             {
-              "fixtureId": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
-              "matchNo": 16,
-              "label": "M16: HUR vs STA",
-              "teamA": "HUR",
-              "teamB": "STA",
-              "preferredWinner": "HUR",
-              "preferredLabel": "HUR beat STA",
-              "teamAWinProbability": 49.78,
-              "teamBWinProbability": 48.12,
-              "impact": 1.66
+              "fixtureId": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
+              "matchNo": 17,
+              "label": "M17: SCO vs THU",
+              "teamA": "SCO",
+              "teamB": "THU",
+              "preferredWinner": "SCO",
+              "preferredLabel": "SCO beat THU",
+              "teamAWinProbability": 48.45,
+              "teamBWinProbability": 47.79,
+              "impact": 0.67
             }
           ],
           "impactFixtureWindow": 1
@@ -887,93 +963,6 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 524288,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 1,
-              "scenarios": 3145728,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 2,
-              "scenarios": 7864320,
-              "probability": 0.74,
-              "possibleRate": 3.04,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 3,
-              "scenarios": 10485760,
-              "probability": 46.76,
-              "possibleRate": 88.95,
-              "guaranteedRate": 6.8
-            },
-            {
-              "wins": 4,
-              "scenarios": 7864320,
-              "probability": 98.87,
-              "possibleRate": 100.0,
-              "guaranteedRate": 95.3
-            },
-            {
-              "wins": 5,
-              "scenarios": 3145728,
-              "probability": 100.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 100.0
-            },
-            {
-              "wins": 6,
-              "scenarios": 524288,
-              "probability": 100.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 100.0
-            }
-          ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
-              "matchNo": 16,
-              "label": "M16: HUR vs STA",
-              "teamA": "HUR",
-              "teamB": "STA",
-              "preferredWinner": "HUR",
-              "preferredLabel": "HUR beat STA",
-              "teamAWinProbability": 49.73,
-              "teamBWinProbability": 48.06,
-              "impact": 1.67
-            }
-          ],
-          "nextFixtureImpacts": [
-            {
-              "fixtureId": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
-              "matchNo": 16,
-              "label": "M16: HUR vs STA",
-              "teamA": "HUR",
-              "teamB": "STA",
-              "preferredWinner": "HUR",
-              "preferredLabel": "HUR beat STA",
-              "teamAWinProbability": 49.73,
-              "teamBWinProbability": 48.06,
-              "impact": 1.67
-            }
-          ],
-          "impactFixtureWindow": 1
-        },
-        "STA": {
-          "possible": 2,
-          "likely": 4,
-          "guaranteed": 6,
-          "target_matches": 7,
-          "method": "Exact all-combinations",
-          "ownWinBuckets": [
-            {
-              "wins": 0,
               "scenarios": 262144,
               "probability": 0.0,
               "possibleRate": 0.0,
@@ -981,48 +970,41 @@
             },
             {
               "wins": 1,
-              "scenarios": 1835008,
+              "scenarios": 1572864,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 2,
-              "scenarios": 5505024,
-              "probability": 0.53,
-              "possibleRate": 2.34,
+              "scenarios": 3932160,
+              "probability": 0.86,
+              "possibleRate": 3.42,
               "guaranteedRate": 0.0
             },
             {
               "wins": 3,
-              "scenarios": 9175040,
-              "probability": 47.16,
-              "possibleRate": 90.05,
-              "guaranteedRate": 6.21
+              "scenarios": 5242880,
+              "probability": 44.34,
+              "possibleRate": 85.6,
+              "guaranteedRate": 6.94
             },
             {
               "wins": 4,
-              "scenarios": 9175040,
-              "probability": 98.73,
+              "scenarios": 3932160,
+              "probability": 98.4,
               "possibleRate": 100.0,
-              "guaranteedRate": 94.77
+              "guaranteedRate": 93.47
             },
             {
               "wins": 5,
-              "scenarios": 5505024,
+              "scenarios": 1572864,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
             },
             {
               "wins": 6,
-              "scenarios": 1835008,
-              "probability": 100.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 100.0
-            },
-            {
-              "wins": 7,
               "scenarios": 262144,
               "probability": 100.0,
               "possibleRate": 100.0,
@@ -1031,30 +1013,30 @@
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
-              "matchNo": 16,
-              "label": "M16: HUR vs STA",
-              "teamA": "HUR",
-              "teamB": "STA",
-              "preferredWinner": "STA",
-              "preferredLabel": "STA beat HUR",
-              "teamAWinProbability": 49.67,
-              "teamBWinProbability": 75.6,
-              "impact": 25.92
+              "fixtureId": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
+              "matchNo": 17,
+              "label": "M17: SCO vs THU",
+              "teamA": "SCO",
+              "teamB": "THU",
+              "preferredWinner": "SCO",
+              "preferredLabel": "SCO beat THU",
+              "teamAWinProbability": 48.39,
+              "teamBWinProbability": 47.72,
+              "impact": 0.67
             }
           ],
           "nextFixtureImpacts": [
             {
-              "fixtureId": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
-              "matchNo": 16,
-              "label": "M16: HUR vs STA",
-              "teamA": "HUR",
-              "teamB": "STA",
-              "preferredWinner": "STA",
-              "preferredLabel": "STA beat HUR",
-              "teamAWinProbability": 49.67,
-              "teamBWinProbability": 75.6,
-              "impact": 25.92
+              "fixtureId": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
+              "matchNo": 17,
+              "label": "M17: SCO vs THU",
+              "teamA": "SCO",
+              "teamB": "THU",
+              "preferredWinner": "SCO",
+              "preferredLabel": "SCO beat THU",
+              "teamAWinProbability": 48.39,
+              "teamBWinProbability": 47.72,
+              "impact": 0.67
             }
           ],
           "impactFixtureWindow": 1
@@ -1068,56 +1050,56 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 262144,
+              "scenarios": 131072,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 1,
-              "scenarios": 1835008,
+              "scenarios": 917504,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 2,
-              "scenarios": 5505024,
-              "probability": 0.54,
-              "possibleRate": 2.27,
+              "scenarios": 2752512,
+              "probability": 0.56,
+              "possibleRate": 2.32,
               "guaranteedRate": 0.0
             },
             {
               "wins": 3,
-              "scenarios": 9175040,
-              "probability": 45.92,
-              "possibleRate": 88.77,
-              "guaranteedRate": 5.92
+              "scenarios": 4587520,
+              "probability": 43.65,
+              "possibleRate": 85.52,
+              "guaranteedRate": 6.09
             },
             {
               "wins": 4,
-              "scenarios": 9175040,
-              "probability": 98.86,
+              "scenarios": 4587520,
+              "probability": 98.4,
               "possibleRate": 100.0,
-              "guaranteedRate": 95.31
+              "guaranteedRate": 93.58
             },
             {
               "wins": 5,
-              "scenarios": 5505024,
+              "scenarios": 2752512,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
             },
             {
               "wins": 6,
-              "scenarios": 1835008,
+              "scenarios": 917504,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
             },
             {
               "wins": 7,
-              "scenarios": 262144,
+              "scenarios": 131072,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
@@ -1125,30 +1107,30 @@
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
-              "matchNo": 16,
-              "label": "M16: HUR vs STA",
-              "teamA": "HUR",
-              "teamB": "STA",
-              "preferredWinner": "HUR",
-              "preferredLabel": "HUR beat STA",
-              "teamAWinProbability": 63.08,
-              "teamBWinProbability": 61.59,
-              "impact": 1.48
+              "fixtureId": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
+              "matchNo": 17,
+              "label": "M17: SCO vs THU",
+              "teamA": "SCO",
+              "teamB": "THU",
+              "preferredWinner": "SCO",
+              "preferredLabel": "SCO beat THU",
+              "teamAWinProbability": 75.41,
+              "teamBWinProbability": 47.77,
+              "impact": 27.64
             }
           ],
           "nextFixtureImpacts": [
             {
-              "fixtureId": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
-              "matchNo": 16,
-              "label": "M16: HUR vs STA",
-              "teamA": "HUR",
-              "teamB": "STA",
-              "preferredWinner": "HUR",
-              "preferredLabel": "HUR beat STA",
-              "teamAWinProbability": 63.08,
-              "teamBWinProbability": 61.59,
-              "impact": 1.48
+              "fixtureId": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
+              "matchNo": 17,
+              "label": "M17: SCO vs THU",
+              "teamA": "SCO",
+              "teamB": "THU",
+              "preferredWinner": "SCO",
+              "preferredLabel": "SCO beat THU",
+              "teamAWinProbability": 75.41,
+              "teamBWinProbability": 47.77,
+              "impact": 27.64
             }
           ],
           "impactFixtureWindow": 1
@@ -1162,49 +1144,49 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 524288,
+              "scenarios": 262144,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 1,
-              "scenarios": 3145728,
+              "scenarios": 1572864,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 2,
-              "scenarios": 7864320,
-              "probability": 0.72,
-              "possibleRate": 3.01,
+              "scenarios": 3932160,
+              "probability": 0.85,
+              "possibleRate": 3.39,
               "guaranteedRate": 0.0
             },
             {
               "wins": 3,
-              "scenarios": 10485760,
-              "probability": 46.9,
-              "possibleRate": 88.97,
-              "guaranteedRate": 6.96
+              "scenarios": 5242880,
+              "probability": 44.68,
+              "possibleRate": 85.85,
+              "guaranteedRate": 7.18
             },
             {
               "wins": 4,
-              "scenarios": 7864320,
-              "probability": 98.65,
-              "possibleRate": 100.0,
-              "guaranteedRate": 94.56
+              "scenarios": 3932160,
+              "probability": 98.1,
+              "possibleRate": 99.99,
+              "guaranteedRate": 92.53
             },
             {
               "wins": 5,
-              "scenarios": 3145728,
+              "scenarios": 1572864,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
             },
             {
               "wins": 6,
-              "scenarios": 524288,
+              "scenarios": 262144,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
@@ -1212,30 +1194,30 @@
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
-              "matchNo": 16,
-              "label": "M16: HUR vs STA",
-              "teamA": "HUR",
-              "teamB": "STA",
-              "preferredWinner": "HUR",
-              "preferredLabel": "HUR beat STA",
-              "teamAWinProbability": 49.68,
-              "teamBWinProbability": 48.09,
-              "impact": 1.59
+              "fixtureId": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
+              "matchNo": 17,
+              "label": "M17: SCO vs THU",
+              "teamA": "SCO",
+              "teamB": "THU",
+              "preferredWinner": "SCO",
+              "preferredLabel": "SCO beat THU",
+              "teamAWinProbability": 48.42,
+              "teamBWinProbability": 47.75,
+              "impact": 0.67
             }
           ],
           "nextFixtureImpacts": [
             {
-              "fixtureId": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
-              "matchNo": 16,
-              "label": "M16: HUR vs STA",
-              "teamA": "HUR",
-              "teamB": "STA",
-              "preferredWinner": "HUR",
-              "preferredLabel": "HUR beat STA",
-              "teamAWinProbability": 49.68,
-              "teamBWinProbability": 48.09,
-              "impact": 1.59
+              "fixtureId": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
+              "matchNo": 17,
+              "label": "M17: SCO vs THU",
+              "teamA": "SCO",
+              "teamB": "THU",
+              "preferredWinner": "SCO",
+              "preferredLabel": "SCO beat THU",
+              "teamAWinProbability": 48.42,
+              "teamBWinProbability": 47.75,
+              "impact": 0.67
             }
           ],
           "impactFixtureWindow": 1
@@ -1249,49 +1231,49 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 524288,
+              "scenarios": 262144,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 1,
-              "scenarios": 3145728,
+              "scenarios": 1572864,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 2,
-              "scenarios": 7864320,
-              "probability": 0.77,
-              "possibleRate": 3.19,
+              "scenarios": 3932160,
+              "probability": 0.89,
+              "possibleRate": 3.55,
               "guaranteedRate": 0.0
             },
             {
               "wins": 3,
-              "scenarios": 10485760,
-              "probability": 46.76,
-              "possibleRate": 89.03,
-              "guaranteedRate": 6.73
+              "scenarios": 5242880,
+              "probability": 44.5,
+              "possibleRate": 85.88,
+              "guaranteedRate": 6.88
             },
             {
               "wins": 4,
-              "scenarios": 7864320,
-              "probability": 98.7,
+              "scenarios": 3932160,
+              "probability": 98.16,
               "possibleRate": 100.0,
-              "guaranteedRate": 94.7
+              "guaranteedRate": 92.66
             },
             {
               "wins": 5,
-              "scenarios": 3145728,
+              "scenarios": 1572864,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
             },
             {
               "wins": 6,
-              "scenarios": 524288,
+              "scenarios": 262144,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
@@ -1299,30 +1281,30 @@
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
-              "matchNo": 16,
-              "label": "M16: HUR vs STA",
-              "teamA": "HUR",
-              "teamB": "STA",
-              "preferredWinner": "HUR",
-              "preferredLabel": "HUR beat STA",
-              "teamAWinProbability": 49.67,
-              "teamBWinProbability": 48.06,
-              "impact": 1.61
+              "fixtureId": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
+              "matchNo": 17,
+              "label": "M17: SCO vs THU",
+              "teamA": "SCO",
+              "teamB": "THU",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat SCO",
+              "teamAWinProbability": 32.48,
+              "teamBWinProbability": 63.63,
+              "impact": 31.15
             }
           ],
           "nextFixtureImpacts": [
             {
-              "fixtureId": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
-              "matchNo": 16,
-              "label": "M16: HUR vs STA",
-              "teamA": "HUR",
-              "teamB": "STA",
-              "preferredWinner": "HUR",
-              "preferredLabel": "HUR beat STA",
-              "teamAWinProbability": 49.67,
-              "teamBWinProbability": 48.06,
-              "impact": 1.61
+              "fixtureId": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
+              "matchNo": 17,
+              "label": "M17: SCO vs THU",
+              "teamA": "SCO",
+              "teamB": "THU",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat SCO",
+              "teamAWinProbability": 32.48,
+              "teamBWinProbability": 63.63,
+              "impact": 31.15
             }
           ],
           "impactFixtureWindow": 1
@@ -1330,8 +1312,8 @@
         "HUR": {
           "possible": 4,
           "likely": 5,
-          "guaranteed": 7,
-          "target_matches": 7,
+          "guaranteed": null,
+          "target_matches": 6,
           "method": "Exact all-combinations",
           "ownWinBuckets": [
             {
@@ -1343,80 +1325,73 @@
             },
             {
               "wins": 1,
-              "scenarios": 1835008,
+              "scenarios": 1572864,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 2,
-              "scenarios": 5505024,
+              "scenarios": 3932160,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 3,
-              "scenarios": 9175040,
+              "scenarios": 5242880,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 4,
-              "scenarios": 9175040,
-              "probability": 0.66,
-              "possibleRate": 2.86,
+              "scenarios": 3932160,
+              "probability": 0.79,
+              "possibleRate": 3.35,
               "guaranteedRate": 0.0
             },
             {
               "wins": 5,
-              "scenarios": 5505024,
-              "probability": 50.99,
-              "possibleRate": 94.37,
-              "guaranteedRate": 6.94
+              "scenarios": 1572864,
+              "probability": 51.45,
+              "possibleRate": 94.38,
+              "guaranteedRate": 7.64
             },
             {
               "wins": 6,
-              "scenarios": 1835008,
-              "probability": 99.56,
-              "possibleRate": 100.0,
-              "guaranteedRate": 98.04
-            },
-            {
-              "wins": 7,
               "scenarios": 262144,
-              "probability": 100.0,
+              "probability": 99.54,
               "possibleRate": 100.0,
-              "guaranteedRate": 100.0
+              "guaranteedRate": 97.95
             }
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
-              "matchNo": 16,
-              "label": "M16: HUR vs STA",
-              "teamA": "HUR",
-              "teamB": "STA",
-              "preferredWinner": "HUR",
-              "preferredLabel": "HUR beat STA",
-              "teamAWinProbability": 22.98,
-              "teamBWinProbability": 6.56,
-              "impact": 16.42
+              "fixtureId": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
+              "matchNo": 17,
+              "label": "M17: SCO vs THU",
+              "teamA": "SCO",
+              "teamB": "THU",
+              "preferredWinner": "SCO",
+              "preferredLabel": "SCO beat THU",
+              "teamAWinProbability": 6.69,
+              "teamBWinProbability": 6.44,
+              "impact": 0.25
             }
           ],
           "nextFixtureImpacts": [
             {
-              "fixtureId": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
-              "matchNo": 16,
-              "label": "M16: HUR vs STA",
-              "teamA": "HUR",
-              "teamB": "STA",
-              "preferredWinner": "HUR",
-              "preferredLabel": "HUR beat STA",
-              "teamAWinProbability": 22.98,
-              "teamBWinProbability": 6.56,
-              "impact": 16.42
+              "fixtureId": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
+              "matchNo": 17,
+              "label": "M17: SCO vs THU",
+              "teamA": "SCO",
+              "teamB": "THU",
+              "preferredWinner": "SCO",
+              "preferredLabel": "SCO beat THU",
+              "teamAWinProbability": 6.69,
+              "teamBWinProbability": 6.44,
+              "impact": 0.25
             }
           ],
           "impactFixtureWindow": 1
@@ -1432,73 +1407,160 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 1048576,
+              "scenarios": 524288,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 1,
-              "scenarios": 5242880,
+              "scenarios": 2621440,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 2,
-              "scenarios": 10485760,
-              "probability": 1.32,
-              "possibleRate": 6.76,
+              "scenarios": 5242880,
+              "probability": 1.0,
+              "possibleRate": 5.06,
               "guaranteedRate": 0.0
             },
             {
               "wins": 3,
-              "scenarios": 10485760,
-              "probability": 48.49,
-              "possibleRate": 85.32,
-              "guaranteedRate": 13.68
+              "scenarios": 5242880,
+              "probability": 43.29,
+              "possibleRate": 80.87,
+              "guaranteedRate": 10.41
             },
             {
               "wins": 4,
-              "scenarios": 5242880,
-              "probability": 96.3,
-              "possibleRate": 99.85,
-              "guaranteedRate": 90.5
+              "scenarios": 2621440,
+              "probability": 94.8,
+              "possibleRate": 99.74,
+              "guaranteedRate": 86.98
             },
             {
               "wins": 5,
-              "scenarios": 1048576,
-              "probability": 99.98,
+              "scenarios": 524288,
+              "probability": 99.97,
               "possibleRate": 100.0,
-              "guaranteedRate": 99.95
+              "guaranteedRate": 99.9
             }
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
-              "matchNo": 16,
-              "label": "M16: HUR vs STA",
-              "teamA": "HUR",
-              "teamB": "STA",
-              "preferredWinner": "HUR",
-              "preferredLabel": "HUR beat STA",
-              "teamAWinProbability": 35.69,
-              "teamBWinProbability": 31.78,
-              "impact": 3.92
+              "fixtureId": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
+              "matchNo": 17,
+              "label": "M17: SCO vs THU",
+              "teamA": "SCO",
+              "teamB": "THU",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat SCO",
+              "teamAWinProbability": 31.26,
+              "teamBWinProbability": 32.29,
+              "impact": 1.02
             }
           ],
           "nextFixtureImpacts": [
             {
-              "fixtureId": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
-              "matchNo": 16,
-              "label": "M16: HUR vs STA",
-              "teamA": "HUR",
-              "teamB": "STA",
-              "preferredWinner": "HUR",
-              "preferredLabel": "HUR beat STA",
-              "teamAWinProbability": 35.69,
-              "teamBWinProbability": 31.78,
-              "impact": 3.92
+              "fixtureId": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
+              "matchNo": 17,
+              "label": "M17: SCO vs THU",
+              "teamA": "SCO",
+              "teamB": "THU",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat SCO",
+              "teamAWinProbability": 31.26,
+              "teamBWinProbability": 32.29,
+              "impact": 1.02
+            }
+          ],
+          "impactFixtureWindow": 1
+        },
+        "STA": {
+          "possible": 2,
+          "likely": 4,
+          "guaranteed": 6,
+          "target_matches": 6,
+          "method": "Exact all-combinations",
+          "ownWinBuckets": [
+            {
+              "wins": 0,
+              "scenarios": 262144,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 1,
+              "scenarios": 1572864,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 2,
+              "scenarios": 3932160,
+              "probability": 1.13,
+              "possibleRate": 5.8,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 3,
+              "scenarios": 5242880,
+              "probability": 46.27,
+              "possibleRate": 84.65,
+              "guaranteedRate": 11.67
+            },
+            {
+              "wins": 4,
+              "scenarios": 3932160,
+              "probability": 96.02,
+              "possibleRate": 99.89,
+              "guaranteedRate": 89.57
+            },
+            {
+              "wins": 5,
+              "scenarios": 1572864,
+              "probability": 99.98,
+              "possibleRate": 100.0,
+              "guaranteedRate": 99.95
+            },
+            {
+              "wins": 6,
+              "scenarios": 262144,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            }
+          ],
+          "fixtureImpacts": [
+            {
+              "fixtureId": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
+              "matchNo": 17,
+              "label": "M17: SCO vs THU",
+              "teamA": "SCO",
+              "teamB": "THU",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat SCO",
+              "teamAWinProbability": 47.77,
+              "teamBWinProbability": 48.55,
+              "impact": 0.78
+            }
+          ],
+          "nextFixtureImpacts": [
+            {
+              "fixtureId": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
+              "matchNo": 17,
+              "label": "M17: SCO vs THU",
+              "teamA": "SCO",
+              "teamB": "THU",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat SCO",
+              "teamAWinProbability": 47.77,
+              "teamBWinProbability": 48.55,
+              "impact": 0.78
             }
           ],
           "impactFixtureWindow": 1
@@ -1512,136 +1574,136 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 524288,
+              "scenarios": 262144,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 1,
-              "scenarios": 3145728,
+              "scenarios": 1572864,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 2,
-              "scenarios": 7864320,
+              "scenarios": 3932160,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 3,
-              "scenarios": 10485760,
-              "probability": 1.28,
-              "possibleRate": 6.62,
+              "scenarios": 5242880,
+              "probability": 0.93,
+              "possibleRate": 4.79,
               "guaranteedRate": 0.0
             },
             {
               "wins": 4,
-              "scenarios": 7864320,
-              "probability": 46.77,
-              "possibleRate": 84.02,
-              "guaranteedRate": 12.45
+              "scenarios": 3932160,
+              "probability": 41.41,
+              "possibleRate": 79.46,
+              "guaranteedRate": 8.96
             },
             {
               "wins": 5,
-              "scenarios": 3145728,
-              "probability": 95.73,
-              "possibleRate": 99.8,
-              "guaranteedRate": 89.06
+              "scenarios": 1572864,
+              "probability": 94.18,
+              "possibleRate": 99.64,
+              "guaranteedRate": 85.47
             },
             {
               "wins": 6,
-              "scenarios": 524288,
-              "probability": 99.98,
+              "scenarios": 262144,
+              "probability": 99.95,
               "possibleRate": 100.0,
-              "guaranteedRate": 99.93
+              "guaranteedRate": 99.85
             }
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
-              "matchNo": 16,
-              "label": "M16: HUR vs STA",
-              "teamA": "HUR",
-              "teamB": "STA",
-              "preferredWinner": "HUR",
-              "preferredLabel": "HUR beat STA",
-              "teamAWinProbability": 23.41,
-              "teamBWinProbability": 20.39,
-              "impact": 3.02
+              "fixtureId": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
+              "matchNo": 17,
+              "label": "M17: SCO vs THU",
+              "teamA": "SCO",
+              "teamB": "THU",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat SCO",
+              "teamAWinProbability": 20.18,
+              "teamBWinProbability": 20.6,
+              "impact": 0.42
             }
           ],
           "nextFixtureImpacts": [
             {
-              "fixtureId": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
-              "matchNo": 16,
-              "label": "M16: HUR vs STA",
-              "teamA": "HUR",
-              "teamB": "STA",
-              "preferredWinner": "HUR",
-              "preferredLabel": "HUR beat STA",
-              "teamAWinProbability": 23.41,
-              "teamBWinProbability": 20.39,
-              "impact": 3.02
+              "fixtureId": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
+              "matchNo": 17,
+              "label": "M17: SCO vs THU",
+              "teamA": "SCO",
+              "teamB": "THU",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat SCO",
+              "teamAWinProbability": 20.18,
+              "teamBWinProbability": 20.6,
+              "impact": 0.42
             }
           ],
           "impactFixtureWindow": 1
         },
         "REN": {
           "possible": 3,
-          "likely": 4,
+          "likely": 5,
           "guaranteed": 6,
           "target_matches": 6,
           "method": "Exact all-combinations",
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 524288,
+              "scenarios": 262144,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 1,
-              "scenarios": 3145728,
+              "scenarios": 1572864,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 2,
-              "scenarios": 7864320,
+              "scenarios": 3932160,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 3,
-              "scenarios": 10485760,
-              "probability": 1.29,
-              "possibleRate": 6.62,
+              "scenarios": 5242880,
+              "probability": 0.94,
+              "possibleRate": 4.79,
               "guaranteedRate": 0.0
             },
             {
               "wins": 4,
-              "scenarios": 7864320,
-              "probability": 50.47,
-              "possibleRate": 87.51,
-              "guaranteedRate": 14.72
+              "scenarios": 3932160,
+              "probability": 45.96,
+              "possibleRate": 84.1,
+              "guaranteedRate": 11.54
             },
             {
               "wins": 5,
-              "scenarios": 3145728,
-              "probability": 97.81,
-              "possibleRate": 99.98,
-              "guaranteedRate": 93.98
+              "scenarios": 1572864,
+              "probability": 97.18,
+              "possibleRate": 99.96,
+              "guaranteedRate": 92.34
             },
             {
               "wins": 6,
-              "scenarios": 524288,
+              "scenarios": 262144,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
@@ -1649,35 +1711,35 @@
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
-              "matchNo": 16,
-              "label": "M16: HUR vs STA",
-              "teamA": "HUR",
-              "teamB": "STA",
-              "preferredWinner": "HUR",
-              "preferredLabel": "HUR beat STA",
-              "teamAWinProbability": 24.19,
-              "teamBWinProbability": 21.74,
-              "impact": 2.45
+              "fixtureId": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
+              "matchNo": 17,
+              "label": "M17: SCO vs THU",
+              "teamA": "SCO",
+              "teamB": "THU",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat SCO",
+              "teamAWinProbability": 21.55,
+              "teamBWinProbability": 21.92,
+              "impact": 0.37
             }
           ],
           "nextFixtureImpacts": [
             {
-              "fixtureId": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
-              "matchNo": 16,
-              "label": "M16: HUR vs STA",
-              "teamA": "HUR",
-              "teamB": "STA",
-              "preferredWinner": "HUR",
-              "preferredLabel": "HUR beat STA",
-              "teamAWinProbability": 24.19,
-              "teamBWinProbability": 21.74,
-              "impact": 2.45
+              "fixtureId": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
+              "matchNo": 17,
+              "label": "M17: SCO vs THU",
+              "teamA": "SCO",
+              "teamB": "THU",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat SCO",
+              "teamAWinProbability": 21.55,
+              "teamBWinProbability": 21.92,
+              "impact": 0.37
             }
           ],
           "impactFixtureWindow": 1
         },
-        "STA": {
+        "SCO": {
           "possible": 3,
           "likely": 5,
           "guaranteed": 7,
@@ -1686,56 +1748,56 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 262144,
+              "scenarios": 131072,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 1,
-              "scenarios": 1835008,
+              "scenarios": 917504,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 2,
-              "scenarios": 5505024,
+              "scenarios": 2752512,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 3,
-              "scenarios": 9175040,
-              "probability": 1.42,
-              "possibleRate": 7.34,
+              "scenarios": 4587520,
+              "probability": 0.98,
+              "possibleRate": 5.03,
               "guaranteedRate": 0.0
             },
             {
               "wins": 4,
-              "scenarios": 9175040,
-              "probability": 49.17,
-              "possibleRate": 86.62,
-              "guaranteedRate": 13.84
+              "scenarios": 4587520,
+              "probability": 45.86,
+              "possibleRate": 83.64,
+              "guaranteedRate": 11.8
             },
             {
               "wins": 5,
-              "scenarios": 5505024,
-              "probability": 96.43,
-              "possibleRate": 99.91,
-              "guaranteedRate": 90.61
+              "scenarios": 2752512,
+              "probability": 96.22,
+              "possibleRate": 99.87,
+              "guaranteedRate": 90.31
             },
             {
               "wins": 6,
-              "scenarios": 1835008,
+              "scenarios": 917504,
               "probability": 99.99,
               "possibleRate": 100.0,
-              "guaranteedRate": 99.96
+              "guaranteedRate": 99.97
             },
             {
               "wins": 7,
-              "scenarios": 262144,
+              "scenarios": 131072,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
@@ -1743,124 +1805,30 @@
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
-              "matchNo": 16,
-              "label": "M16: HUR vs STA",
-              "teamA": "HUR",
-              "teamB": "STA",
-              "preferredWinner": "STA",
-              "preferredLabel": "STA beat HUR",
-              "teamAWinProbability": 23.64,
-              "teamBWinProbability": 48.16,
-              "impact": 24.52
+              "fixtureId": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
+              "matchNo": 17,
+              "label": "M17: SCO vs THU",
+              "teamA": "SCO",
+              "teamB": "THU",
+              "preferredWinner": "SCO",
+              "preferredLabel": "SCO beat THU",
+              "teamAWinProbability": 47.77,
+              "teamBWinProbability": 21.92,
+              "impact": 25.85
             }
           ],
           "nextFixtureImpacts": [
             {
-              "fixtureId": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
-              "matchNo": 16,
-              "label": "M16: HUR vs STA",
-              "teamA": "HUR",
-              "teamB": "STA",
-              "preferredWinner": "STA",
-              "preferredLabel": "STA beat HUR",
-              "teamAWinProbability": 23.64,
-              "teamBWinProbability": 48.16,
-              "impact": 24.52
-            }
-          ],
-          "impactFixtureWindow": 1
-        },
-        "SCO": {
-          "possible": 3,
-          "likely": 4,
-          "guaranteed": 7,
-          "target_matches": 7,
-          "method": "Exact all-combinations",
-          "ownWinBuckets": [
-            {
-              "wins": 0,
-              "scenarios": 262144,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 1,
-              "scenarios": 1835008,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 2,
-              "scenarios": 5505024,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 3,
-              "scenarios": 9175040,
-              "probability": 1.28,
-              "possibleRate": 6.67,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 4,
-              "scenarios": 9175040,
-              "probability": 50.77,
-              "possibleRate": 87.54,
-              "guaranteedRate": 14.97
-            },
-            {
-              "wins": 5,
-              "scenarios": 5505024,
-              "probability": 97.37,
-              "possibleRate": 99.93,
-              "guaranteedRate": 93.07
-            },
-            {
-              "wins": 6,
-              "scenarios": 1835008,
-              "probability": 100.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 99.99
-            },
-            {
-              "wins": 7,
-              "scenarios": 262144,
-              "probability": 100.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 100.0
-            }
-          ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
-              "matchNo": 16,
-              "label": "M16: HUR vs STA",
-              "teamA": "HUR",
-              "teamB": "STA",
-              "preferredWinner": "HUR",
-              "preferredLabel": "HUR beat STA",
-              "teamAWinProbability": 38.07,
-              "teamBWinProbability": 34.84,
-              "impact": 3.22
-            }
-          ],
-          "nextFixtureImpacts": [
-            {
-              "fixtureId": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
-              "matchNo": 16,
-              "label": "M16: HUR vs STA",
-              "teamA": "HUR",
-              "teamB": "STA",
-              "preferredWinner": "HUR",
-              "preferredLabel": "HUR beat STA",
-              "teamAWinProbability": 38.07,
-              "teamBWinProbability": 34.84,
-              "impact": 3.22
+              "fixtureId": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
+              "matchNo": 17,
+              "label": "M17: SCO vs THU",
+              "teamA": "SCO",
+              "teamB": "THU",
+              "preferredWinner": "SCO",
+              "preferredLabel": "SCO beat THU",
+              "teamAWinProbability": 47.77,
+              "teamBWinProbability": 21.92,
+              "impact": 25.85
             }
           ],
           "impactFixtureWindow": 1
@@ -1874,80 +1842,80 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 524288,
+              "scenarios": 262144,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 1,
-              "scenarios": 3145728,
+              "scenarios": 1572864,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 2,
-              "scenarios": 7864320,
+              "scenarios": 3932160,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 3,
-              "scenarios": 10485760,
-              "probability": 1.28,
-              "possibleRate": 6.59,
+              "scenarios": 5242880,
+              "probability": 0.94,
+              "possibleRate": 4.81,
               "guaranteedRate": 0.0
             },
             {
               "wins": 4,
-              "scenarios": 7864320,
-              "probability": 48.04,
-              "possibleRate": 84.93,
-              "guaranteedRate": 13.36
+              "scenarios": 3932160,
+              "probability": 42.96,
+              "possibleRate": 80.63,
+              "guaranteedRate": 10.01
             },
             {
               "wins": 5,
-              "scenarios": 3145728,
-              "probability": 96.35,
-              "possibleRate": 99.81,
-              "guaranteedRate": 90.65
+              "scenarios": 1572864,
+              "probability": 94.95,
+              "possibleRate": 99.67,
+              "guaranteedRate": 87.38
             },
             {
               "wins": 6,
-              "scenarios": 524288,
-              "probability": 99.98,
+              "scenarios": 262144,
+              "probability": 99.95,
               "possibleRate": 100.0,
-              "guaranteedRate": 99.93
+              "guaranteedRate": 99.85
             }
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
-              "matchNo": 16,
-              "label": "M16: HUR vs STA",
-              "teamA": "HUR",
-              "teamB": "STA",
-              "preferredWinner": "HUR",
-              "preferredLabel": "HUR beat STA",
-              "teamAWinProbability": 23.68,
-              "teamBWinProbability": 20.82,
-              "impact": 2.86
+              "fixtureId": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
+              "matchNo": 17,
+              "label": "M17: SCO vs THU",
+              "teamA": "SCO",
+              "teamB": "THU",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat SCO",
+              "teamAWinProbability": 20.42,
+              "teamBWinProbability": 21.23,
+              "impact": 0.81
             }
           ],
           "nextFixtureImpacts": [
             {
-              "fixtureId": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
-              "matchNo": 16,
-              "label": "M16: HUR vs STA",
-              "teamA": "HUR",
-              "teamB": "STA",
-              "preferredWinner": "HUR",
-              "preferredLabel": "HUR beat STA",
-              "teamAWinProbability": 23.68,
-              "teamBWinProbability": 20.82,
-              "impact": 2.86
+              "fixtureId": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
+              "matchNo": 17,
+              "label": "M17: SCO vs THU",
+              "teamA": "SCO",
+              "teamB": "THU",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat SCO",
+              "teamAWinProbability": 20.42,
+              "teamBWinProbability": 21.23,
+              "impact": 0.81
             }
           ],
           "impactFixtureWindow": 1
@@ -1961,49 +1929,49 @@
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 524288,
+              "scenarios": 262144,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 1,
-              "scenarios": 3145728,
+              "scenarios": 1572864,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 2,
-              "scenarios": 7864320,
+              "scenarios": 3932160,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 3,
-              "scenarios": 10485760,
-              "probability": 1.27,
-              "possibleRate": 6.57,
+              "scenarios": 5242880,
+              "probability": 0.95,
+              "possibleRate": 4.84,
               "guaranteedRate": 0.0
             },
             {
               "wins": 4,
-              "scenarios": 7864320,
-              "probability": 49.06,
-              "possibleRate": 86.26,
-              "guaranteedRate": 13.74
+              "scenarios": 3932160,
+              "probability": 44.12,
+              "possibleRate": 82.36,
+              "guaranteedRate": 10.45
             },
             {
               "wins": 5,
-              "scenarios": 3145728,
-              "probability": 97.04,
-              "possibleRate": 99.94,
-              "guaranteedRate": 92.12
+              "scenarios": 1572864,
+              "probability": 96.02,
+              "possibleRate": 99.9,
+              "guaranteedRate": 89.54
             },
             {
               "wins": 6,
-              "scenarios": 524288,
+              "scenarios": 262144,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
@@ -2011,30 +1979,30 @@
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
-              "matchNo": 16,
-              "label": "M16: HUR vs STA",
-              "teamA": "HUR",
-              "teamB": "STA",
-              "preferredWinner": "HUR",
-              "preferredLabel": "HUR beat STA",
-              "teamAWinProbability": 23.91,
-              "teamBWinProbability": 21.2,
-              "impact": 2.71
+              "fixtureId": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
+              "matchNo": 17,
+              "label": "M17: SCO vs THU",
+              "teamA": "SCO",
+              "teamB": "THU",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat SCO",
+              "teamAWinProbability": 10.03,
+              "teamBWinProbability": 32.37,
+              "impact": 22.33
             }
           ],
           "nextFixtureImpacts": [
             {
-              "fixtureId": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
-              "matchNo": 16,
-              "label": "M16: HUR vs STA",
-              "teamA": "HUR",
-              "teamB": "STA",
-              "preferredWinner": "HUR",
-              "preferredLabel": "HUR beat STA",
-              "teamAWinProbability": 23.91,
-              "teamBWinProbability": 21.2,
-              "impact": 2.71
+              "fixtureId": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
+              "matchNo": 17,
+              "label": "M17: SCO vs THU",
+              "teamA": "SCO",
+              "teamB": "THU",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat SCO",
+              "teamAWinProbability": 10.03,
+              "teamBWinProbability": 32.37,
+              "impact": 22.33
             }
           ],
           "impactFixtureWindow": 1
@@ -2043,7 +2011,7 @@
           "possible": 5,
           "likely": 6,
           "guaranteed": null,
-          "target_matches": 7,
+          "target_matches": 6,
           "method": "Exact all-combinations",
           "ownWinBuckets": [
             {
@@ -2055,80 +2023,73 @@
             },
             {
               "wins": 1,
-              "scenarios": 1835008,
+              "scenarios": 1572864,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 2,
-              "scenarios": 5505024,
+              "scenarios": 3932160,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 3,
-              "scenarios": 9175040,
+              "scenarios": 5242880,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 4,
-              "scenarios": 9175040,
+              "scenarios": 3932160,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 5,
-              "scenarios": 5505024,
-              "probability": 1.91,
-              "possibleRate": 9.94,
+              "scenarios": 1572864,
+              "probability": 1.89,
+              "possibleRate": 9.79,
               "guaranteedRate": 0.0
             },
             {
               "wins": 6,
-              "scenarios": 1835008,
-              "probability": 57.61,
-              "possibleRate": 92.18,
-              "guaranteedRate": 20.28
-            },
-            {
-              "wins": 7,
               "scenarios": 262144,
-              "probability": 98.56,
-              "possibleRate": 99.98,
-              "guaranteedRate": 96.09
+              "probability": 56.77,
+              "possibleRate": 91.02,
+              "guaranteedRate": 19.85
             }
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
-              "matchNo": 16,
-              "label": "M16: HUR vs STA",
-              "teamA": "HUR",
-              "teamB": "STA",
-              "preferredWinner": "HUR",
-              "preferredLabel": "HUR beat STA",
-              "teamAWinProbability": 7.41,
-              "teamBWinProbability": 1.06,
-              "impact": 6.34
+              "fixtureId": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
+              "matchNo": 17,
+              "label": "M17: SCO vs THU",
+              "teamA": "SCO",
+              "teamB": "THU",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat SCO",
+              "teamAWinProbability": 1.01,
+              "teamBWinProbability": 1.12,
+              "impact": 0.1
             }
           ],
           "nextFixtureImpacts": [
             {
-              "fixtureId": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
-              "matchNo": 16,
-              "label": "M16: HUR vs STA",
-              "teamA": "HUR",
-              "teamB": "STA",
-              "preferredWinner": "HUR",
-              "preferredLabel": "HUR beat STA",
-              "teamAWinProbability": 7.41,
-              "teamBWinProbability": 1.06,
-              "impact": 6.34
+              "fixtureId": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
+              "matchNo": 17,
+              "label": "M17: SCO vs THU",
+              "teamA": "SCO",
+              "teamB": "THU",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat SCO",
+              "teamAWinProbability": 1.01,
+              "teamBWinProbability": 1.12,
+              "impact": 0.1
             }
           ],
           "impactFixtureWindow": 1
@@ -2138,117 +2099,47 @@
     "scenarioBreakdown": {
       "4": {
         "HEA": {
-          "clearRate": 50.71,
-          "possibleRate": 78.63,
-          "sharedTieAdjustedRate": 64.67,
+          "clearRate": 50.23,
+          "possibleRate": 77.79,
+          "sharedTieAdjustedRate": 63.92,
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 1048576,
+              "scenarios": 524288,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 1,
+              "scenarios": 2621440,
+              "probability": 0.99,
+              "possibleRate": 3.95,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 2,
               "scenarios": 5242880,
-              "probability": 0.86,
-              "possibleRate": 3.55,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 2,
-              "scenarios": 10485760,
-              "probability": 47.76,
-              "possibleRate": 89.83,
-              "guaranteedRate": 7.34
+              "probability": 45.82,
+              "possibleRate": 86.96,
+              "guaranteedRate": 7.71
             },
             {
               "wins": 3,
-              "scenarios": 10485760,
-              "probability": 98.75,
-              "possibleRate": 100.0,
-              "guaranteedRate": 94.92
-            },
-            {
-              "wins": 4,
               "scenarios": 5242880,
-              "probability": 100.0,
+              "probability": 98.24,
               "possibleRate": 100.0,
-              "guaranteedRate": 100.0
-            },
-            {
-              "wins": 5,
-              "scenarios": 1048576,
-              "probability": 100.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 100.0
-            }
-          ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
-              "matchNo": 16,
-              "label": "M16: HUR vs STA",
-              "teamA": "HUR",
-              "teamB": "STA",
-              "preferredWinner": "HUR",
-              "preferredLabel": "HUR beat STA",
-              "teamAWinProbability": 65.41,
-              "teamBWinProbability": 63.92,
-              "impact": 1.49
-            }
-          ]
-        },
-        "STR": {
-          "clearRate": 35.17,
-          "possibleRate": 63.02,
-          "sharedTieAdjustedRate": 48.95,
-          "ownWinBuckets": [
-            {
-              "wins": 0,
-              "scenarios": 524288,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 1,
-              "scenarios": 3145728,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 2,
-              "scenarios": 7864320,
-              "probability": 0.77,
-              "possibleRate": 3.19,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 3,
-              "scenarios": 10485760,
-              "probability": 47.18,
-              "possibleRate": 89.29,
-              "guaranteedRate": 7.04
+              "guaranteedRate": 93.02
             },
             {
               "wins": 4,
-              "scenarios": 7864320,
-              "probability": 98.5,
-              "possibleRate": 100.0,
-              "guaranteedRate": 94.01
-            },
-            {
-              "wins": 5,
-              "scenarios": 3145728,
+              "scenarios": 2621440,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
             },
             {
-              "wins": 6,
+              "wins": 5,
               "scenarios": 524288,
               "probability": 100.0,
               "possibleRate": 100.0,
@@ -2257,93 +2148,23 @@
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
-              "matchNo": 16,
-              "label": "M16: HUR vs STA",
-              "teamA": "HUR",
-              "teamB": "STA",
-              "preferredWinner": "HUR",
-              "preferredLabel": "HUR beat STA",
-              "teamAWinProbability": 49.78,
-              "teamBWinProbability": 48.12,
-              "impact": 1.66
-            }
-          ]
-        },
-        "REN": {
-          "clearRate": 35.4,
-          "possibleRate": 62.88,
-          "sharedTieAdjustedRate": 48.89,
-          "ownWinBuckets": [
-            {
-              "wins": 0,
-              "scenarios": 524288,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 1,
-              "scenarios": 3145728,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 2,
-              "scenarios": 7864320,
-              "probability": 0.74,
-              "possibleRate": 3.04,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 3,
-              "scenarios": 10485760,
-              "probability": 46.76,
-              "possibleRate": 88.95,
-              "guaranteedRate": 6.8
-            },
-            {
-              "wins": 4,
-              "scenarios": 7864320,
-              "probability": 98.87,
-              "possibleRate": 100.0,
-              "guaranteedRate": 95.3
-            },
-            {
-              "wins": 5,
-              "scenarios": 3145728,
-              "probability": 100.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 100.0
-            },
-            {
-              "wins": 6,
-              "scenarios": 524288,
-              "probability": 100.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 100.0
-            }
-          ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
-              "matchNo": 16,
-              "label": "M16: HUR vs STA",
-              "teamA": "HUR",
-              "teamB": "STA",
-              "preferredWinner": "HUR",
-              "preferredLabel": "HUR beat STA",
-              "teamAWinProbability": 49.73,
-              "teamBWinProbability": 48.06,
-              "impact": 1.67
+              "fixtureId": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
+              "matchNo": 17,
+              "label": "M17: SCO vs THU",
+              "teamA": "SCO",
+              "teamB": "THU",
+              "preferredWinner": "SCO",
+              "preferredLabel": "SCO beat THU",
+              "teamAWinProbability": 64.33,
+              "teamBWinProbability": 63.52,
+              "impact": 0.81
             }
           ]
         },
         "STA": {
-          "clearRate": 50.27,
-          "possibleRate": 75.01,
-          "sharedTieAdjustedRate": 62.63,
+          "clearRate": 64.89,
+          "possibleRate": 86.24,
+          "sharedTieAdjustedRate": 75.6,
           "ownWinBuckets": [
             {
               "wins": 0,
@@ -2354,48 +2175,41 @@
             },
             {
               "wins": 1,
-              "scenarios": 1835008,
-              "probability": 0.0,
-              "possibleRate": 0.0,
+              "scenarios": 1572864,
+              "probability": 0.49,
+              "possibleRate": 2.16,
               "guaranteedRate": 0.0
             },
             {
               "wins": 2,
-              "scenarios": 5505024,
-              "probability": 0.53,
-              "possibleRate": 2.34,
-              "guaranteedRate": 0.0
+              "scenarios": 3932160,
+              "probability": 44.53,
+              "possibleRate": 87.11,
+              "guaranteedRate": 5.72
             },
             {
               "wins": 3,
-              "scenarios": 9175040,
-              "probability": 47.16,
-              "possibleRate": 90.05,
-              "guaranteedRate": 6.21
+              "scenarios": 5242880,
+              "probability": 98.36,
+              "possibleRate": 100.0,
+              "guaranteedRate": 93.36
             },
             {
               "wins": 4,
-              "scenarios": 9175040,
-              "probability": 98.73,
+              "scenarios": 3932160,
+              "probability": 100.0,
               "possibleRate": 100.0,
-              "guaranteedRate": 94.77
+              "guaranteedRate": 100.0
             },
             {
               "wins": 5,
-              "scenarios": 5505024,
+              "scenarios": 1572864,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
             },
             {
               "wins": 6,
-              "scenarios": 1835008,
-              "probability": 100.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 100.0
-            },
-            {
-              "wins": 7,
               "scenarios": 262144,
               "probability": 100.0,
               "possibleRate": 100.0,
@@ -2404,76 +2218,216 @@
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
-              "matchNo": 16,
-              "label": "M16: HUR vs STA",
-              "teamA": "HUR",
-              "teamB": "STA",
-              "preferredWinner": "STA",
-              "preferredLabel": "STA beat HUR",
-              "teamAWinProbability": 49.67,
-              "teamBWinProbability": 75.6,
-              "impact": 25.92
+              "fixtureId": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
+              "matchNo": 17,
+              "label": "M17: SCO vs THU",
+              "teamA": "SCO",
+              "teamB": "THU",
+              "preferredWinner": "SCO",
+              "preferredLabel": "SCO beat THU",
+              "teamAWinProbability": 75.81,
+              "teamBWinProbability": 75.38,
+              "impact": 0.44
+            }
+          ]
+        },
+        "STR": {
+          "clearRate": 34.67,
+          "possibleRate": 62.15,
+          "sharedTieAdjustedRate": 48.12,
+          "ownWinBuckets": [
+            {
+              "wins": 0,
+              "scenarios": 262144,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 1,
+              "scenarios": 1572864,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 2,
+              "scenarios": 3932160,
+              "probability": 0.92,
+              "possibleRate": 3.68,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 3,
+              "scenarios": 5242880,
+              "probability": 44.89,
+              "possibleRate": 86.14,
+              "guaranteedRate": 7.19
+            },
+            {
+              "wins": 4,
+              "scenarios": 3932160,
+              "probability": 97.87,
+              "possibleRate": 99.99,
+              "guaranteedRate": 91.68
+            },
+            {
+              "wins": 5,
+              "scenarios": 1572864,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            },
+            {
+              "wins": 6,
+              "scenarios": 262144,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            }
+          ],
+          "fixtureImpacts": [
+            {
+              "fixtureId": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
+              "matchNo": 17,
+              "label": "M17: SCO vs THU",
+              "teamA": "SCO",
+              "teamB": "THU",
+              "preferredWinner": "SCO",
+              "preferredLabel": "SCO beat THU",
+              "teamAWinProbability": 48.45,
+              "teamBWinProbability": 47.79,
+              "impact": 0.67
+            }
+          ]
+        },
+        "REN": {
+          "clearRate": 35.01,
+          "possibleRate": 61.93,
+          "sharedTieAdjustedRate": 48.06,
+          "ownWinBuckets": [
+            {
+              "wins": 0,
+              "scenarios": 262144,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 1,
+              "scenarios": 1572864,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 2,
+              "scenarios": 3932160,
+              "probability": 0.86,
+              "possibleRate": 3.42,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 3,
+              "scenarios": 5242880,
+              "probability": 44.34,
+              "possibleRate": 85.6,
+              "guaranteedRate": 6.94
+            },
+            {
+              "wins": 4,
+              "scenarios": 3932160,
+              "probability": 98.4,
+              "possibleRate": 100.0,
+              "guaranteedRate": 93.47
+            },
+            {
+              "wins": 5,
+              "scenarios": 1572864,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            },
+            {
+              "wins": 6,
+              "scenarios": 262144,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            }
+          ],
+          "fixtureImpacts": [
+            {
+              "fixtureId": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
+              "matchNo": 17,
+              "label": "M17: SCO vs THU",
+              "teamA": "SCO",
+              "teamB": "THU",
+              "preferredWinner": "SCO",
+              "preferredLabel": "SCO beat THU",
+              "teamAWinProbability": 48.39,
+              "teamBWinProbability": 47.72,
+              "impact": 0.67
             }
           ]
         },
         "SCO": {
-          "clearRate": 50.34,
-          "possibleRate": 74.65,
-          "sharedTieAdjustedRate": 62.33,
+          "clearRate": 49.91,
+          "possibleRate": 73.76,
+          "sharedTieAdjustedRate": 61.59,
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 262144,
+              "scenarios": 131072,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 1,
-              "scenarios": 1835008,
+              "scenarios": 917504,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 2,
-              "scenarios": 5505024,
-              "probability": 0.54,
-              "possibleRate": 2.27,
+              "scenarios": 2752512,
+              "probability": 0.56,
+              "possibleRate": 2.32,
               "guaranteedRate": 0.0
             },
             {
               "wins": 3,
-              "scenarios": 9175040,
-              "probability": 45.92,
-              "possibleRate": 88.77,
-              "guaranteedRate": 5.92
+              "scenarios": 4587520,
+              "probability": 43.65,
+              "possibleRate": 85.52,
+              "guaranteedRate": 6.09
             },
             {
               "wins": 4,
-              "scenarios": 9175040,
-              "probability": 98.86,
+              "scenarios": 4587520,
+              "probability": 98.4,
               "possibleRate": 100.0,
-              "guaranteedRate": 95.31
+              "guaranteedRate": 93.58
             },
             {
               "wins": 5,
-              "scenarios": 5505024,
+              "scenarios": 2752512,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
             },
             {
               "wins": 6,
-              "scenarios": 1835008,
+              "scenarios": 917504,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
             },
             {
               "wins": 7,
-              "scenarios": 262144,
+              "scenarios": 131072,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
@@ -2481,69 +2435,69 @@
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
-              "matchNo": 16,
-              "label": "M16: HUR vs STA",
-              "teamA": "HUR",
-              "teamB": "STA",
-              "preferredWinner": "HUR",
-              "preferredLabel": "HUR beat STA",
-              "teamAWinProbability": 63.08,
-              "teamBWinProbability": 61.59,
-              "impact": 1.48
+              "fixtureId": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
+              "matchNo": 17,
+              "label": "M17: SCO vs THU",
+              "teamA": "SCO",
+              "teamB": "THU",
+              "preferredWinner": "SCO",
+              "preferredLabel": "SCO beat THU",
+              "teamAWinProbability": 75.41,
+              "teamBWinProbability": 47.77,
+              "impact": 27.64
             }
           ]
         },
         "SIX": {
-          "clearRate": 35.27,
-          "possibleRate": 62.88,
-          "sharedTieAdjustedRate": 48.88,
+          "clearRate": 34.87,
+          "possibleRate": 62.0,
+          "sharedTieAdjustedRate": 48.09,
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 524288,
+              "scenarios": 262144,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 1,
-              "scenarios": 3145728,
+              "scenarios": 1572864,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 2,
-              "scenarios": 7864320,
-              "probability": 0.72,
-              "possibleRate": 3.01,
+              "scenarios": 3932160,
+              "probability": 0.85,
+              "possibleRate": 3.39,
               "guaranteedRate": 0.0
             },
             {
               "wins": 3,
-              "scenarios": 10485760,
-              "probability": 46.9,
-              "possibleRate": 88.97,
-              "guaranteedRate": 6.96
+              "scenarios": 5242880,
+              "probability": 44.68,
+              "possibleRate": 85.85,
+              "guaranteedRate": 7.18
             },
             {
               "wins": 4,
-              "scenarios": 7864320,
-              "probability": 98.65,
-              "possibleRate": 100.0,
-              "guaranteedRate": 94.56
+              "scenarios": 3932160,
+              "probability": 98.1,
+              "possibleRate": 99.99,
+              "guaranteedRate": 92.53
             },
             {
               "wins": 5,
-              "scenarios": 3145728,
+              "scenarios": 1572864,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
             },
             {
               "wins": 6,
-              "scenarios": 524288,
+              "scenarios": 262144,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
@@ -2551,69 +2505,69 @@
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
-              "matchNo": 16,
-              "label": "M16: HUR vs STA",
-              "teamA": "HUR",
-              "teamB": "STA",
-              "preferredWinner": "HUR",
-              "preferredLabel": "HUR beat STA",
-              "teamAWinProbability": 49.68,
-              "teamBWinProbability": 48.09,
-              "impact": 1.59
+              "fixtureId": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
+              "matchNo": 17,
+              "label": "M17: SCO vs THU",
+              "teamA": "SCO",
+              "teamB": "THU",
+              "preferredWinner": "SCO",
+              "preferredLabel": "SCO beat THU",
+              "teamAWinProbability": 48.42,
+              "teamBWinProbability": 47.75,
+              "impact": 0.67
             }
           ]
         },
         "THU": {
-          "clearRate": 35.24,
-          "possibleRate": 62.94,
-          "sharedTieAdjustedRate": 48.86,
+          "clearRate": 34.81,
+          "possibleRate": 62.05,
+          "sharedTieAdjustedRate": 48.06,
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 524288,
+              "scenarios": 262144,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 1,
-              "scenarios": 3145728,
+              "scenarios": 1572864,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 2,
-              "scenarios": 7864320,
-              "probability": 0.77,
-              "possibleRate": 3.19,
+              "scenarios": 3932160,
+              "probability": 0.89,
+              "possibleRate": 3.55,
               "guaranteedRate": 0.0
             },
             {
               "wins": 3,
-              "scenarios": 10485760,
-              "probability": 46.76,
-              "possibleRate": 89.03,
-              "guaranteedRate": 6.73
+              "scenarios": 5242880,
+              "probability": 44.5,
+              "possibleRate": 85.88,
+              "guaranteedRate": 6.88
             },
             {
               "wins": 4,
-              "scenarios": 7864320,
-              "probability": 98.7,
+              "scenarios": 3932160,
+              "probability": 98.16,
               "possibleRate": 100.0,
-              "guaranteedRate": 94.7
+              "guaranteedRate": 92.66
             },
             {
               "wins": 5,
-              "scenarios": 3145728,
+              "scenarios": 1572864,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
             },
             {
               "wins": 6,
-              "scenarios": 524288,
+              "scenarios": 262144,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
@@ -2621,23 +2575,23 @@
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
-              "matchNo": 16,
-              "label": "M16: HUR vs STA",
-              "teamA": "HUR",
-              "teamB": "STA",
-              "preferredWinner": "HUR",
-              "preferredLabel": "HUR beat STA",
-              "teamAWinProbability": 49.67,
-              "teamBWinProbability": 48.06,
-              "impact": 1.61
+              "fixtureId": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
+              "matchNo": 17,
+              "label": "M17: SCO vs THU",
+              "teamA": "SCO",
+              "teamB": "THU",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat SCO",
+              "teamAWinProbability": 32.48,
+              "teamBWinProbability": 63.63,
+              "impact": 31.15
             }
           ]
         },
         "HUR": {
-          "clearRate": 7.28,
-          "possibleRate": 22.52,
-          "sharedTieAdjustedRate": 14.77,
+          "clearRate": 2.25,
+          "possibleRate": 11.2,
+          "sharedTieAdjustedRate": 6.56,
           "ownWinBuckets": [
             {
               "wins": 0,
@@ -2648,278 +2602,131 @@
             },
             {
               "wins": 1,
-              "scenarios": 1835008,
+              "scenarios": 1572864,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 2,
-              "scenarios": 5505024,
+              "scenarios": 3932160,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 3,
-              "scenarios": 9175040,
+              "scenarios": 5242880,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 4,
-              "scenarios": 9175040,
-              "probability": 0.66,
-              "possibleRate": 2.86,
+              "scenarios": 3932160,
+              "probability": 0.79,
+              "possibleRate": 3.35,
               "guaranteedRate": 0.0
             },
             {
               "wins": 5,
-              "scenarios": 5505024,
-              "probability": 50.99,
-              "possibleRate": 94.37,
-              "guaranteedRate": 6.94
+              "scenarios": 1572864,
+              "probability": 51.45,
+              "possibleRate": 94.38,
+              "guaranteedRate": 7.64
             },
             {
               "wins": 6,
-              "scenarios": 1835008,
-              "probability": 99.56,
-              "possibleRate": 100.0,
-              "guaranteedRate": 98.04
-            },
-            {
-              "wins": 7,
               "scenarios": 262144,
-              "probability": 100.0,
+              "probability": 99.54,
               "possibleRate": 100.0,
-              "guaranteedRate": 100.0
+              "guaranteedRate": 97.95
             }
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
-              "matchNo": 16,
-              "label": "M16: HUR vs STA",
-              "teamA": "HUR",
-              "teamB": "STA",
-              "preferredWinner": "HUR",
-              "preferredLabel": "HUR beat STA",
-              "teamAWinProbability": 22.98,
-              "teamBWinProbability": 6.56,
-              "impact": 16.42
+              "fixtureId": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
+              "matchNo": 17,
+              "label": "M17: SCO vs THU",
+              "teamA": "SCO",
+              "teamB": "THU",
+              "preferredWinner": "SCO",
+              "preferredLabel": "SCO beat THU",
+              "teamAWinProbability": 6.69,
+              "teamBWinProbability": 6.44,
+              "impact": 0.25
             }
           ]
         }
       },
       "2": {
         "HEA": {
-          "clearRate": 21.54,
-          "possibleRate": 47.5,
-          "sharedTieAdjustedRate": 33.74,
+          "clearRate": 19.97,
+          "possibleRate": 45.56,
+          "sharedTieAdjustedRate": 31.78,
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 1048576,
+              "scenarios": 524288,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 1,
+              "scenarios": 2621440,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 2,
               "scenarios": 5242880,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 2,
-              "scenarios": 10485760,
-              "probability": 1.32,
-              "possibleRate": 6.76,
+              "probability": 1.0,
+              "possibleRate": 5.06,
               "guaranteedRate": 0.0
             },
             {
               "wins": 3,
-              "scenarios": 10485760,
-              "probability": 48.49,
-              "possibleRate": 85.32,
-              "guaranteedRate": 13.68
-            },
-            {
-              "wins": 4,
               "scenarios": 5242880,
-              "probability": 96.3,
-              "possibleRate": 99.85,
-              "guaranteedRate": 90.5
-            },
-            {
-              "wins": 5,
-              "scenarios": 1048576,
-              "probability": 99.98,
-              "possibleRate": 100.0,
-              "guaranteedRate": 99.95
-            }
-          ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
-              "matchNo": 16,
-              "label": "M16: HUR vs STA",
-              "teamA": "HUR",
-              "teamB": "STA",
-              "preferredWinner": "HUR",
-              "preferredLabel": "HUR beat STA",
-              "teamAWinProbability": 35.69,
-              "teamBWinProbability": 31.78,
-              "impact": 3.92
-            }
-          ]
-        },
-        "STR": {
-          "clearRate": 12.83,
-          "possibleRate": 32.68,
-          "sharedTieAdjustedRate": 21.9,
-          "ownWinBuckets": [
-            {
-              "wins": 0,
-              "scenarios": 524288,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 1,
-              "scenarios": 3145728,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 2,
-              "scenarios": 7864320,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 3,
-              "scenarios": 10485760,
-              "probability": 1.28,
-              "possibleRate": 6.62,
-              "guaranteedRate": 0.0
+              "probability": 43.29,
+              "possibleRate": 80.87,
+              "guaranteedRate": 10.41
             },
             {
               "wins": 4,
-              "scenarios": 7864320,
-              "probability": 46.77,
-              "possibleRate": 84.02,
-              "guaranteedRate": 12.45
+              "scenarios": 2621440,
+              "probability": 94.8,
+              "possibleRate": 99.74,
+              "guaranteedRate": 86.98
             },
             {
               "wins": 5,
-              "scenarios": 3145728,
-              "probability": 95.73,
-              "possibleRate": 99.8,
-              "guaranteedRate": 89.06
-            },
-            {
-              "wins": 6,
               "scenarios": 524288,
-              "probability": 99.98,
+              "probability": 99.97,
               "possibleRate": 100.0,
-              "guaranteedRate": 99.93
+              "guaranteedRate": 99.9
             }
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
-              "matchNo": 16,
-              "label": "M16: HUR vs STA",
-              "teamA": "HUR",
-              "teamB": "STA",
-              "preferredWinner": "HUR",
-              "preferredLabel": "HUR beat STA",
-              "teamAWinProbability": 23.41,
-              "teamBWinProbability": 20.39,
-              "impact": 3.02
-            }
-          ]
-        },
-        "REN": {
-          "clearRate": 13.82,
-          "possibleRate": 33.51,
-          "sharedTieAdjustedRate": 22.96,
-          "ownWinBuckets": [
-            {
-              "wins": 0,
-              "scenarios": 524288,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 1,
-              "scenarios": 3145728,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 2,
-              "scenarios": 7864320,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 3,
-              "scenarios": 10485760,
-              "probability": 1.29,
-              "possibleRate": 6.62,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 4,
-              "scenarios": 7864320,
-              "probability": 50.47,
-              "possibleRate": 87.51,
-              "guaranteedRate": 14.72
-            },
-            {
-              "wins": 5,
-              "scenarios": 3145728,
-              "probability": 97.81,
-              "possibleRate": 99.98,
-              "guaranteedRate": 93.98
-            },
-            {
-              "wins": 6,
-              "scenarios": 524288,
-              "probability": 100.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 100.0
-            }
-          ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
-              "matchNo": 16,
-              "label": "M16: HUR vs STA",
-              "teamA": "HUR",
-              "teamB": "STA",
-              "preferredWinner": "HUR",
-              "preferredLabel": "HUR beat STA",
-              "teamAWinProbability": 24.19,
-              "teamBWinProbability": 21.74,
-              "impact": 2.45
+              "fixtureId": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
+              "matchNo": 17,
+              "label": "M17: SCO vs THU",
+              "teamA": "SCO",
+              "teamB": "THU",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat SCO",
+              "teamAWinProbability": 31.26,
+              "teamBWinProbability": 32.29,
+              "impact": 1.02
             }
           ]
         },
         "STA": {
-          "clearRate": 24.9,
-          "possibleRate": 48.33,
-          "sharedTieAdjustedRate": 35.9,
+          "clearRate": 35.57,
+          "possibleRate": 62.16,
+          "sharedTieAdjustedRate": 48.16,
           "ownWinBuckets": [
             {
               "wins": 0,
@@ -2930,48 +2737,41 @@
             },
             {
               "wins": 1,
-              "scenarios": 1835008,
+              "scenarios": 1572864,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 2,
-              "scenarios": 5505024,
-              "probability": 0.0,
-              "possibleRate": 0.0,
+              "scenarios": 3932160,
+              "probability": 1.13,
+              "possibleRate": 5.8,
               "guaranteedRate": 0.0
             },
             {
               "wins": 3,
-              "scenarios": 9175040,
-              "probability": 1.42,
-              "possibleRate": 7.34,
-              "guaranteedRate": 0.0
+              "scenarios": 5242880,
+              "probability": 46.27,
+              "possibleRate": 84.65,
+              "guaranteedRate": 11.67
             },
             {
               "wins": 4,
-              "scenarios": 9175040,
-              "probability": 49.17,
-              "possibleRate": 86.62,
-              "guaranteedRate": 13.84
+              "scenarios": 3932160,
+              "probability": 96.02,
+              "possibleRate": 99.89,
+              "guaranteedRate": 89.57
             },
             {
               "wins": 5,
-              "scenarios": 5505024,
-              "probability": 96.43,
-              "possibleRate": 99.91,
-              "guaranteedRate": 90.61
+              "scenarios": 1572864,
+              "probability": 99.98,
+              "possibleRate": 100.0,
+              "guaranteedRate": 99.95
             },
             {
               "wins": 6,
-              "scenarios": 1835008,
-              "probability": 99.99,
-              "possibleRate": 100.0,
-              "guaranteedRate": 99.96
-            },
-            {
-              "wins": 7,
               "scenarios": 262144,
               "probability": 100.0,
               "possibleRate": 100.0,
@@ -2980,76 +2780,216 @@
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
-              "matchNo": 16,
-              "label": "M16: HUR vs STA",
-              "teamA": "HUR",
-              "teamB": "STA",
-              "preferredWinner": "STA",
-              "preferredLabel": "STA beat HUR",
-              "teamAWinProbability": 23.64,
-              "teamBWinProbability": 48.16,
-              "impact": 24.52
+              "fixtureId": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
+              "matchNo": 17,
+              "label": "M17: SCO vs THU",
+              "teamA": "SCO",
+              "teamB": "THU",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat SCO",
+              "teamAWinProbability": 47.77,
+              "teamBWinProbability": 48.55,
+              "impact": 0.78
+            }
+          ]
+        },
+        "STR": {
+          "clearRate": 11.67,
+          "possibleRate": 31.02,
+          "sharedTieAdjustedRate": 20.39,
+          "ownWinBuckets": [
+            {
+              "wins": 0,
+              "scenarios": 262144,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 1,
+              "scenarios": 1572864,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 2,
+              "scenarios": 3932160,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 3,
+              "scenarios": 5242880,
+              "probability": 0.93,
+              "possibleRate": 4.79,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 4,
+              "scenarios": 3932160,
+              "probability": 41.41,
+              "possibleRate": 79.46,
+              "guaranteedRate": 8.96
+            },
+            {
+              "wins": 5,
+              "scenarios": 1572864,
+              "probability": 94.18,
+              "possibleRate": 99.64,
+              "guaranteedRate": 85.47
+            },
+            {
+              "wins": 6,
+              "scenarios": 262144,
+              "probability": 99.95,
+              "possibleRate": 100.0,
+              "guaranteedRate": 99.85
+            }
+          ],
+          "fixtureImpacts": [
+            {
+              "fixtureId": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
+              "matchNo": 17,
+              "label": "M17: SCO vs THU",
+              "teamA": "SCO",
+              "teamB": "THU",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat SCO",
+              "teamAWinProbability": 20.18,
+              "teamBWinProbability": 20.6,
+              "impact": 0.42
+            }
+          ]
+        },
+        "REN": {
+          "clearRate": 12.92,
+          "possibleRate": 32.14,
+          "sharedTieAdjustedRate": 21.74,
+          "ownWinBuckets": [
+            {
+              "wins": 0,
+              "scenarios": 262144,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 1,
+              "scenarios": 1572864,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 2,
+              "scenarios": 3932160,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 3,
+              "scenarios": 5242880,
+              "probability": 0.94,
+              "possibleRate": 4.79,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 4,
+              "scenarios": 3932160,
+              "probability": 45.96,
+              "possibleRate": 84.1,
+              "guaranteedRate": 11.54
+            },
+            {
+              "wins": 5,
+              "scenarios": 1572864,
+              "probability": 97.18,
+              "possibleRate": 99.96,
+              "guaranteedRate": 92.34
+            },
+            {
+              "wins": 6,
+              "scenarios": 262144,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            }
+          ],
+          "fixtureImpacts": [
+            {
+              "fixtureId": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
+              "matchNo": 17,
+              "label": "M17: SCO vs THU",
+              "teamA": "SCO",
+              "teamB": "THU",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat SCO",
+              "teamAWinProbability": 21.55,
+              "teamBWinProbability": 21.92,
+              "impact": 0.37
             }
           ]
         },
         "SCO": {
-          "clearRate": 25.61,
-          "possibleRate": 48.41,
-          "sharedTieAdjustedRate": 36.46,
+          "clearRate": 24.29,
+          "possibleRate": 46.88,
+          "sharedTieAdjustedRate": 34.84,
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 262144,
+              "scenarios": 131072,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 1,
-              "scenarios": 1835008,
+              "scenarios": 917504,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 2,
-              "scenarios": 5505024,
+              "scenarios": 2752512,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 3,
-              "scenarios": 9175040,
-              "probability": 1.28,
-              "possibleRate": 6.67,
+              "scenarios": 4587520,
+              "probability": 0.98,
+              "possibleRate": 5.03,
               "guaranteedRate": 0.0
             },
             {
               "wins": 4,
-              "scenarios": 9175040,
-              "probability": 50.77,
-              "possibleRate": 87.54,
-              "guaranteedRate": 14.97
+              "scenarios": 4587520,
+              "probability": 45.86,
+              "possibleRate": 83.64,
+              "guaranteedRate": 11.8
             },
             {
               "wins": 5,
-              "scenarios": 5505024,
-              "probability": 97.37,
-              "possibleRate": 99.93,
-              "guaranteedRate": 93.07
+              "scenarios": 2752512,
+              "probability": 96.22,
+              "possibleRate": 99.87,
+              "guaranteedRate": 90.31
             },
             {
               "wins": 6,
-              "scenarios": 1835008,
-              "probability": 100.0,
+              "scenarios": 917504,
+              "probability": 99.99,
               "possibleRate": 100.0,
-              "guaranteedRate": 99.99
+              "guaranteedRate": 99.97
             },
             {
               "wins": 7,
-              "scenarios": 262144,
+              "scenarios": 131072,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
@@ -3057,139 +2997,139 @@
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
-              "matchNo": 16,
-              "label": "M16: HUR vs STA",
-              "teamA": "HUR",
-              "teamB": "STA",
-              "preferredWinner": "HUR",
-              "preferredLabel": "HUR beat STA",
-              "teamAWinProbability": 38.07,
-              "teamBWinProbability": 34.84,
-              "impact": 3.22
+              "fixtureId": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
+              "matchNo": 17,
+              "label": "M17: SCO vs THU",
+              "teamA": "SCO",
+              "teamB": "THU",
+              "preferredWinner": "SCO",
+              "preferredLabel": "SCO beat THU",
+              "teamAWinProbability": 47.77,
+              "teamBWinProbability": 21.92,
+              "impact": 25.85
             }
           ]
         },
         "SIX": {
-          "clearRate": 13.19,
-          "possibleRate": 32.89,
-          "sharedTieAdjustedRate": 22.25,
+          "clearRate": 12.1,
+          "possibleRate": 31.31,
+          "sharedTieAdjustedRate": 20.82,
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 524288,
+              "scenarios": 262144,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 1,
-              "scenarios": 3145728,
+              "scenarios": 1572864,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 2,
-              "scenarios": 7864320,
+              "scenarios": 3932160,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 3,
-              "scenarios": 10485760,
-              "probability": 1.28,
-              "possibleRate": 6.59,
+              "scenarios": 5242880,
+              "probability": 0.94,
+              "possibleRate": 4.81,
               "guaranteedRate": 0.0
             },
             {
               "wins": 4,
-              "scenarios": 7864320,
-              "probability": 48.04,
-              "possibleRate": 84.93,
-              "guaranteedRate": 13.36
+              "scenarios": 3932160,
+              "probability": 42.96,
+              "possibleRate": 80.63,
+              "guaranteedRate": 10.01
             },
             {
               "wins": 5,
-              "scenarios": 3145728,
-              "probability": 96.35,
-              "possibleRate": 99.81,
-              "guaranteedRate": 90.65
+              "scenarios": 1572864,
+              "probability": 94.95,
+              "possibleRate": 99.67,
+              "guaranteedRate": 87.38
             },
             {
               "wins": 6,
-              "scenarios": 524288,
-              "probability": 99.98,
+              "scenarios": 262144,
+              "probability": 99.95,
               "possibleRate": 100.0,
-              "guaranteedRate": 99.93
+              "guaranteedRate": 99.85
             }
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
-              "matchNo": 16,
-              "label": "M16: HUR vs STA",
-              "teamA": "HUR",
-              "teamB": "STA",
-              "preferredWinner": "HUR",
-              "preferredLabel": "HUR beat STA",
-              "teamAWinProbability": 23.68,
-              "teamBWinProbability": 20.82,
-              "impact": 2.86
+              "fixtureId": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
+              "matchNo": 17,
+              "label": "M17: SCO vs THU",
+              "teamA": "SCO",
+              "teamB": "THU",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat SCO",
+              "teamAWinProbability": 20.42,
+              "teamBWinProbability": 21.23,
+              "impact": 0.81
             }
           ]
         },
         "THU": {
-          "clearRate": 13.42,
-          "possibleRate": 33.2,
-          "sharedTieAdjustedRate": 22.56,
+          "clearRate": 12.41,
+          "possibleRate": 31.74,
+          "sharedTieAdjustedRate": 21.2,
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 524288,
+              "scenarios": 262144,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 1,
-              "scenarios": 3145728,
+              "scenarios": 1572864,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 2,
-              "scenarios": 7864320,
+              "scenarios": 3932160,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 3,
-              "scenarios": 10485760,
-              "probability": 1.27,
-              "possibleRate": 6.57,
+              "scenarios": 5242880,
+              "probability": 0.95,
+              "possibleRate": 4.84,
               "guaranteedRate": 0.0
             },
             {
               "wins": 4,
-              "scenarios": 7864320,
-              "probability": 49.06,
-              "possibleRate": 86.26,
-              "guaranteedRate": 13.74
+              "scenarios": 3932160,
+              "probability": 44.12,
+              "possibleRate": 82.36,
+              "guaranteedRate": 10.45
             },
             {
               "wins": 5,
-              "scenarios": 3145728,
-              "probability": 97.04,
-              "possibleRate": 99.94,
-              "guaranteedRate": 92.12
+              "scenarios": 1572864,
+              "probability": 96.02,
+              "possibleRate": 99.9,
+              "guaranteedRate": 89.54
             },
             {
               "wins": 6,
-              "scenarios": 524288,
+              "scenarios": 262144,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
@@ -3197,23 +3137,23 @@
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
-              "matchNo": 16,
-              "label": "M16: HUR vs STA",
-              "teamA": "HUR",
-              "teamB": "STA",
-              "preferredWinner": "HUR",
-              "preferredLabel": "HUR beat STA",
-              "teamAWinProbability": 23.91,
-              "teamBWinProbability": 21.2,
-              "impact": 2.71
+              "fixtureId": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
+              "matchNo": 17,
+              "label": "M17: SCO vs THU",
+              "teamA": "SCO",
+              "teamB": "THU",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat SCO",
+              "teamAWinProbability": 10.03,
+              "teamBWinProbability": 32.37,
+              "impact": 22.33
             }
           ]
         },
         "HUR": {
-          "clearRate": 1.86,
-          "possibleRate": 7.45,
-          "sharedTieAdjustedRate": 4.23,
+          "clearRate": 0.31,
+          "possibleRate": 2.34,
+          "sharedTieAdjustedRate": 1.06,
           "ownWinBuckets": [
             {
               "wins": 0,
@@ -3224,66 +3164,59 @@
             },
             {
               "wins": 1,
-              "scenarios": 1835008,
+              "scenarios": 1572864,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 2,
-              "scenarios": 5505024,
+              "scenarios": 3932160,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 3,
-              "scenarios": 9175040,
+              "scenarios": 5242880,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 4,
-              "scenarios": 9175040,
+              "scenarios": 3932160,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 5,
-              "scenarios": 5505024,
-              "probability": 1.91,
-              "possibleRate": 9.94,
+              "scenarios": 1572864,
+              "probability": 1.89,
+              "possibleRate": 9.79,
               "guaranteedRate": 0.0
             },
             {
               "wins": 6,
-              "scenarios": 1835008,
-              "probability": 57.61,
-              "possibleRate": 92.18,
-              "guaranteedRate": 20.28
-            },
-            {
-              "wins": 7,
               "scenarios": 262144,
-              "probability": 98.56,
-              "possibleRate": 99.98,
-              "guaranteedRate": 96.09
+              "probability": 56.77,
+              "possibleRate": 91.02,
+              "guaranteedRate": 19.85
             }
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
-              "matchNo": 16,
-              "label": "M16: HUR vs STA",
-              "teamA": "HUR",
-              "teamB": "STA",
-              "preferredWinner": "HUR",
-              "preferredLabel": "HUR beat STA",
-              "teamAWinProbability": 7.41,
-              "teamBWinProbability": 1.06,
-              "impact": 6.34
+              "fixtureId": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
+              "matchNo": 17,
+              "label": "M17: SCO vs THU",
+              "teamA": "SCO",
+              "teamB": "THU",
+              "preferredWinner": "THU",
+              "preferredLabel": "THU beat SCO",
+              "teamAWinProbability": 1.01,
+              "teamBWinProbability": 1.12,
+              "impact": 0.1
             }
           ]
         }
@@ -3291,17 +3224,17 @@
     }
   },
   "movement": {
-    "since": "2026-12-27T14:21:23Z",
+    "since": "2026-12-28T17:38:09Z",
     "tier": "top4",
     "changes": {
-      "HEA": 15.54,
-      "STR": -14.03,
-      "REN": -0.28,
-      "STA": -0.3,
-      "SCO": -0.31,
-      "SIX": -0.3,
-      "THU": -0.27,
-      "HUR": -0.06
+      "HEA": -0.75,
+      "STA": 12.97,
+      "STR": -0.83,
+      "REN": -0.83,
+      "SCO": -0.74,
+      "SIX": -0.79,
+      "THU": -0.8,
+      "HUR": -8.21
     }
   }
 }
