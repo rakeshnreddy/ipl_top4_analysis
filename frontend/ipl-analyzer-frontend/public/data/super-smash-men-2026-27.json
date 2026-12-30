@@ -1,13 +1,12 @@
 {
   "metadata": {
     "season": "2026-27",
-    "generated_at": "2026-12-27T14:21:33Z",
+    "generated_at": "2026-12-30T14:57:50Z",
     "source": "CricketData",
     "source_url": "https://cricketdata.org/",
     "data_freshness_status": "warning",
     "season_status": "league_stage",
     "warnings": [
-      "CricketData points table could not be used for NRR: CricketData points payload did not contain a standings table",
       "CricketData did not provide usable NRR for NB, AA, CK, CS, OV, WF; probabilities were generated without NRR."
     ]
   },
@@ -87,115 +86,82 @@
       "teamKey": "CK",
       "shortName": "CK",
       "fullName": "Canterbury Kings",
-      "matches": 1,
-      "wins": 1,
+      "matches": 2,
+      "wins": 2,
       "losses": 0,
       "noResult": 0,
-      "points": 4,
+      "points": 8,
       "nrr": null,
       "rank": 1,
-      "remainingMatches": 9
+      "remainingMatches": 8
     },
     {
       "teamKey": "CS",
       "shortName": "CS",
       "fullName": "Central Stags",
-      "matches": 1,
-      "wins": 1,
+      "matches": 2,
+      "wins": 2,
       "losses": 0,
       "noResult": 0,
-      "points": 4,
+      "points": 8,
       "nrr": null,
       "rank": 2,
-      "remainingMatches": 9
+      "remainingMatches": 8
     },
     {
       "teamKey": "NB",
       "shortName": "NB",
       "fullName": "Northern Brave",
-      "matches": 1,
+      "matches": 2,
       "wins": 1,
-      "losses": 0,
+      "losses": 1,
       "noResult": 0,
       "points": 4,
       "nrr": null,
       "rank": 3,
-      "remainingMatches": 9
-    },
-    {
-      "teamKey": "AA",
-      "shortName": "AA",
-      "fullName": "Auckland Aces",
-      "matches": 1,
-      "wins": 0,
-      "losses": 1,
-      "noResult": 0,
-      "points": 0,
-      "nrr": null,
-      "rank": 4,
-      "remainingMatches": 9
-    },
-    {
-      "teamKey": "OV",
-      "shortName": "OV",
-      "fullName": "Otago Volts",
-      "matches": 1,
-      "wins": 0,
-      "losses": 1,
-      "noResult": 0,
-      "points": 0,
-      "nrr": null,
-      "rank": 5,
-      "remainingMatches": 9
+      "remainingMatches": 8
     },
     {
       "teamKey": "WF",
       "shortName": "WF",
       "fullName": "Wellington Firebirds",
-      "matches": 1,
-      "wins": 0,
+      "matches": 2,
+      "wins": 1,
       "losses": 1,
+      "noResult": 0,
+      "points": 4,
+      "nrr": null,
+      "rank": 4,
+      "remainingMatches": 8
+    },
+    {
+      "teamKey": "AA",
+      "shortName": "AA",
+      "fullName": "Auckland Aces",
+      "matches": 2,
+      "wins": 0,
+      "losses": 2,
+      "noResult": 0,
+      "points": 0,
+      "nrr": null,
+      "rank": 5,
+      "remainingMatches": 8
+    },
+    {
+      "teamKey": "OV",
+      "shortName": "OV",
+      "fullName": "Otago Volts",
+      "matches": 2,
+      "wins": 0,
+      "losses": 2,
       "noResult": 0,
       "points": 0,
       "nrr": null,
       "rank": 6,
-      "remainingMatches": 9
+      "remainingMatches": 8
     }
   ],
   "fixtures": [
-    {
-      "id": "6442870e-580e-4a15-98d3-436b827cdfb6",
-      "matchNo": 4,
-      "teamA": "CK",
-      "teamB": "AA",
-      "dateTimeGMT": "2026-12-30T02:45:00Z",
-      "dateTimeLocal": null,
-      "venue": "Hagley Oval, Christchurch",
-      "status": "scheduled",
-      "sourceUrl": "https://api.cricapi.com/v1/series_info"
-    },
-    {
-      "id": "42abd3c8-293e-43ae-8d46-71e87c24f716",
-      "matchNo": 5,
-      "teamA": "OV",
-      "teamB": "WF",
-      "dateTimeGMT": "2026-12-30T03:20:00Z",
-      "dateTimeLocal": null,
-      "venue": "Molyneux Park, Alexandra",
-      "status": "scheduled",
-      "sourceUrl": "https://api.cricapi.com/v1/series_info"
-    },
-    {
-      "id": "b2eca799-7ebd-4f73-93f2-2e7b8a735b9f",
-      "matchNo": 6,
-      "teamA": "NB",
-      "teamB": "CS",
-      "dateTimeGMT": "2026-12-30T04:45:00Z",
-      "dateTimeLocal": null,
-      "venue": "Seddon Park, Hamilton",
-      "status": "scheduled",
-      "sourceUrl": "https://api.cricapi.com/v1/series_info"
-    },
     {
       "id": "d988c2ac-a42e-4b25-a233-574df44d5caa",
       "matchNo": 7,
@@ -463,9 +429,9 @@
   ],
   "analysis": {
     "method": "Exact all-combinations",
-    "simulationCount": 134217728,
-    "generatedAt": "2026-12-27T14:21:33Z",
-    "stateCount": 38040,
+    "simulationCount": 16777216,
+    "generatedAt": "2026-12-30T14:57:50Z",
+    "stateCount": 21977,
     "modelNotes": [
       "Every remaining fixture winner combination is evaluated exactly through a compressed final-state dynamic program.",
       "Future NRR movement is excluded; teams tied on points and wins share open top-N slots fractionally.",
@@ -475,106 +441,106 @@
     ],
     "overallProbabilities": {
       "CK": {
-        "top3": 62.11,
-        "top1": 23.91,
-        "top3Clear": 51.86,
-        "top1Clear": 17.11,
-        "top3Possible": 72.14,
-        "top1Possible": 32.79
+        "top3": 74.2,
+        "top1": 32.96,
+        "top3Clear": 64.97,
+        "top1Clear": 24.79,
+        "top3Possible": 82.99,
+        "top1Possible": 43.4
       },
       "CS": {
-        "top3": 62.11,
-        "top1": 23.91,
-        "top3Clear": 51.86,
-        "top1Clear": 17.11,
-        "top3Possible": 72.14,
-        "top1Possible": 32.79
+        "top3": 74.42,
+        "top1": 32.22,
+        "top3Clear": 65.1,
+        "top1Clear": 23.92,
+        "top3Possible": 83.25,
+        "top1Possible": 42.78
       },
       "NB": {
-        "top3": 62.11,
-        "top1": 23.91,
-        "top3Clear": 51.86,
-        "top1Clear": 17.11,
-        "top3Possible": 72.14,
-        "top1Possible": 32.79
-      },
-      "AA": {
-        "top3": 37.89,
-        "top1": 9.42,
-        "top3Clear": 27.86,
-        "top1Clear": 5.69,
-        "top3Possible": 48.14,
-        "top1Possible": 14.53
-      },
-      "OV": {
-        "top3": 37.89,
-        "top1": 9.42,
-        "top3Clear": 27.86,
-        "top1Clear": 5.69,
-        "top3Possible": 48.14,
-        "top1Possible": 14.53
+        "top3": 50.02,
+        "top1": 13.16,
+        "top3Clear": 39.0,
+        "top1Clear": 8.25,
+        "top3Possible": 61.04,
+        "top1Possible": 19.77
       },
       "WF": {
-        "top3": 37.89,
-        "top1": 9.42,
-        "top3Clear": 27.86,
-        "top1Clear": 5.69,
-        "top3Possible": 48.14,
-        "top1Possible": 14.53
+        "top3": 50.02,
+        "top1": 13.16,
+        "top3Clear": 39.0,
+        "top1Clear": 8.25,
+        "top3Possible": 61.04,
+        "top1Possible": 19.77
+      },
+      "AA": {
+        "top3": 25.67,
+        "top1": 4.25,
+        "top3Clear": 16.85,
+        "top1Clear": 2.11,
+        "top3Possible": 34.94,
+        "top1Possible": 7.3
+      },
+      "OV": {
+        "top3": 25.67,
+        "top1": 4.25,
+        "top3Clear": 16.85,
+        "top1Clear": 2.11,
+        "top3Possible": 34.94,
+        "top1Possible": 7.3
       }
     },
     "teamAnalysis": {
       "3": {
         "CK": {
-          "percentage": 62.11,
+          "percentage": 74.2,
           "results_df": {
-            "M4: CK vs AA": {
-              "Outcome": "CK beat AA",
-              "Impact": 24.27
+            "M7: CS vs CK": {
+              "Outcome": "CK beat CS",
+              "Impact": 20.92
             }
           }
         },
         "CS": {
-          "percentage": 62.11,
+          "percentage": 74.42,
           "results_df": {
-            "M4: CK vs AA": {
-              "Outcome": "CK beat AA",
-              "Impact": 0.18
+            "M7: CS vs CK": {
+              "Outcome": "CS beat CK",
+              "Impact": 21.02
             }
           }
         },
         "NB": {
-          "percentage": 62.11,
+          "percentage": 50.02,
           "results_df": {
-            "M4: CK vs AA": {
-              "Outcome": "CK beat AA",
-              "Impact": 0.09
-            }
-          }
-        },
-        "AA": {
-          "percentage": 37.89,
-          "results_df": {
-            "M4: CK vs AA": {
-              "Outcome": "AA beat CK",
-              "Impact": 24.27
-            }
-          }
-        },
-        "OV": {
-          "percentage": 37.89,
-          "results_df": {
-            "M4: CK vs AA": {
-              "Outcome": "AA beat CK",
-              "Impact": 0.09
+            "M7: CS vs CK": {
+              "Outcome": "CS beat CK",
+              "Impact": 0.13
             }
           }
         },
         "WF": {
-          "percentage": 37.89,
+          "percentage": 50.02,
           "results_df": {
-            "M4: CK vs AA": {
-              "Outcome": "AA beat CK",
+            "M7: CS vs CK": {
+              "Outcome": "CS beat CK",
+              "Impact": 0.13
+            }
+          }
+        },
+        "AA": {
+          "percentage": 25.67,
+          "results_df": {
+            "M7: CS vs CK": {
+              "Outcome": "CK beat CS",
+              "Impact": 0.18
+            }
+          }
+        },
+        "OV": {
+          "percentage": 25.67,
+          "results_df": {
+            "M7: CS vs CK": {
+              "Outcome": "CK beat CS",
               "Impact": 0.18
             }
           }
@@ -582,56 +548,56 @@
       },
       "1": {
         "CK": {
-          "percentage": 23.91,
+          "percentage": 32.96,
           "results_df": {
-            "M4: CK vs AA": {
-              "Outcome": "CK beat AA",
-              "Impact": 17.68
+            "M7: CS vs CK": {
+              "Outcome": "CK beat CS",
+              "Impact": 26.94
             }
           }
         },
         "CS": {
-          "percentage": 23.91,
+          "percentage": 32.22,
           "results_df": {
-            "M4: CK vs AA": {
-              "Outcome": "AA beat CK",
-              "Impact": 2.42
+            "M7: CS vs CK": {
+              "Outcome": "CS beat CK",
+              "Impact": 27.16
             }
           }
         },
         "NB": {
-          "percentage": 23.91,
+          "percentage": 13.16,
           "results_df": {
-            "M4: CK vs AA": {
-              "Outcome": "AA beat CK",
-              "Impact": 2.11
-            }
-          }
-        },
-        "AA": {
-          "percentage": 9.42,
-          "results_df": {
-            "M4: CK vs AA": {
-              "Outcome": "AA beat CK",
-              "Impact": 10.56
-            }
-          }
-        },
-        "OV": {
-          "percentage": 9.42,
-          "results_df": {
-            "M4: CK vs AA": {
-              "Outcome": "AA beat CK",
-              "Impact": 1.46
+            "M7: CS vs CK": {
+              "Outcome": "CK beat CS",
+              "Impact": 0.44
             }
           }
         },
         "WF": {
-          "percentage": 9.42,
+          "percentage": 13.16,
           "results_df": {
-            "M4: CK vs AA": {
-              "Outcome": "AA beat CK",
-              "Impact": 1.13
+            "M7: CS vs CK": {
+              "Outcome": "CK beat CS",
+              "Impact": 0.44
+            }
+          }
+        },
+        "AA": {
+          "percentage": 4.25,
+          "results_df": {
+            "M7: CS vs CK": {
+              "Outcome": "CS beat CK",
+              "Impact": 0.33
+            }
+          }
+        },
+        "OV": {
+          "percentage": 4.25,
+          "results_df": {
+            "M7: CS vs CK": {
+              "Outcome": "CS beat CK",
+              "Impact": 0.33
             }
           }
         }
@@ -640,78 +606,71 @@
     "qualificationPath": {
       "3": {
         "CK": {
-          "possible": 2,
+          "possible": 1,
           "likely": 4,
-          "guaranteed": 7,
-          "target_matches": 9,
+          "guaranteed": 6,
+          "target_matches": 8,
           "method": "Exact all-combinations",
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 262144,
+              "scenarios": 65536,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 1,
-              "scenarios": 2359296,
+              "scenarios": 524288,
               "probability": 0.0,
-              "possibleRate": 0.0,
+              "possibleRate": 0.01,
               "guaranteedRate": 0.0
             },
             {
               "wins": 2,
-              "scenarios": 9437184,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
+              "scenarios": 1835008,
+              "probability": 2.65,
+              "possibleRate": 8.05,
+              "guaranteedRate": 0.06
             },
             {
               "wins": 3,
-              "scenarios": 22020096,
-              "probability": 2.36,
-              "possibleRate": 7.39,
-              "guaranteedRate": 0.04
+              "scenarios": 3670016,
+              "probability": 49.93,
+              "possibleRate": 84.37,
+              "guaranteedRate": 15.54
             },
             {
               "wins": 4,
-              "scenarios": 33030144,
-              "probability": 50.0,
-              "possibleRate": 85.08,
-              "guaranteedRate": 14.92
+              "scenarios": 4587520,
+              "probability": 97.51,
+              "possibleRate": 99.95,
+              "guaranteedRate": 92.28
             },
             {
               "wins": 5,
-              "scenarios": 33030144,
-              "probability": 97.64,
-              "possibleRate": 99.96,
-              "guaranteedRate": 92.61
+              "scenarios": 3670016,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 99.99
             },
             {
               "wins": 6,
-              "scenarios": 22020096,
+              "scenarios": 1835008,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
             },
             {
               "wins": 7,
-              "scenarios": 9437184,
+              "scenarios": 524288,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
             },
             {
               "wins": 8,
-              "scenarios": 2359296,
-              "probability": 100.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 100.0
-            },
-            {
-              "wins": 9,
-              "scenarios": 262144,
+              "scenarios": 65536,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
@@ -719,107 +678,100 @@
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "6442870e-580e-4a15-98d3-436b827cdfb6",
-              "matchNo": 4,
-              "label": "M4: CK vs AA",
-              "teamA": "CK",
-              "teamB": "AA",
+              "fixtureId": "d988c2ac-a42e-4b25-a233-574df44d5caa",
+              "matchNo": 7,
+              "label": "M7: CS vs CK",
+              "teamA": "CS",
+              "teamB": "CK",
               "preferredWinner": "CK",
-              "preferredLabel": "CK beat AA",
-              "teamAWinProbability": 74.25,
-              "teamBWinProbability": 49.97,
-              "impact": 24.27
+              "preferredLabel": "CK beat CS",
+              "teamAWinProbability": 63.74,
+              "teamBWinProbability": 84.66,
+              "impact": 20.92
             }
           ],
           "nextFixtureImpacts": [
             {
-              "fixtureId": "6442870e-580e-4a15-98d3-436b827cdfb6",
-              "matchNo": 4,
-              "label": "M4: CK vs AA",
-              "teamA": "CK",
-              "teamB": "AA",
+              "fixtureId": "d988c2ac-a42e-4b25-a233-574df44d5caa",
+              "matchNo": 7,
+              "label": "M7: CS vs CK",
+              "teamA": "CS",
+              "teamB": "CK",
               "preferredWinner": "CK",
-              "preferredLabel": "CK beat AA",
-              "teamAWinProbability": 74.25,
-              "teamBWinProbability": 49.97,
-              "impact": 24.27
+              "preferredLabel": "CK beat CS",
+              "teamAWinProbability": 63.74,
+              "teamBWinProbability": 84.66,
+              "impact": 20.92
             }
           ],
           "impactFixtureWindow": 1
         },
         "CS": {
           "possible": 2,
-          "likely": 4,
-          "guaranteed": 7,
-          "target_matches": 9,
+          "likely": 3,
+          "guaranteed": 6,
+          "target_matches": 8,
           "method": "Exact all-combinations",
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 262144,
+              "scenarios": 65536,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 1,
-              "scenarios": 2359296,
+              "scenarios": 524288,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 2,
-              "scenarios": 9437184,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
+              "scenarios": 1835008,
+              "probability": 2.52,
+              "possibleRate": 8.02,
+              "guaranteedRate": 0.02
             },
             {
               "wins": 3,
-              "scenarios": 22020096,
-              "probability": 2.36,
-              "possibleRate": 7.39,
-              "guaranteedRate": 0.04
+              "scenarios": 3670016,
+              "probability": 50.89,
+              "possibleRate": 85.56,
+              "guaranteedRate": 15.95
             },
             {
               "wins": 4,
-              "scenarios": 33030144,
-              "probability": 50.0,
-              "possibleRate": 85.08,
-              "guaranteedRate": 14.92
+              "scenarios": 4587520,
+              "probability": 97.59,
+              "possibleRate": 99.96,
+              "guaranteedRate": 92.47
             },
             {
               "wins": 5,
-              "scenarios": 33030144,
-              "probability": 97.64,
-              "possibleRate": 99.96,
-              "guaranteedRate": 92.61
+              "scenarios": 3670016,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 99.99
             },
             {
               "wins": 6,
-              "scenarios": 22020096,
+              "scenarios": 1835008,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
             },
             {
               "wins": 7,
-              "scenarios": 9437184,
+              "scenarios": 524288,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
             },
             {
               "wins": 8,
-              "scenarios": 2359296,
-              "probability": 100.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 100.0
-            },
-            {
-              "wins": 9,
-              "scenarios": 262144,
+              "scenarios": 65536,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
@@ -827,30 +779,30 @@
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "6442870e-580e-4a15-98d3-436b827cdfb6",
-              "matchNo": 4,
-              "label": "M4: CK vs AA",
-              "teamA": "CK",
-              "teamB": "AA",
-              "preferredWinner": "CK",
-              "preferredLabel": "CK beat AA",
-              "teamAWinProbability": 62.2,
-              "teamBWinProbability": 62.02,
-              "impact": 0.18
+              "fixtureId": "d988c2ac-a42e-4b25-a233-574df44d5caa",
+              "matchNo": 7,
+              "label": "M7: CS vs CK",
+              "teamA": "CS",
+              "teamB": "CK",
+              "preferredWinner": "CS",
+              "preferredLabel": "CS beat CK",
+              "teamAWinProbability": 84.93,
+              "teamBWinProbability": 63.91,
+              "impact": 21.02
             }
           ],
           "nextFixtureImpacts": [
             {
-              "fixtureId": "6442870e-580e-4a15-98d3-436b827cdfb6",
-              "matchNo": 4,
-              "label": "M4: CK vs AA",
-              "teamA": "CK",
-              "teamB": "AA",
-              "preferredWinner": "CK",
-              "preferredLabel": "CK beat AA",
-              "teamAWinProbability": 62.2,
-              "teamBWinProbability": 62.02,
-              "impact": 0.18
+              "fixtureId": "d988c2ac-a42e-4b25-a233-574df44d5caa",
+              "matchNo": 7,
+              "label": "M7: CS vs CK",
+              "teamA": "CS",
+              "teamB": "CK",
+              "preferredWinner": "CS",
+              "preferredLabel": "CS beat CK",
+              "teamAWinProbability": 84.93,
+              "teamBWinProbability": 63.91,
+              "impact": 21.02
             }
           ],
           "impactFixtureWindow": 1
@@ -859,75 +811,68 @@
           "possible": 2,
           "likely": 4,
           "guaranteed": 7,
-          "target_matches": 9,
+          "target_matches": 8,
           "method": "Exact all-combinations",
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 262144,
+              "scenarios": 65536,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 1,
-              "scenarios": 2359296,
+              "scenarios": 524288,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 2,
-              "scenarios": 9437184,
+              "scenarios": 1835008,
               "probability": 0.0,
-              "possibleRate": 0.0,
+              "possibleRate": 0.01,
               "guaranteedRate": 0.0
             },
             {
               "wins": 3,
-              "scenarios": 22020096,
-              "probability": 2.36,
-              "possibleRate": 7.39,
-              "guaranteedRate": 0.04
+              "scenarios": 3670016,
+              "probability": 2.89,
+              "possibleRate": 8.72,
+              "guaranteedRate": 0.07
             },
             {
               "wins": 4,
-              "scenarios": 33030144,
-              "probability": 50.0,
-              "possibleRate": 85.08,
-              "guaranteedRate": 14.92
+              "scenarios": 4587520,
+              "probability": 50.03,
+              "possibleRate": 83.44,
+              "guaranteedRate": 16.64
             },
             {
               "wins": 5,
-              "scenarios": 33030144,
-              "probability": 97.64,
-              "possibleRate": 99.96,
-              "guaranteedRate": 92.61
+              "scenarios": 3670016,
+              "probability": 97.15,
+              "possibleRate": 99.93,
+              "guaranteedRate": 91.37
             },
             {
               "wins": 6,
-              "scenarios": 22020096,
+              "scenarios": 1835008,
               "probability": 100.0,
               "possibleRate": 100.0,
-              "guaranteedRate": 100.0
+              "guaranteedRate": 99.99
             },
             {
               "wins": 7,
-              "scenarios": 9437184,
+              "scenarios": 524288,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
             },
             {
               "wins": 8,
-              "scenarios": 2359296,
-              "probability": 100.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 100.0
-            },
-            {
-              "wins": 9,
-              "scenarios": 262144,
+              "scenarios": 65536,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
@@ -935,107 +880,201 @@
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "6442870e-580e-4a15-98d3-436b827cdfb6",
-              "matchNo": 4,
-              "label": "M4: CK vs AA",
-              "teamA": "CK",
-              "teamB": "AA",
-              "preferredWinner": "CK",
-              "preferredLabel": "CK beat AA",
-              "teamAWinProbability": 62.16,
-              "teamBWinProbability": 62.07,
-              "impact": 0.09
+              "fixtureId": "d988c2ac-a42e-4b25-a233-574df44d5caa",
+              "matchNo": 7,
+              "label": "M7: CS vs CK",
+              "teamA": "CS",
+              "teamB": "CK",
+              "preferredWinner": "CS",
+              "preferredLabel": "CS beat CK",
+              "teamAWinProbability": 50.08,
+              "teamBWinProbability": 49.95,
+              "impact": 0.13
             }
           ],
           "nextFixtureImpacts": [
             {
-              "fixtureId": "6442870e-580e-4a15-98d3-436b827cdfb6",
-              "matchNo": 4,
-              "label": "M4: CK vs AA",
-              "teamA": "CK",
-              "teamB": "AA",
-              "preferredWinner": "CK",
-              "preferredLabel": "CK beat AA",
-              "teamAWinProbability": 62.16,
-              "teamBWinProbability": 62.07,
-              "impact": 0.09
+              "fixtureId": "d988c2ac-a42e-4b25-a233-574df44d5caa",
+              "matchNo": 7,
+              "label": "M7: CS vs CK",
+              "teamA": "CS",
+              "teamB": "CK",
+              "preferredWinner": "CS",
+              "preferredLabel": "CS beat CK",
+              "teamAWinProbability": 50.08,
+              "teamBWinProbability": 49.95,
+              "impact": 0.13
+            }
+          ],
+          "impactFixtureWindow": 1
+        },
+        "WF": {
+          "possible": 2,
+          "likely": 4,
+          "guaranteed": 7,
+          "target_matches": 8,
+          "method": "Exact all-combinations",
+          "ownWinBuckets": [
+            {
+              "wins": 0,
+              "scenarios": 65536,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 1,
+              "scenarios": 524288,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 2,
+              "scenarios": 1835008,
+              "probability": 0.0,
+              "possibleRate": 0.01,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 3,
+              "scenarios": 3670016,
+              "probability": 2.89,
+              "possibleRate": 8.72,
+              "guaranteedRate": 0.07
+            },
+            {
+              "wins": 4,
+              "scenarios": 4587520,
+              "probability": 50.03,
+              "possibleRate": 83.44,
+              "guaranteedRate": 16.64
+            },
+            {
+              "wins": 5,
+              "scenarios": 3670016,
+              "probability": 97.15,
+              "possibleRate": 99.93,
+              "guaranteedRate": 91.37
+            },
+            {
+              "wins": 6,
+              "scenarios": 1835008,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 99.99
+            },
+            {
+              "wins": 7,
+              "scenarios": 524288,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            },
+            {
+              "wins": 8,
+              "scenarios": 65536,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            }
+          ],
+          "fixtureImpacts": [
+            {
+              "fixtureId": "d988c2ac-a42e-4b25-a233-574df44d5caa",
+              "matchNo": 7,
+              "label": "M7: CS vs CK",
+              "teamA": "CS",
+              "teamB": "CK",
+              "preferredWinner": "CS",
+              "preferredLabel": "CS beat CK",
+              "teamAWinProbability": 50.08,
+              "teamBWinProbability": 49.95,
+              "impact": 0.13
+            }
+          ],
+          "nextFixtureImpacts": [
+            {
+              "fixtureId": "d988c2ac-a42e-4b25-a233-574df44d5caa",
+              "matchNo": 7,
+              "label": "M7: CS vs CK",
+              "teamA": "CS",
+              "teamB": "CK",
+              "preferredWinner": "CS",
+              "preferredLabel": "CS beat CK",
+              "teamAWinProbability": 50.08,
+              "teamBWinProbability": 49.95,
+              "impact": 0.13
             }
           ],
           "impactFixtureWindow": 1
         },
         "AA": {
           "possible": 3,
-          "likely": 5,
+          "likely": 6,
           "guaranteed": 8,
-          "target_matches": 9,
+          "target_matches": 8,
           "method": "Exact all-combinations",
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 262144,
+              "scenarios": 65536,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 1,
-              "scenarios": 2359296,
+              "scenarios": 524288,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 2,
-              "scenarios": 9437184,
+              "scenarios": 1835008,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 3,
-              "scenarios": 22020096,
+              "scenarios": 3670016,
               "probability": 0.0,
-              "possibleRate": 0.0,
+              "possibleRate": 0.01,
               "guaranteedRate": 0.0
             },
             {
               "wins": 4,
-              "scenarios": 33030144,
-              "probability": 2.36,
-              "possibleRate": 7.39,
+              "scenarios": 4587520,
+              "probability": 2.44,
+              "possibleRate": 7.6,
               "guaranteedRate": 0.04
             },
             {
               "wins": 5,
-              "scenarios": 33030144,
-              "probability": 50.0,
-              "possibleRate": 85.08,
-              "guaranteedRate": 14.92
+              "scenarios": 3670016,
+              "probability": 49.55,
+              "possibleRate": 84.2,
+              "guaranteedRate": 14.99
             },
             {
               "wins": 6,
-              "scenarios": 22020096,
-              "probability": 97.64,
-              "possibleRate": 99.96,
-              "guaranteedRate": 92.61
+              "scenarios": 1835008,
+              "probability": 97.37,
+              "possibleRate": 99.95,
+              "guaranteedRate": 91.86
             },
             {
               "wins": 7,
-              "scenarios": 9437184,
+              "scenarios": 524288,
               "probability": 100.0,
               "possibleRate": 100.0,
-              "guaranteedRate": 100.0
+              "guaranteedRate": 99.99
             },
             {
               "wins": 8,
-              "scenarios": 2359296,
-              "probability": 100.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 100.0
-            },
-            {
-              "wins": 9,
-              "scenarios": 262144,
+              "scenarios": 65536,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
@@ -1043,107 +1082,100 @@
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "6442870e-580e-4a15-98d3-436b827cdfb6",
-              "matchNo": 4,
-              "label": "M4: CK vs AA",
-              "teamA": "CK",
-              "teamB": "AA",
-              "preferredWinner": "AA",
-              "preferredLabel": "AA beat CK",
-              "teamAWinProbability": 25.75,
-              "teamBWinProbability": 50.03,
-              "impact": 24.27
+              "fixtureId": "d988c2ac-a42e-4b25-a233-574df44d5caa",
+              "matchNo": 7,
+              "label": "M7: CS vs CK",
+              "teamA": "CS",
+              "teamB": "CK",
+              "preferredWinner": "CK",
+              "preferredLabel": "CK beat CS",
+              "teamAWinProbability": 25.58,
+              "teamBWinProbability": 25.76,
+              "impact": 0.18
             }
           ],
           "nextFixtureImpacts": [
             {
-              "fixtureId": "6442870e-580e-4a15-98d3-436b827cdfb6",
-              "matchNo": 4,
-              "label": "M4: CK vs AA",
-              "teamA": "CK",
-              "teamB": "AA",
-              "preferredWinner": "AA",
-              "preferredLabel": "AA beat CK",
-              "teamAWinProbability": 25.75,
-              "teamBWinProbability": 50.03,
-              "impact": 24.27
+              "fixtureId": "d988c2ac-a42e-4b25-a233-574df44d5caa",
+              "matchNo": 7,
+              "label": "M7: CS vs CK",
+              "teamA": "CS",
+              "teamB": "CK",
+              "preferredWinner": "CK",
+              "preferredLabel": "CK beat CS",
+              "teamAWinProbability": 25.58,
+              "teamBWinProbability": 25.76,
+              "impact": 0.18
             }
           ],
           "impactFixtureWindow": 1
         },
         "OV": {
           "possible": 3,
-          "likely": 5,
+          "likely": 6,
           "guaranteed": 8,
-          "target_matches": 9,
+          "target_matches": 8,
           "method": "Exact all-combinations",
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 262144,
+              "scenarios": 65536,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 1,
-              "scenarios": 2359296,
+              "scenarios": 524288,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 2,
-              "scenarios": 9437184,
+              "scenarios": 1835008,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 3,
-              "scenarios": 22020096,
+              "scenarios": 3670016,
               "probability": 0.0,
-              "possibleRate": 0.0,
+              "possibleRate": 0.01,
               "guaranteedRate": 0.0
             },
             {
               "wins": 4,
-              "scenarios": 33030144,
-              "probability": 2.36,
-              "possibleRate": 7.39,
+              "scenarios": 4587520,
+              "probability": 2.44,
+              "possibleRate": 7.6,
               "guaranteedRate": 0.04
             },
             {
               "wins": 5,
-              "scenarios": 33030144,
-              "probability": 50.0,
-              "possibleRate": 85.08,
-              "guaranteedRate": 14.92
+              "scenarios": 3670016,
+              "probability": 49.55,
+              "possibleRate": 84.2,
+              "guaranteedRate": 14.99
             },
             {
               "wins": 6,
-              "scenarios": 22020096,
-              "probability": 97.64,
-              "possibleRate": 99.96,
-              "guaranteedRate": 92.61
+              "scenarios": 1835008,
+              "probability": 97.37,
+              "possibleRate": 99.95,
+              "guaranteedRate": 91.86
             },
             {
               "wins": 7,
-              "scenarios": 9437184,
+              "scenarios": 524288,
               "probability": 100.0,
               "possibleRate": 100.0,
-              "guaranteedRate": 100.0
+              "guaranteedRate": 99.99
             },
             {
               "wins": 8,
-              "scenarios": 2359296,
-              "probability": 100.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 100.0
-            },
-            {
-              "wins": 9,
-              "scenarios": 262144,
+              "scenarios": 65536,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
@@ -1151,137 +1183,29 @@
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "6442870e-580e-4a15-98d3-436b827cdfb6",
-              "matchNo": 4,
-              "label": "M4: CK vs AA",
-              "teamA": "CK",
-              "teamB": "AA",
-              "preferredWinner": "AA",
-              "preferredLabel": "AA beat CK",
-              "teamAWinProbability": 37.84,
-              "teamBWinProbability": 37.93,
-              "impact": 0.09
-            }
-          ],
-          "nextFixtureImpacts": [
-            {
-              "fixtureId": "6442870e-580e-4a15-98d3-436b827cdfb6",
-              "matchNo": 4,
-              "label": "M4: CK vs AA",
-              "teamA": "CK",
-              "teamB": "AA",
-              "preferredWinner": "AA",
-              "preferredLabel": "AA beat CK",
-              "teamAWinProbability": 37.84,
-              "teamBWinProbability": 37.93,
-              "impact": 0.09
-            }
-          ],
-          "impactFixtureWindow": 1
-        },
-        "WF": {
-          "possible": 3,
-          "likely": 5,
-          "guaranteed": 8,
-          "target_matches": 9,
-          "method": "Exact all-combinations",
-          "ownWinBuckets": [
-            {
-              "wins": 0,
-              "scenarios": 262144,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 1,
-              "scenarios": 2359296,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 2,
-              "scenarios": 9437184,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 3,
-              "scenarios": 22020096,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 4,
-              "scenarios": 33030144,
-              "probability": 2.36,
-              "possibleRate": 7.39,
-              "guaranteedRate": 0.04
-            },
-            {
-              "wins": 5,
-              "scenarios": 33030144,
-              "probability": 50.0,
-              "possibleRate": 85.08,
-              "guaranteedRate": 14.92
-            },
-            {
-              "wins": 6,
-              "scenarios": 22020096,
-              "probability": 97.64,
-              "possibleRate": 99.96,
-              "guaranteedRate": 92.61
-            },
-            {
-              "wins": 7,
-              "scenarios": 9437184,
-              "probability": 100.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 100.0
-            },
-            {
-              "wins": 8,
-              "scenarios": 2359296,
-              "probability": 100.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 100.0
-            },
-            {
-              "wins": 9,
-              "scenarios": 262144,
-              "probability": 100.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 100.0
-            }
-          ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "6442870e-580e-4a15-98d3-436b827cdfb6",
-              "matchNo": 4,
-              "label": "M4: CK vs AA",
-              "teamA": "CK",
-              "teamB": "AA",
-              "preferredWinner": "AA",
-              "preferredLabel": "AA beat CK",
-              "teamAWinProbability": 37.8,
-              "teamBWinProbability": 37.98,
+              "fixtureId": "d988c2ac-a42e-4b25-a233-574df44d5caa",
+              "matchNo": 7,
+              "label": "M7: CS vs CK",
+              "teamA": "CS",
+              "teamB": "CK",
+              "preferredWinner": "CK",
+              "preferredLabel": "CK beat CS",
+              "teamAWinProbability": 25.58,
+              "teamBWinProbability": 25.76,
               "impact": 0.18
             }
           ],
           "nextFixtureImpacts": [
             {
-              "fixtureId": "6442870e-580e-4a15-98d3-436b827cdfb6",
-              "matchNo": 4,
-              "label": "M4: CK vs AA",
-              "teamA": "CK",
-              "teamB": "AA",
-              "preferredWinner": "AA",
-              "preferredLabel": "AA beat CK",
-              "teamAWinProbability": 37.8,
-              "teamBWinProbability": 37.98,
+              "fixtureId": "d988c2ac-a42e-4b25-a233-574df44d5caa",
+              "matchNo": 7,
+              "label": "M7: CS vs CK",
+              "teamA": "CS",
+              "teamB": "CK",
+              "preferredWinner": "CK",
+              "preferredLabel": "CK beat CS",
+              "teamAWinProbability": 25.58,
+              "teamBWinProbability": 25.76,
               "impact": 0.18
             }
           ],
@@ -1290,78 +1214,71 @@
       },
       "1": {
         "CK": {
-          "possible": 4,
-          "likely": 6,
-          "guaranteed": 9,
-          "target_matches": 9,
+          "possible": 3,
+          "likely": 5,
+          "guaranteed": 8,
+          "target_matches": 8,
           "method": "Exact all-combinations",
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 262144,
+              "scenarios": 65536,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 1,
-              "scenarios": 2359296,
+              "scenarios": 524288,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 2,
-              "scenarios": 9437184,
+              "scenarios": 1835008,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 3,
-              "scenarios": 22020096,
-              "probability": 0.0,
-              "possibleRate": 0.0,
+              "scenarios": 3670016,
+              "probability": 0.08,
+              "possibleRate": 0.47,
               "guaranteedRate": 0.0
             },
             {
               "wins": 4,
-              "scenarios": 33030144,
-              "probability": 0.09,
-              "possibleRate": 0.52,
-              "guaranteedRate": 0.0
+              "scenarios": 4587520,
+              "probability": 16.3,
+              "possibleRate": 37.65,
+              "guaranteedRate": 2.23
             },
             {
               "wins": 5,
-              "scenarios": 33030144,
-              "probability": 16.98,
-              "possibleRate": 39.09,
-              "guaranteedRate": 2.35
+              "scenarios": 3670016,
+              "probability": 66.77,
+              "possibleRate": 85.4,
+              "guaranteedRate": 49.13
             },
             {
               "wins": 6,
-              "scenarios": 22020096,
-              "probability": 67.58,
-              "possibleRate": 86.14,
-              "guaranteedRate": 49.95
+              "scenarios": 1835008,
+              "probability": 94.79,
+              "possibleRate": 98.83,
+              "guaranteedRate": 90.75
             },
             {
               "wins": 7,
-              "scenarios": 9437184,
-              "probability": 94.93,
-              "possibleRate": 98.91,
-              "guaranteedRate": 90.94
-            },
-            {
-              "wins": 8,
-              "scenarios": 2359296,
+              "scenarios": 524288,
               "probability": 99.8,
               "possibleRate": 100.0,
               "guaranteedRate": 99.61
             },
             {
-              "wins": 9,
-              "scenarios": 262144,
+              "wins": 8,
+              "scenarios": 65536,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
@@ -1369,107 +1286,100 @@
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "6442870e-580e-4a15-98d3-436b827cdfb6",
-              "matchNo": 4,
-              "label": "M4: CK vs AA",
-              "teamA": "CK",
-              "teamB": "AA",
+              "fixtureId": "d988c2ac-a42e-4b25-a233-574df44d5caa",
+              "matchNo": 7,
+              "label": "M7: CS vs CK",
+              "teamA": "CS",
+              "teamB": "CK",
               "preferredWinner": "CK",
-              "preferredLabel": "CK beat AA",
-              "teamAWinProbability": 32.75,
-              "teamBWinProbability": 15.07,
-              "impact": 17.68
+              "preferredLabel": "CK beat CS",
+              "teamAWinProbability": 19.49,
+              "teamBWinProbability": 46.42,
+              "impact": 26.94
             }
           ],
           "nextFixtureImpacts": [
             {
-              "fixtureId": "6442870e-580e-4a15-98d3-436b827cdfb6",
-              "matchNo": 4,
-              "label": "M4: CK vs AA",
-              "teamA": "CK",
-              "teamB": "AA",
+              "fixtureId": "d988c2ac-a42e-4b25-a233-574df44d5caa",
+              "matchNo": 7,
+              "label": "M7: CS vs CK",
+              "teamA": "CS",
+              "teamB": "CK",
               "preferredWinner": "CK",
-              "preferredLabel": "CK beat AA",
-              "teamAWinProbability": 32.75,
-              "teamBWinProbability": 15.07,
-              "impact": 17.68
+              "preferredLabel": "CK beat CS",
+              "teamAWinProbability": 19.49,
+              "teamBWinProbability": 46.42,
+              "impact": 26.94
             }
           ],
           "impactFixtureWindow": 1
         },
         "CS": {
-          "possible": 4,
-          "likely": 6,
-          "guaranteed": 9,
-          "target_matches": 9,
+          "possible": 3,
+          "likely": 5,
+          "guaranteed": 8,
+          "target_matches": 8,
           "method": "Exact all-combinations",
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 262144,
+              "scenarios": 65536,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 1,
-              "scenarios": 2359296,
+              "scenarios": 524288,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 2,
-              "scenarios": 9437184,
+              "scenarios": 1835008,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 3,
-              "scenarios": 22020096,
-              "probability": 0.0,
-              "possibleRate": 0.0,
+              "scenarios": 3670016,
+              "probability": 0.08,
+              "possibleRate": 0.47,
               "guaranteedRate": 0.0
             },
             {
               "wins": 4,
-              "scenarios": 33030144,
-              "probability": 0.09,
-              "possibleRate": 0.52,
-              "guaranteedRate": 0.0
+              "scenarios": 4587520,
+              "probability": 15.74,
+              "possibleRate": 36.62,
+              "guaranteedRate": 2.07
             },
             {
               "wins": 5,
-              "scenarios": 33030144,
-              "probability": 16.98,
-              "possibleRate": 39.09,
-              "guaranteedRate": 2.35
+              "scenarios": 3670016,
+              "probability": 64.65,
+              "possibleRate": 83.98,
+              "guaranteedRate": 46.36
             },
             {
               "wins": 6,
-              "scenarios": 22020096,
-              "probability": 67.58,
-              "possibleRate": 86.14,
-              "guaranteedRate": 49.95
+              "scenarios": 1835008,
+              "probability": 93.7,
+              "possibleRate": 98.55,
+              "guaranteedRate": 88.86
             },
             {
               "wins": 7,
-              "scenarios": 9437184,
-              "probability": 94.93,
-              "possibleRate": 98.91,
-              "guaranteedRate": 90.94
+              "scenarios": 524288,
+              "probability": 99.71,
+              "possibleRate": 100.0,
+              "guaranteedRate": 99.41
             },
             {
               "wins": 8,
-              "scenarios": 2359296,
-              "probability": 99.8,
-              "possibleRate": 100.0,
-              "guaranteedRate": 99.61
-            },
-            {
-              "wins": 9,
-              "scenarios": 262144,
+              "scenarios": 65536,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
@@ -1477,30 +1387,30 @@
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "6442870e-580e-4a15-98d3-436b827cdfb6",
-              "matchNo": 4,
-              "label": "M4: CK vs AA",
-              "teamA": "CK",
-              "teamB": "AA",
-              "preferredWinner": "AA",
-              "preferredLabel": "AA beat CK",
-              "teamAWinProbability": 22.7,
-              "teamBWinProbability": 25.12,
-              "impact": 2.42
+              "fixtureId": "d988c2ac-a42e-4b25-a233-574df44d5caa",
+              "matchNo": 7,
+              "label": "M7: CS vs CK",
+              "teamA": "CS",
+              "teamB": "CK",
+              "preferredWinner": "CS",
+              "preferredLabel": "CS beat CK",
+              "teamAWinProbability": 45.8,
+              "teamBWinProbability": 18.64,
+              "impact": 27.16
             }
           ],
           "nextFixtureImpacts": [
             {
-              "fixtureId": "6442870e-580e-4a15-98d3-436b827cdfb6",
-              "matchNo": 4,
-              "label": "M4: CK vs AA",
-              "teamA": "CK",
-              "teamB": "AA",
-              "preferredWinner": "AA",
-              "preferredLabel": "AA beat CK",
-              "teamAWinProbability": 22.7,
-              "teamBWinProbability": 25.12,
-              "impact": 2.42
+              "fixtureId": "d988c2ac-a42e-4b25-a233-574df44d5caa",
+              "matchNo": 7,
+              "label": "M7: CS vs CK",
+              "teamA": "CS",
+              "teamB": "CK",
+              "preferredWinner": "CS",
+              "preferredLabel": "CS beat CK",
+              "teamAWinProbability": 45.8,
+              "teamBWinProbability": 18.64,
+              "impact": 27.16
             }
           ],
           "impactFixtureWindow": 1
@@ -1508,107 +1418,201 @@
         "NB": {
           "possible": 4,
           "likely": 6,
-          "guaranteed": 9,
-          "target_matches": 9,
+          "guaranteed": null,
+          "target_matches": 8,
           "method": "Exact all-combinations",
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 262144,
+              "scenarios": 65536,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 1,
-              "scenarios": 2359296,
+              "scenarios": 524288,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 2,
-              "scenarios": 9437184,
+              "scenarios": 1835008,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 3,
-              "scenarios": 22020096,
+              "scenarios": 3670016,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 4,
-              "scenarios": 33030144,
-              "probability": 0.09,
-              "possibleRate": 0.52,
+              "scenarios": 4587520,
+              "probability": 0.06,
+              "possibleRate": 0.38,
               "guaranteedRate": 0.0
             },
             {
               "wins": 5,
-              "scenarios": 33030144,
-              "probability": 16.98,
-              "possibleRate": 39.09,
-              "guaranteedRate": 2.35
+              "scenarios": 3670016,
+              "probability": 14.1,
+              "possibleRate": 33.24,
+              "guaranteedRate": 1.75
             },
             {
               "wins": 6,
-              "scenarios": 22020096,
-              "probability": 67.58,
-              "possibleRate": 86.14,
-              "guaranteedRate": 49.95
+              "scenarios": 1835008,
+              "probability": 61.96,
+              "possibleRate": 81.75,
+              "guaranteedRate": 43.42
             },
             {
               "wins": 7,
-              "scenarios": 9437184,
-              "probability": 94.93,
-              "possibleRate": 98.91,
-              "guaranteedRate": 90.94
+              "scenarios": 524288,
+              "probability": 92.74,
+              "possibleRate": 98.14,
+              "guaranteedRate": 87.34
             },
             {
               "wins": 8,
-              "scenarios": 2359296,
-              "probability": 99.8,
+              "scenarios": 65536,
+              "probability": 99.61,
               "possibleRate": 100.0,
-              "guaranteedRate": 99.61
-            },
-            {
-              "wins": 9,
-              "scenarios": 262144,
-              "probability": 100.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 100.0
+              "guaranteedRate": 99.22
             }
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "6442870e-580e-4a15-98d3-436b827cdfb6",
-              "matchNo": 4,
-              "label": "M4: CK vs AA",
-              "teamA": "CK",
-              "teamB": "AA",
-              "preferredWinner": "AA",
-              "preferredLabel": "AA beat CK",
-              "teamAWinProbability": 22.86,
-              "teamBWinProbability": 24.97,
-              "impact": 2.11
+              "fixtureId": "d988c2ac-a42e-4b25-a233-574df44d5caa",
+              "matchNo": 7,
+              "label": "M7: CS vs CK",
+              "teamA": "CS",
+              "teamB": "CK",
+              "preferredWinner": "CK",
+              "preferredLabel": "CK beat CS",
+              "teamAWinProbability": 12.94,
+              "teamBWinProbability": 13.39,
+              "impact": 0.44
             }
           ],
           "nextFixtureImpacts": [
             {
-              "fixtureId": "6442870e-580e-4a15-98d3-436b827cdfb6",
-              "matchNo": 4,
-              "label": "M4: CK vs AA",
-              "teamA": "CK",
-              "teamB": "AA",
-              "preferredWinner": "AA",
-              "preferredLabel": "AA beat CK",
-              "teamAWinProbability": 22.86,
-              "teamBWinProbability": 24.97,
-              "impact": 2.11
+              "fixtureId": "d988c2ac-a42e-4b25-a233-574df44d5caa",
+              "matchNo": 7,
+              "label": "M7: CS vs CK",
+              "teamA": "CS",
+              "teamB": "CK",
+              "preferredWinner": "CK",
+              "preferredLabel": "CK beat CS",
+              "teamAWinProbability": 12.94,
+              "teamBWinProbability": 13.39,
+              "impact": 0.44
+            }
+          ],
+          "impactFixtureWindow": 1
+        },
+        "WF": {
+          "possible": 4,
+          "likely": 6,
+          "guaranteed": null,
+          "target_matches": 8,
+          "method": "Exact all-combinations",
+          "ownWinBuckets": [
+            {
+              "wins": 0,
+              "scenarios": 65536,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 1,
+              "scenarios": 524288,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 2,
+              "scenarios": 1835008,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 3,
+              "scenarios": 3670016,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 4,
+              "scenarios": 4587520,
+              "probability": 0.06,
+              "possibleRate": 0.38,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 5,
+              "scenarios": 3670016,
+              "probability": 14.1,
+              "possibleRate": 33.24,
+              "guaranteedRate": 1.75
+            },
+            {
+              "wins": 6,
+              "scenarios": 1835008,
+              "probability": 61.96,
+              "possibleRate": 81.75,
+              "guaranteedRate": 43.42
+            },
+            {
+              "wins": 7,
+              "scenarios": 524288,
+              "probability": 92.74,
+              "possibleRate": 98.14,
+              "guaranteedRate": 87.34
+            },
+            {
+              "wins": 8,
+              "scenarios": 65536,
+              "probability": 99.61,
+              "possibleRate": 100.0,
+              "guaranteedRate": 99.22
+            }
+          ],
+          "fixtureImpacts": [
+            {
+              "fixtureId": "d988c2ac-a42e-4b25-a233-574df44d5caa",
+              "matchNo": 7,
+              "label": "M7: CS vs CK",
+              "teamA": "CS",
+              "teamB": "CK",
+              "preferredWinner": "CK",
+              "preferredLabel": "CK beat CS",
+              "teamAWinProbability": 12.94,
+              "teamBWinProbability": 13.39,
+              "impact": 0.44
+            }
+          ],
+          "nextFixtureImpacts": [
+            {
+              "fixtureId": "d988c2ac-a42e-4b25-a233-574df44d5caa",
+              "matchNo": 7,
+              "label": "M7: CS vs CK",
+              "teamA": "CS",
+              "teamB": "CK",
+              "preferredWinner": "CK",
+              "preferredLabel": "CK beat CS",
+              "teamAWinProbability": 12.94,
+              "teamBWinProbability": 13.39,
+              "impact": 0.44
             }
           ],
           "impactFixtureWindow": 1
@@ -1617,106 +1621,99 @@
           "possible": 5,
           "likely": 7,
           "guaranteed": null,
-          "target_matches": 9,
+          "target_matches": 8,
           "method": "Exact all-combinations",
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 262144,
+              "scenarios": 65536,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 1,
-              "scenarios": 2359296,
+              "scenarios": 524288,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 2,
-              "scenarios": 9437184,
+              "scenarios": 1835008,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 3,
-              "scenarios": 22020096,
+              "scenarios": 3670016,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 4,
-              "scenarios": 33030144,
+              "scenarios": 4587520,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 5,
-              "scenarios": 33030144,
-              "probability": 0.09,
-              "possibleRate": 0.52,
+              "scenarios": 3670016,
+              "probability": 0.08,
+              "possibleRate": 0.47,
               "guaranteedRate": 0.0
             },
             {
               "wins": 6,
-              "scenarios": 22020096,
-              "probability": 16.98,
-              "possibleRate": 39.09,
-              "guaranteedRate": 2.35
+              "scenarios": 1835008,
+              "probability": 16.19,
+              "possibleRate": 37.64,
+              "guaranteedRate": 2.15
             },
             {
               "wins": 7,
-              "scenarios": 9437184,
-              "probability": 67.58,
-              "possibleRate": 86.14,
-              "guaranteedRate": 49.95
+              "scenarios": 524288,
+              "probability": 66.83,
+              "possibleRate": 85.99,
+              "guaranteedRate": 48.68
             },
             {
               "wins": 8,
-              "scenarios": 2359296,
-              "probability": 94.93,
-              "possibleRate": 98.91,
-              "guaranteedRate": 90.94
-            },
-            {
-              "wins": 9,
-              "scenarios": 262144,
-              "probability": 99.8,
-              "possibleRate": 100.0,
-              "guaranteedRate": 99.61
+              "scenarios": 65536,
+              "probability": 95.31,
+              "possibleRate": 99.22,
+              "guaranteedRate": 91.41
             }
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "6442870e-580e-4a15-98d3-436b827cdfb6",
-              "matchNo": 4,
-              "label": "M4: CK vs AA",
-              "teamA": "CK",
-              "teamB": "AA",
-              "preferredWinner": "AA",
-              "preferredLabel": "AA beat CK",
-              "teamAWinProbability": 4.14,
-              "teamBWinProbability": 14.7,
-              "impact": 10.56
+              "fixtureId": "d988c2ac-a42e-4b25-a233-574df44d5caa",
+              "matchNo": 7,
+              "label": "M7: CS vs CK",
+              "teamA": "CS",
+              "teamB": "CK",
+              "preferredWinner": "CS",
+              "preferredLabel": "CS beat CK",
+              "teamAWinProbability": 4.41,
+              "teamBWinProbability": 4.08,
+              "impact": 0.33
             }
           ],
           "nextFixtureImpacts": [
             {
-              "fixtureId": "6442870e-580e-4a15-98d3-436b827cdfb6",
-              "matchNo": 4,
-              "label": "M4: CK vs AA",
-              "teamA": "CK",
-              "teamB": "AA",
-              "preferredWinner": "AA",
-              "preferredLabel": "AA beat CK",
-              "teamAWinProbability": 4.14,
-              "teamBWinProbability": 14.7,
-              "impact": 10.56
+              "fixtureId": "d988c2ac-a42e-4b25-a233-574df44d5caa",
+              "matchNo": 7,
+              "label": "M7: CS vs CK",
+              "teamA": "CS",
+              "teamB": "CK",
+              "preferredWinner": "CS",
+              "preferredLabel": "CS beat CK",
+              "teamAWinProbability": 4.41,
+              "teamBWinProbability": 4.08,
+              "impact": 0.33
             }
           ],
           "impactFixtureWindow": 1
@@ -1725,214 +1722,99 @@
           "possible": 5,
           "likely": 7,
           "guaranteed": null,
-          "target_matches": 9,
+          "target_matches": 8,
           "method": "Exact all-combinations",
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 262144,
+              "scenarios": 65536,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 1,
-              "scenarios": 2359296,
+              "scenarios": 524288,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 2,
-              "scenarios": 9437184,
+              "scenarios": 1835008,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 3,
-              "scenarios": 22020096,
+              "scenarios": 3670016,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 4,
-              "scenarios": 33030144,
+              "scenarios": 4587520,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 5,
-              "scenarios": 33030144,
-              "probability": 0.09,
-              "possibleRate": 0.52,
+              "scenarios": 3670016,
+              "probability": 0.08,
+              "possibleRate": 0.47,
               "guaranteedRate": 0.0
             },
             {
               "wins": 6,
-              "scenarios": 22020096,
-              "probability": 16.98,
-              "possibleRate": 39.09,
-              "guaranteedRate": 2.35
+              "scenarios": 1835008,
+              "probability": 16.19,
+              "possibleRate": 37.64,
+              "guaranteedRate": 2.15
             },
             {
               "wins": 7,
-              "scenarios": 9437184,
-              "probability": 67.58,
-              "possibleRate": 86.14,
-              "guaranteedRate": 49.95
+              "scenarios": 524288,
+              "probability": 66.83,
+              "possibleRate": 85.99,
+              "guaranteedRate": 48.68
             },
             {
               "wins": 8,
-              "scenarios": 2359296,
-              "probability": 94.93,
-              "possibleRate": 98.91,
-              "guaranteedRate": 90.94
-            },
-            {
-              "wins": 9,
-              "scenarios": 262144,
-              "probability": 99.8,
-              "possibleRate": 100.0,
-              "guaranteedRate": 99.61
+              "scenarios": 65536,
+              "probability": 95.31,
+              "possibleRate": 99.22,
+              "guaranteedRate": 91.41
             }
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "6442870e-580e-4a15-98d3-436b827cdfb6",
-              "matchNo": 4,
-              "label": "M4: CK vs AA",
-              "teamA": "CK",
-              "teamB": "AA",
-              "preferredWinner": "AA",
-              "preferredLabel": "AA beat CK",
-              "teamAWinProbability": 8.69,
-              "teamBWinProbability": 10.15,
-              "impact": 1.46
+              "fixtureId": "d988c2ac-a42e-4b25-a233-574df44d5caa",
+              "matchNo": 7,
+              "label": "M7: CS vs CK",
+              "teamA": "CS",
+              "teamB": "CK",
+              "preferredWinner": "CS",
+              "preferredLabel": "CS beat CK",
+              "teamAWinProbability": 4.41,
+              "teamBWinProbability": 4.08,
+              "impact": 0.33
             }
           ],
           "nextFixtureImpacts": [
             {
-              "fixtureId": "6442870e-580e-4a15-98d3-436b827cdfb6",
-              "matchNo": 4,
-              "label": "M4: CK vs AA",
-              "teamA": "CK",
-              "teamB": "AA",
-              "preferredWinner": "AA",
-              "preferredLabel": "AA beat CK",
-              "teamAWinProbability": 8.69,
-              "teamBWinProbability": 10.15,
-              "impact": 1.46
-            }
-          ],
-          "impactFixtureWindow": 1
-        },
-        "WF": {
-          "possible": 5,
-          "likely": 7,
-          "guaranteed": null,
-          "target_matches": 9,
-          "method": "Exact all-combinations",
-          "ownWinBuckets": [
-            {
-              "wins": 0,
-              "scenarios": 262144,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 1,
-              "scenarios": 2359296,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 2,
-              "scenarios": 9437184,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 3,
-              "scenarios": 22020096,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 4,
-              "scenarios": 33030144,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 5,
-              "scenarios": 33030144,
-              "probability": 0.09,
-              "possibleRate": 0.52,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 6,
-              "scenarios": 22020096,
-              "probability": 16.98,
-              "possibleRate": 39.09,
-              "guaranteedRate": 2.35
-            },
-            {
-              "wins": 7,
-              "scenarios": 9437184,
-              "probability": 67.58,
-              "possibleRate": 86.14,
-              "guaranteedRate": 49.95
-            },
-            {
-              "wins": 8,
-              "scenarios": 2359296,
-              "probability": 94.93,
-              "possibleRate": 98.91,
-              "guaranteedRate": 90.94
-            },
-            {
-              "wins": 9,
-              "scenarios": 262144,
-              "probability": 99.8,
-              "possibleRate": 100.0,
-              "guaranteedRate": 99.61
-            }
-          ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "6442870e-580e-4a15-98d3-436b827cdfb6",
-              "matchNo": 4,
-              "label": "M4: CK vs AA",
-              "teamA": "CK",
-              "teamB": "AA",
-              "preferredWinner": "AA",
-              "preferredLabel": "AA beat CK",
-              "teamAWinProbability": 8.86,
-              "teamBWinProbability": 9.99,
-              "impact": 1.13
-            }
-          ],
-          "nextFixtureImpacts": [
-            {
-              "fixtureId": "6442870e-580e-4a15-98d3-436b827cdfb6",
-              "matchNo": 4,
-              "label": "M4: CK vs AA",
-              "teamA": "CK",
-              "teamB": "AA",
-              "preferredWinner": "AA",
-              "preferredLabel": "AA beat CK",
-              "teamAWinProbability": 8.86,
-              "teamBWinProbability": 9.99,
-              "impact": 1.13
+              "fixtureId": "d988c2ac-a42e-4b25-a233-574df44d5caa",
+              "matchNo": 7,
+              "label": "M7: CS vs CK",
+              "teamA": "CS",
+              "teamB": "CK",
+              "preferredWinner": "CS",
+              "preferredLabel": "CS beat CK",
+              "teamAWinProbability": 4.41,
+              "teamBWinProbability": 4.08,
+              "impact": 0.33
             }
           ],
           "impactFixtureWindow": 1
@@ -1942,76 +1824,69 @@
     "scenarioBreakdown": {
       "3": {
         "CK": {
-          "clearRate": 51.86,
-          "possibleRate": 72.14,
-          "sharedTieAdjustedRate": 62.11,
+          "clearRate": 64.97,
+          "possibleRate": 82.99,
+          "sharedTieAdjustedRate": 74.2,
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 262144,
+              "scenarios": 65536,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 1,
-              "scenarios": 2359296,
+              "scenarios": 524288,
               "probability": 0.0,
-              "possibleRate": 0.0,
+              "possibleRate": 0.01,
               "guaranteedRate": 0.0
             },
             {
               "wins": 2,
-              "scenarios": 9437184,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
+              "scenarios": 1835008,
+              "probability": 2.65,
+              "possibleRate": 8.05,
+              "guaranteedRate": 0.06
             },
             {
               "wins": 3,
-              "scenarios": 22020096,
-              "probability": 2.36,
-              "possibleRate": 7.39,
-              "guaranteedRate": 0.04
+              "scenarios": 3670016,
+              "probability": 49.93,
+              "possibleRate": 84.37,
+              "guaranteedRate": 15.54
             },
             {
               "wins": 4,
-              "scenarios": 33030144,
-              "probability": 50.0,
-              "possibleRate": 85.08,
-              "guaranteedRate": 14.92
+              "scenarios": 4587520,
+              "probability": 97.51,
+              "possibleRate": 99.95,
+              "guaranteedRate": 92.28
             },
             {
               "wins": 5,
-              "scenarios": 33030144,
-              "probability": 97.64,
-              "possibleRate": 99.96,
-              "guaranteedRate": 92.61
+              "scenarios": 3670016,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 99.99
             },
             {
               "wins": 6,
-              "scenarios": 22020096,
+              "scenarios": 1835008,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
             },
             {
               "wins": 7,
-              "scenarios": 9437184,
+              "scenarios": 524288,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
             },
             {
               "wins": 8,
-              "scenarios": 2359296,
-              "probability": 100.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 100.0
-            },
-            {
-              "wins": 9,
-              "scenarios": 262144,
+              "scenarios": 65536,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
@@ -2019,90 +1894,83 @@
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "6442870e-580e-4a15-98d3-436b827cdfb6",
-              "matchNo": 4,
-              "label": "M4: CK vs AA",
-              "teamA": "CK",
-              "teamB": "AA",
+              "fixtureId": "d988c2ac-a42e-4b25-a233-574df44d5caa",
+              "matchNo": 7,
+              "label": "M7: CS vs CK",
+              "teamA": "CS",
+              "teamB": "CK",
               "preferredWinner": "CK",
-              "preferredLabel": "CK beat AA",
-              "teamAWinProbability": 74.25,
-              "teamBWinProbability": 49.97,
-              "impact": 24.27
+              "preferredLabel": "CK beat CS",
+              "teamAWinProbability": 63.74,
+              "teamBWinProbability": 84.66,
+              "impact": 20.92
             }
           ]
         },
         "CS": {
-          "clearRate": 51.86,
-          "possibleRate": 72.14,
-          "sharedTieAdjustedRate": 62.11,
+          "clearRate": 65.1,
+          "possibleRate": 83.25,
+          "sharedTieAdjustedRate": 74.42,
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 262144,
+              "scenarios": 65536,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 1,
-              "scenarios": 2359296,
+              "scenarios": 524288,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 2,
-              "scenarios": 9437184,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
+              "scenarios": 1835008,
+              "probability": 2.52,
+              "possibleRate": 8.02,
+              "guaranteedRate": 0.02
             },
             {
               "wins": 3,
-              "scenarios": 22020096,
-              "probability": 2.36,
-              "possibleRate": 7.39,
-              "guaranteedRate": 0.04
+              "scenarios": 3670016,
+              "probability": 50.89,
+              "possibleRate": 85.56,
+              "guaranteedRate": 15.95
             },
             {
               "wins": 4,
-              "scenarios": 33030144,
-              "probability": 50.0,
-              "possibleRate": 85.08,
-              "guaranteedRate": 14.92
+              "scenarios": 4587520,
+              "probability": 97.59,
+              "possibleRate": 99.96,
+              "guaranteedRate": 92.47
             },
             {
               "wins": 5,
-              "scenarios": 33030144,
-              "probability": 97.64,
-              "possibleRate": 99.96,
-              "guaranteedRate": 92.61
+              "scenarios": 3670016,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 99.99
             },
             {
               "wins": 6,
-              "scenarios": 22020096,
+              "scenarios": 1835008,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
             },
             {
               "wins": 7,
-              "scenarios": 9437184,
+              "scenarios": 524288,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
             },
             {
               "wins": 8,
-              "scenarios": 2359296,
-              "probability": 100.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 100.0
-            },
-            {
-              "wins": 9,
-              "scenarios": 262144,
+              "scenarios": 65536,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
@@ -2110,90 +1978,83 @@
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "6442870e-580e-4a15-98d3-436b827cdfb6",
-              "matchNo": 4,
-              "label": "M4: CK vs AA",
-              "teamA": "CK",
-              "teamB": "AA",
-              "preferredWinner": "CK",
-              "preferredLabel": "CK beat AA",
-              "teamAWinProbability": 62.2,
-              "teamBWinProbability": 62.02,
-              "impact": 0.18
+              "fixtureId": "d988c2ac-a42e-4b25-a233-574df44d5caa",
+              "matchNo": 7,
+              "label": "M7: CS vs CK",
+              "teamA": "CS",
+              "teamB": "CK",
+              "preferredWinner": "CS",
+              "preferredLabel": "CS beat CK",
+              "teamAWinProbability": 84.93,
+              "teamBWinProbability": 63.91,
+              "impact": 21.02
             }
           ]
         },
         "NB": {
-          "clearRate": 51.86,
-          "possibleRate": 72.14,
-          "sharedTieAdjustedRate": 62.11,
+          "clearRate": 39.0,
+          "possibleRate": 61.04,
+          "sharedTieAdjustedRate": 50.02,
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 262144,
+              "scenarios": 65536,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 1,
-              "scenarios": 2359296,
+              "scenarios": 524288,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 2,
-              "scenarios": 9437184,
+              "scenarios": 1835008,
               "probability": 0.0,
-              "possibleRate": 0.0,
+              "possibleRate": 0.01,
               "guaranteedRate": 0.0
             },
             {
               "wins": 3,
-              "scenarios": 22020096,
-              "probability": 2.36,
-              "possibleRate": 7.39,
-              "guaranteedRate": 0.04
+              "scenarios": 3670016,
+              "probability": 2.89,
+              "possibleRate": 8.72,
+              "guaranteedRate": 0.07
             },
             {
               "wins": 4,
-              "scenarios": 33030144,
-              "probability": 50.0,
-              "possibleRate": 85.08,
-              "guaranteedRate": 14.92
+              "scenarios": 4587520,
+              "probability": 50.03,
+              "possibleRate": 83.44,
+              "guaranteedRate": 16.64
             },
             {
               "wins": 5,
-              "scenarios": 33030144,
-              "probability": 97.64,
-              "possibleRate": 99.96,
-              "guaranteedRate": 92.61
+              "scenarios": 3670016,
+              "probability": 97.15,
+              "possibleRate": 99.93,
+              "guaranteedRate": 91.37
             },
             {
               "wins": 6,
-              "scenarios": 22020096,
+              "scenarios": 1835008,
               "probability": 100.0,
               "possibleRate": 100.0,
-              "guaranteedRate": 100.0
+              "guaranteedRate": 99.99
             },
             {
               "wins": 7,
-              "scenarios": 9437184,
+              "scenarios": 524288,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
             },
             {
               "wins": 8,
-              "scenarios": 2359296,
-              "probability": 100.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 100.0
-            },
-            {
-              "wins": 9,
-              "scenarios": 262144,
+              "scenarios": 65536,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
@@ -2201,272 +2062,83 @@
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "6442870e-580e-4a15-98d3-436b827cdfb6",
-              "matchNo": 4,
-              "label": "M4: CK vs AA",
-              "teamA": "CK",
-              "teamB": "AA",
-              "preferredWinner": "CK",
-              "preferredLabel": "CK beat AA",
-              "teamAWinProbability": 62.16,
-              "teamBWinProbability": 62.07,
-              "impact": 0.09
-            }
-          ]
-        },
-        "AA": {
-          "clearRate": 27.86,
-          "possibleRate": 48.14,
-          "sharedTieAdjustedRate": 37.89,
-          "ownWinBuckets": [
-            {
-              "wins": 0,
-              "scenarios": 262144,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 1,
-              "scenarios": 2359296,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 2,
-              "scenarios": 9437184,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 3,
-              "scenarios": 22020096,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 4,
-              "scenarios": 33030144,
-              "probability": 2.36,
-              "possibleRate": 7.39,
-              "guaranteedRate": 0.04
-            },
-            {
-              "wins": 5,
-              "scenarios": 33030144,
-              "probability": 50.0,
-              "possibleRate": 85.08,
-              "guaranteedRate": 14.92
-            },
-            {
-              "wins": 6,
-              "scenarios": 22020096,
-              "probability": 97.64,
-              "possibleRate": 99.96,
-              "guaranteedRate": 92.61
-            },
-            {
-              "wins": 7,
-              "scenarios": 9437184,
-              "probability": 100.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 100.0
-            },
-            {
-              "wins": 8,
-              "scenarios": 2359296,
-              "probability": 100.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 100.0
-            },
-            {
-              "wins": 9,
-              "scenarios": 262144,
-              "probability": 100.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 100.0
-            }
-          ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "6442870e-580e-4a15-98d3-436b827cdfb6",
-              "matchNo": 4,
-              "label": "M4: CK vs AA",
-              "teamA": "CK",
-              "teamB": "AA",
-              "preferredWinner": "AA",
-              "preferredLabel": "AA beat CK",
-              "teamAWinProbability": 25.75,
-              "teamBWinProbability": 50.03,
-              "impact": 24.27
-            }
-          ]
-        },
-        "OV": {
-          "clearRate": 27.86,
-          "possibleRate": 48.14,
-          "sharedTieAdjustedRate": 37.89,
-          "ownWinBuckets": [
-            {
-              "wins": 0,
-              "scenarios": 262144,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 1,
-              "scenarios": 2359296,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 2,
-              "scenarios": 9437184,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 3,
-              "scenarios": 22020096,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 4,
-              "scenarios": 33030144,
-              "probability": 2.36,
-              "possibleRate": 7.39,
-              "guaranteedRate": 0.04
-            },
-            {
-              "wins": 5,
-              "scenarios": 33030144,
-              "probability": 50.0,
-              "possibleRate": 85.08,
-              "guaranteedRate": 14.92
-            },
-            {
-              "wins": 6,
-              "scenarios": 22020096,
-              "probability": 97.64,
-              "possibleRate": 99.96,
-              "guaranteedRate": 92.61
-            },
-            {
-              "wins": 7,
-              "scenarios": 9437184,
-              "probability": 100.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 100.0
-            },
-            {
-              "wins": 8,
-              "scenarios": 2359296,
-              "probability": 100.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 100.0
-            },
-            {
-              "wins": 9,
-              "scenarios": 262144,
-              "probability": 100.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 100.0
-            }
-          ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "6442870e-580e-4a15-98d3-436b827cdfb6",
-              "matchNo": 4,
-              "label": "M4: CK vs AA",
-              "teamA": "CK",
-              "teamB": "AA",
-              "preferredWinner": "AA",
-              "preferredLabel": "AA beat CK",
-              "teamAWinProbability": 37.84,
-              "teamBWinProbability": 37.93,
-              "impact": 0.09
+              "fixtureId": "d988c2ac-a42e-4b25-a233-574df44d5caa",
+              "matchNo": 7,
+              "label": "M7: CS vs CK",
+              "teamA": "CS",
+              "teamB": "CK",
+              "preferredWinner": "CS",
+              "preferredLabel": "CS beat CK",
+              "teamAWinProbability": 50.08,
+              "teamBWinProbability": 49.95,
+              "impact": 0.13
             }
           ]
         },
         "WF": {
-          "clearRate": 27.86,
-          "possibleRate": 48.14,
-          "sharedTieAdjustedRate": 37.89,
+          "clearRate": 39.0,
+          "possibleRate": 61.04,
+          "sharedTieAdjustedRate": 50.02,
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 262144,
+              "scenarios": 65536,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 1,
-              "scenarios": 2359296,
+              "scenarios": 524288,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 2,
-              "scenarios": 9437184,
+              "scenarios": 1835008,
               "probability": 0.0,
-              "possibleRate": 0.0,
+              "possibleRate": 0.01,
               "guaranteedRate": 0.0
             },
             {
               "wins": 3,
-              "scenarios": 22020096,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
+              "scenarios": 3670016,
+              "probability": 2.89,
+              "possibleRate": 8.72,
+              "guaranteedRate": 0.07
             },
             {
               "wins": 4,
-              "scenarios": 33030144,
-              "probability": 2.36,
-              "possibleRate": 7.39,
-              "guaranteedRate": 0.04
+              "scenarios": 4587520,
+              "probability": 50.03,
+              "possibleRate": 83.44,
+              "guaranteedRate": 16.64
             },
             {
               "wins": 5,
-              "scenarios": 33030144,
-              "probability": 50.0,
-              "possibleRate": 85.08,
-              "guaranteedRate": 14.92
+              "scenarios": 3670016,
+              "probability": 97.15,
+              "possibleRate": 99.93,
+              "guaranteedRate": 91.37
             },
             {
               "wins": 6,
-              "scenarios": 22020096,
-              "probability": 97.64,
-              "possibleRate": 99.96,
-              "guaranteedRate": 92.61
+              "scenarios": 1835008,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 99.99
             },
             {
               "wins": 7,
-              "scenarios": 9437184,
+              "scenarios": 524288,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
             },
             {
               "wins": 8,
-              "scenarios": 2359296,
-              "probability": 100.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 100.0
-            },
-            {
-              "wins": 9,
-              "scenarios": 262144,
+              "scenarios": 65536,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
@@ -2474,15 +2146,183 @@
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "6442870e-580e-4a15-98d3-436b827cdfb6",
-              "matchNo": 4,
-              "label": "M4: CK vs AA",
-              "teamA": "CK",
-              "teamB": "AA",
-              "preferredWinner": "AA",
-              "preferredLabel": "AA beat CK",
-              "teamAWinProbability": 37.8,
-              "teamBWinProbability": 37.98,
+              "fixtureId": "d988c2ac-a42e-4b25-a233-574df44d5caa",
+              "matchNo": 7,
+              "label": "M7: CS vs CK",
+              "teamA": "CS",
+              "teamB": "CK",
+              "preferredWinner": "CS",
+              "preferredLabel": "CS beat CK",
+              "teamAWinProbability": 50.08,
+              "teamBWinProbability": 49.95,
+              "impact": 0.13
+            }
+          ]
+        },
+        "AA": {
+          "clearRate": 16.85,
+          "possibleRate": 34.94,
+          "sharedTieAdjustedRate": 25.67,
+          "ownWinBuckets": [
+            {
+              "wins": 0,
+              "scenarios": 65536,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 1,
+              "scenarios": 524288,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 2,
+              "scenarios": 1835008,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 3,
+              "scenarios": 3670016,
+              "probability": 0.0,
+              "possibleRate": 0.01,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 4,
+              "scenarios": 4587520,
+              "probability": 2.44,
+              "possibleRate": 7.6,
+              "guaranteedRate": 0.04
+            },
+            {
+              "wins": 5,
+              "scenarios": 3670016,
+              "probability": 49.55,
+              "possibleRate": 84.2,
+              "guaranteedRate": 14.99
+            },
+            {
+              "wins": 6,
+              "scenarios": 1835008,
+              "probability": 97.37,
+              "possibleRate": 99.95,
+              "guaranteedRate": 91.86
+            },
+            {
+              "wins": 7,
+              "scenarios": 524288,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 99.99
+            },
+            {
+              "wins": 8,
+              "scenarios": 65536,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            }
+          ],
+          "fixtureImpacts": [
+            {
+              "fixtureId": "d988c2ac-a42e-4b25-a233-574df44d5caa",
+              "matchNo": 7,
+              "label": "M7: CS vs CK",
+              "teamA": "CS",
+              "teamB": "CK",
+              "preferredWinner": "CK",
+              "preferredLabel": "CK beat CS",
+              "teamAWinProbability": 25.58,
+              "teamBWinProbability": 25.76,
+              "impact": 0.18
+            }
+          ]
+        },
+        "OV": {
+          "clearRate": 16.85,
+          "possibleRate": 34.94,
+          "sharedTieAdjustedRate": 25.67,
+          "ownWinBuckets": [
+            {
+              "wins": 0,
+              "scenarios": 65536,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 1,
+              "scenarios": 524288,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 2,
+              "scenarios": 1835008,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 3,
+              "scenarios": 3670016,
+              "probability": 0.0,
+              "possibleRate": 0.01,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 4,
+              "scenarios": 4587520,
+              "probability": 2.44,
+              "possibleRate": 7.6,
+              "guaranteedRate": 0.04
+            },
+            {
+              "wins": 5,
+              "scenarios": 3670016,
+              "probability": 49.55,
+              "possibleRate": 84.2,
+              "guaranteedRate": 14.99
+            },
+            {
+              "wins": 6,
+              "scenarios": 1835008,
+              "probability": 97.37,
+              "possibleRate": 99.95,
+              "guaranteedRate": 91.86
+            },
+            {
+              "wins": 7,
+              "scenarios": 524288,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 99.99
+            },
+            {
+              "wins": 8,
+              "scenarios": 65536,
+              "probability": 100.0,
+              "possibleRate": 100.0,
+              "guaranteedRate": 100.0
+            }
+          ],
+          "fixtureImpacts": [
+            {
+              "fixtureId": "d988c2ac-a42e-4b25-a233-574df44d5caa",
+              "matchNo": 7,
+              "label": "M7: CS vs CK",
+              "teamA": "CS",
+              "teamB": "CK",
+              "preferredWinner": "CK",
+              "preferredLabel": "CK beat CS",
+              "teamAWinProbability": 25.58,
+              "teamBWinProbability": 25.76,
               "impact": 0.18
             }
           ]
@@ -2490,76 +2330,69 @@
       },
       "1": {
         "CK": {
-          "clearRate": 17.11,
-          "possibleRate": 32.79,
-          "sharedTieAdjustedRate": 23.91,
+          "clearRate": 24.79,
+          "possibleRate": 43.4,
+          "sharedTieAdjustedRate": 32.96,
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 262144,
+              "scenarios": 65536,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 1,
-              "scenarios": 2359296,
+              "scenarios": 524288,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 2,
-              "scenarios": 9437184,
+              "scenarios": 1835008,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 3,
-              "scenarios": 22020096,
-              "probability": 0.0,
-              "possibleRate": 0.0,
+              "scenarios": 3670016,
+              "probability": 0.08,
+              "possibleRate": 0.47,
               "guaranteedRate": 0.0
             },
             {
               "wins": 4,
-              "scenarios": 33030144,
-              "probability": 0.09,
-              "possibleRate": 0.52,
-              "guaranteedRate": 0.0
+              "scenarios": 4587520,
+              "probability": 16.3,
+              "possibleRate": 37.65,
+              "guaranteedRate": 2.23
             },
             {
               "wins": 5,
-              "scenarios": 33030144,
-              "probability": 16.98,
-              "possibleRate": 39.09,
-              "guaranteedRate": 2.35
+              "scenarios": 3670016,
+              "probability": 66.77,
+              "possibleRate": 85.4,
+              "guaranteedRate": 49.13
             },
             {
               "wins": 6,
-              "scenarios": 22020096,
-              "probability": 67.58,
-              "possibleRate": 86.14,
-              "guaranteedRate": 49.95
+              "scenarios": 1835008,
+              "probability": 94.79,
+              "possibleRate": 98.83,
+              "guaranteedRate": 90.75
             },
             {
               "wins": 7,
-              "scenarios": 9437184,
-              "probability": 94.93,
-              "possibleRate": 98.91,
-              "guaranteedRate": 90.94
-            },
-            {
-              "wins": 8,
-              "scenarios": 2359296,
+              "scenarios": 524288,
               "probability": 99.8,
               "possibleRate": 100.0,
               "guaranteedRate": 99.61
             },
             {
-              "wins": 9,
-              "scenarios": 262144,
+              "wins": 8,
+              "scenarios": 65536,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
@@ -2567,90 +2400,83 @@
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "6442870e-580e-4a15-98d3-436b827cdfb6",
-              "matchNo": 4,
-              "label": "M4: CK vs AA",
-              "teamA": "CK",
-              "teamB": "AA",
+              "fixtureId": "d988c2ac-a42e-4b25-a233-574df44d5caa",
+              "matchNo": 7,
+              "label": "M7: CS vs CK",
+              "teamA": "CS",
+              "teamB": "CK",
               "preferredWinner": "CK",
-              "preferredLabel": "CK beat AA",
-              "teamAWinProbability": 32.75,
-              "teamBWinProbability": 15.07,
-              "impact": 17.68
+              "preferredLabel": "CK beat CS",
+              "teamAWinProbability": 19.49,
+              "teamBWinProbability": 46.42,
+              "impact": 26.94
             }
           ]
         },
         "CS": {
-          "clearRate": 17.11,
-          "possibleRate": 32.79,
-          "sharedTieAdjustedRate": 23.91,
+          "clearRate": 23.92,
+          "possibleRate": 42.78,
+          "sharedTieAdjustedRate": 32.22,
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 262144,
+              "scenarios": 65536,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 1,
-              "scenarios": 2359296,
+              "scenarios": 524288,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 2,
-              "scenarios": 9437184,
+              "scenarios": 1835008,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 3,
-              "scenarios": 22020096,
-              "probability": 0.0,
-              "possibleRate": 0.0,
+              "scenarios": 3670016,
+              "probability": 0.08,
+              "possibleRate": 0.47,
               "guaranteedRate": 0.0
             },
             {
               "wins": 4,
-              "scenarios": 33030144,
-              "probability": 0.09,
-              "possibleRate": 0.52,
-              "guaranteedRate": 0.0
+              "scenarios": 4587520,
+              "probability": 15.74,
+              "possibleRate": 36.62,
+              "guaranteedRate": 2.07
             },
             {
               "wins": 5,
-              "scenarios": 33030144,
-              "probability": 16.98,
-              "possibleRate": 39.09,
-              "guaranteedRate": 2.35
+              "scenarios": 3670016,
+              "probability": 64.65,
+              "possibleRate": 83.98,
+              "guaranteedRate": 46.36
             },
             {
               "wins": 6,
-              "scenarios": 22020096,
-              "probability": 67.58,
-              "possibleRate": 86.14,
-              "guaranteedRate": 49.95
+              "scenarios": 1835008,
+              "probability": 93.7,
+              "possibleRate": 98.55,
+              "guaranteedRate": 88.86
             },
             {
               "wins": 7,
-              "scenarios": 9437184,
-              "probability": 94.93,
-              "possibleRate": 98.91,
-              "guaranteedRate": 90.94
+              "scenarios": 524288,
+              "probability": 99.71,
+              "possibleRate": 100.0,
+              "guaranteedRate": 99.41
             },
             {
               "wins": 8,
-              "scenarios": 2359296,
-              "probability": 99.8,
-              "possibleRate": 100.0,
-              "guaranteedRate": 99.61
-            },
-            {
-              "wins": 9,
-              "scenarios": 262144,
+              "scenarios": 65536,
               "probability": 100.0,
               "possibleRate": 100.0,
               "guaranteedRate": 100.0
@@ -2658,385 +2484,368 @@
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "6442870e-580e-4a15-98d3-436b827cdfb6",
-              "matchNo": 4,
-              "label": "M4: CK vs AA",
-              "teamA": "CK",
-              "teamB": "AA",
-              "preferredWinner": "AA",
-              "preferredLabel": "AA beat CK",
-              "teamAWinProbability": 22.7,
-              "teamBWinProbability": 25.12,
-              "impact": 2.42
+              "fixtureId": "d988c2ac-a42e-4b25-a233-574df44d5caa",
+              "matchNo": 7,
+              "label": "M7: CS vs CK",
+              "teamA": "CS",
+              "teamB": "CK",
+              "preferredWinner": "CS",
+              "preferredLabel": "CS beat CK",
+              "teamAWinProbability": 45.8,
+              "teamBWinProbability": 18.64,
+              "impact": 27.16
             }
           ]
         },
         "NB": {
-          "clearRate": 17.11,
-          "possibleRate": 32.79,
-          "sharedTieAdjustedRate": 23.91,
+          "clearRate": 8.25,
+          "possibleRate": 19.77,
+          "sharedTieAdjustedRate": 13.16,
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 262144,
+              "scenarios": 65536,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 1,
-              "scenarios": 2359296,
+              "scenarios": 524288,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 2,
-              "scenarios": 9437184,
+              "scenarios": 1835008,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 3,
-              "scenarios": 22020096,
+              "scenarios": 3670016,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 4,
-              "scenarios": 33030144,
-              "probability": 0.09,
-              "possibleRate": 0.52,
+              "scenarios": 4587520,
+              "probability": 0.06,
+              "possibleRate": 0.38,
               "guaranteedRate": 0.0
             },
             {
               "wins": 5,
-              "scenarios": 33030144,
-              "probability": 16.98,
-              "possibleRate": 39.09,
-              "guaranteedRate": 2.35
+              "scenarios": 3670016,
+              "probability": 14.1,
+              "possibleRate": 33.24,
+              "guaranteedRate": 1.75
             },
             {
               "wins": 6,
-              "scenarios": 22020096,
-              "probability": 67.58,
-              "possibleRate": 86.14,
-              "guaranteedRate": 49.95
+              "scenarios": 1835008,
+              "probability": 61.96,
+              "possibleRate": 81.75,
+              "guaranteedRate": 43.42
             },
             {
               "wins": 7,
-              "scenarios": 9437184,
-              "probability": 94.93,
-              "possibleRate": 98.91,
-              "guaranteedRate": 90.94
+              "scenarios": 524288,
+              "probability": 92.74,
+              "possibleRate": 98.14,
+              "guaranteedRate": 87.34
             },
             {
               "wins": 8,
-              "scenarios": 2359296,
-              "probability": 99.8,
+              "scenarios": 65536,
+              "probability": 99.61,
               "possibleRate": 100.0,
-              "guaranteedRate": 99.61
-            },
-            {
-              "wins": 9,
-              "scenarios": 262144,
-              "probability": 100.0,
-              "possibleRate": 100.0,
-              "guaranteedRate": 100.0
+              "guaranteedRate": 99.22
             }
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "6442870e-580e-4a15-98d3-436b827cdfb6",
-              "matchNo": 4,
-              "label": "M4: CK vs AA",
-              "teamA": "CK",
-              "teamB": "AA",
-              "preferredWinner": "AA",
-              "preferredLabel": "AA beat CK",
-              "teamAWinProbability": 22.86,
-              "teamBWinProbability": 24.97,
-              "impact": 2.11
-            }
-          ]
-        },
-        "AA": {
-          "clearRate": 5.69,
-          "possibleRate": 14.53,
-          "sharedTieAdjustedRate": 9.42,
-          "ownWinBuckets": [
-            {
-              "wins": 0,
-              "scenarios": 262144,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 1,
-              "scenarios": 2359296,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 2,
-              "scenarios": 9437184,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 3,
-              "scenarios": 22020096,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 4,
-              "scenarios": 33030144,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 5,
-              "scenarios": 33030144,
-              "probability": 0.09,
-              "possibleRate": 0.52,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 6,
-              "scenarios": 22020096,
-              "probability": 16.98,
-              "possibleRate": 39.09,
-              "guaranteedRate": 2.35
-            },
-            {
-              "wins": 7,
-              "scenarios": 9437184,
-              "probability": 67.58,
-              "possibleRate": 86.14,
-              "guaranteedRate": 49.95
-            },
-            {
-              "wins": 8,
-              "scenarios": 2359296,
-              "probability": 94.93,
-              "possibleRate": 98.91,
-              "guaranteedRate": 90.94
-            },
-            {
-              "wins": 9,
-              "scenarios": 262144,
-              "probability": 99.8,
-              "possibleRate": 100.0,
-              "guaranteedRate": 99.61
-            }
-          ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "6442870e-580e-4a15-98d3-436b827cdfb6",
-              "matchNo": 4,
-              "label": "M4: CK vs AA",
-              "teamA": "CK",
-              "teamB": "AA",
-              "preferredWinner": "AA",
-              "preferredLabel": "AA beat CK",
-              "teamAWinProbability": 4.14,
-              "teamBWinProbability": 14.7,
-              "impact": 10.56
-            }
-          ]
-        },
-        "OV": {
-          "clearRate": 5.69,
-          "possibleRate": 14.53,
-          "sharedTieAdjustedRate": 9.42,
-          "ownWinBuckets": [
-            {
-              "wins": 0,
-              "scenarios": 262144,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 1,
-              "scenarios": 2359296,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 2,
-              "scenarios": 9437184,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 3,
-              "scenarios": 22020096,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 4,
-              "scenarios": 33030144,
-              "probability": 0.0,
-              "possibleRate": 0.0,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 5,
-              "scenarios": 33030144,
-              "probability": 0.09,
-              "possibleRate": 0.52,
-              "guaranteedRate": 0.0
-            },
-            {
-              "wins": 6,
-              "scenarios": 22020096,
-              "probability": 16.98,
-              "possibleRate": 39.09,
-              "guaranteedRate": 2.35
-            },
-            {
-              "wins": 7,
-              "scenarios": 9437184,
-              "probability": 67.58,
-              "possibleRate": 86.14,
-              "guaranteedRate": 49.95
-            },
-            {
-              "wins": 8,
-              "scenarios": 2359296,
-              "probability": 94.93,
-              "possibleRate": 98.91,
-              "guaranteedRate": 90.94
-            },
-            {
-              "wins": 9,
-              "scenarios": 262144,
-              "probability": 99.8,
-              "possibleRate": 100.0,
-              "guaranteedRate": 99.61
-            }
-          ],
-          "fixtureImpacts": [
-            {
-              "fixtureId": "6442870e-580e-4a15-98d3-436b827cdfb6",
-              "matchNo": 4,
-              "label": "M4: CK vs AA",
-              "teamA": "CK",
-              "teamB": "AA",
-              "preferredWinner": "AA",
-              "preferredLabel": "AA beat CK",
-              "teamAWinProbability": 8.69,
-              "teamBWinProbability": 10.15,
-              "impact": 1.46
+              "fixtureId": "d988c2ac-a42e-4b25-a233-574df44d5caa",
+              "matchNo": 7,
+              "label": "M7: CS vs CK",
+              "teamA": "CS",
+              "teamB": "CK",
+              "preferredWinner": "CK",
+              "preferredLabel": "CK beat CS",
+              "teamAWinProbability": 12.94,
+              "teamBWinProbability": 13.39,
+              "impact": 0.44
             }
           ]
         },
         "WF": {
-          "clearRate": 5.69,
-          "possibleRate": 14.53,
-          "sharedTieAdjustedRate": 9.42,
+          "clearRate": 8.25,
+          "possibleRate": 19.77,
+          "sharedTieAdjustedRate": 13.16,
           "ownWinBuckets": [
             {
               "wins": 0,
-              "scenarios": 262144,
+              "scenarios": 65536,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 1,
-              "scenarios": 2359296,
+              "scenarios": 524288,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 2,
-              "scenarios": 9437184,
+              "scenarios": 1835008,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 3,
-              "scenarios": 22020096,
+              "scenarios": 3670016,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 4,
-              "scenarios": 33030144,
+              "scenarios": 4587520,
+              "probability": 0.06,
+              "possibleRate": 0.38,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 5,
+              "scenarios": 3670016,
+              "probability": 14.1,
+              "possibleRate": 33.24,
+              "guaranteedRate": 1.75
+            },
+            {
+              "wins": 6,
+              "scenarios": 1835008,
+              "probability": 61.96,
+              "possibleRate": 81.75,
+              "guaranteedRate": 43.42
+            },
+            {
+              "wins": 7,
+              "scenarios": 524288,
+              "probability": 92.74,
+              "possibleRate": 98.14,
+              "guaranteedRate": 87.34
+            },
+            {
+              "wins": 8,
+              "scenarios": 65536,
+              "probability": 99.61,
+              "possibleRate": 100.0,
+              "guaranteedRate": 99.22
+            }
+          ],
+          "fixtureImpacts": [
+            {
+              "fixtureId": "d988c2ac-a42e-4b25-a233-574df44d5caa",
+              "matchNo": 7,
+              "label": "M7: CS vs CK",
+              "teamA": "CS",
+              "teamB": "CK",
+              "preferredWinner": "CK",
+              "preferredLabel": "CK beat CS",
+              "teamAWinProbability": 12.94,
+              "teamBWinProbability": 13.39,
+              "impact": 0.44
+            }
+          ]
+        },
+        "AA": {
+          "clearRate": 2.11,
+          "possibleRate": 7.3,
+          "sharedTieAdjustedRate": 4.25,
+          "ownWinBuckets": [
+            {
+              "wins": 0,
+              "scenarios": 65536,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 1,
+              "scenarios": 524288,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 2,
+              "scenarios": 1835008,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 3,
+              "scenarios": 3670016,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 4,
+              "scenarios": 4587520,
               "probability": 0.0,
               "possibleRate": 0.0,
               "guaranteedRate": 0.0
             },
             {
               "wins": 5,
-              "scenarios": 33030144,
-              "probability": 0.09,
-              "possibleRate": 0.52,
+              "scenarios": 3670016,
+              "probability": 0.08,
+              "possibleRate": 0.47,
               "guaranteedRate": 0.0
             },
             {
               "wins": 6,
-              "scenarios": 22020096,
-              "probability": 16.98,
-              "possibleRate": 39.09,
-              "guaranteedRate": 2.35
+              "scenarios": 1835008,
+              "probability": 16.19,
+              "possibleRate": 37.64,
+              "guaranteedRate": 2.15
             },
             {
               "wins": 7,
-              "scenarios": 9437184,
-              "probability": 67.58,
-              "possibleRate": 86.14,
-              "guaranteedRate": 49.95
+              "scenarios": 524288,
+              "probability": 66.83,
+              "possibleRate": 85.99,
+              "guaranteedRate": 48.68
             },
             {
               "wins": 8,
-              "scenarios": 2359296,
-              "probability": 94.93,
-              "possibleRate": 98.91,
-              "guaranteedRate": 90.94
-            },
-            {
-              "wins": 9,
-              "scenarios": 262144,
-              "probability": 99.8,
-              "possibleRate": 100.0,
-              "guaranteedRate": 99.61
+              "scenarios": 65536,
+              "probability": 95.31,
+              "possibleRate": 99.22,
+              "guaranteedRate": 91.41
             }
           ],
           "fixtureImpacts": [
             {
-              "fixtureId": "6442870e-580e-4a15-98d3-436b827cdfb6",
-              "matchNo": 4,
-              "label": "M4: CK vs AA",
-              "teamA": "CK",
-              "teamB": "AA",
-              "preferredWinner": "AA",
-              "preferredLabel": "AA beat CK",
-              "teamAWinProbability": 8.86,
-              "teamBWinProbability": 9.99,
-              "impact": 1.13
+              "fixtureId": "d988c2ac-a42e-4b25-a233-574df44d5caa",
+              "matchNo": 7,
+              "label": "M7: CS vs CK",
+              "teamA": "CS",
+              "teamB": "CK",
+              "preferredWinner": "CS",
+              "preferredLabel": "CS beat CK",
+              "teamAWinProbability": 4.41,
+              "teamBWinProbability": 4.08,
+              "impact": 0.33
+            }
+          ]
+        },
+        "OV": {
+          "clearRate": 2.11,
+          "possibleRate": 7.3,
+          "sharedTieAdjustedRate": 4.25,
+          "ownWinBuckets": [
+            {
+              "wins": 0,
+              "scenarios": 65536,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 1,
+              "scenarios": 524288,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 2,
+              "scenarios": 1835008,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 3,
+              "scenarios": 3670016,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 4,
+              "scenarios": 4587520,
+              "probability": 0.0,
+              "possibleRate": 0.0,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 5,
+              "scenarios": 3670016,
+              "probability": 0.08,
+              "possibleRate": 0.47,
+              "guaranteedRate": 0.0
+            },
+            {
+              "wins": 6,
+              "scenarios": 1835008,
+              "probability": 16.19,
+              "possibleRate": 37.64,
+              "guaranteedRate": 2.15
+            },
+            {
+              "wins": 7,
+              "scenarios": 524288,
+              "probability": 66.83,
+              "possibleRate": 85.99,
+              "guaranteedRate": 48.68
+            },
+            {
+              "wins": 8,
+              "scenarios": 65536,
+              "probability": 95.31,
+              "possibleRate": 99.22,
+              "guaranteedRate": 91.41
+            }
+          ],
+          "fixtureImpacts": [
+            {
+              "fixtureId": "d988c2ac-a42e-4b25-a233-574df44d5caa",
+              "matchNo": 7,
+              "label": "M7: CS vs CK",
+              "teamA": "CS",
+              "teamB": "CK",
+              "preferredWinner": "CS",
+              "preferredLabel": "CS beat CK",
+              "teamAWinProbability": 4.41,
+              "teamBWinProbability": 4.08,
+              "impact": 0.33
             }
           ]
         }
       }
     }
   },
-  "movement": null
+  "movement": {
+    "since": "2026-12-27T14:21:33Z",
+    "tier": "top3",
+    "changes": {
+      "CK": 12.09,
+      "CS": 12.31,
+      "NB": -12.09,
+      "WF": 12.13,
+      "AA": -12.22,
+      "OV": -12.22
+    }
+  }
 }
